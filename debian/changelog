@@ -1,3 +1,10 @@
+raye-apps (1.0~rc1) resolute; urgency=medium
+
+  * Task Manager's Run no longer starts apps with closed input and output
+    (Electron apps failed at launch).
+
+ -- techoraye <190692880+techoraye@users.noreply.github.com>  Wed, 25 Nov 2026 12:00:00 +0000
+
 raye-apps (1.0~beta2) resolute; urgency=medium
 
   * Task Manager makes each page when you open it and uses less memory.
