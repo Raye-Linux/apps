@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "runtask.h"
+#include "stdioguard.h"
 
 #include <QDir>
 #include <QDirIterator>
@@ -153,15 +154,15 @@ QString start(const Plan &plan, QObject *owner, const std::function<void(int, co
     case NeedsWindow:
         return QStringLiteral("window");
     case App: {
-        if (QProcess::startDetached(QStringLiteral("kstart"), {QStringLiteral("--application"), plan.desktopId}))
+        if (RayeStdio::startDetached(QStringLiteral("kstart"), {QStringLiteral("--application"), plan.desktopId}))
             return QStringLiteral("started");
         const QString file = QStandardPaths::locate(QStandardPaths::ApplicationsLocation, plan.desktopId + QStringLiteral(".desktop"));
-        return !file.isEmpty() && QProcess::startDetached(QStringLiteral("gio"), {QStringLiteral("launch"), file})
+        return !file.isEmpty() && RayeStdio::startDetached(QStringLiteral("gio"), {QStringLiteral("launch"), file})
             ? QStringLiteral("started")
             : QStringLiteral("notfound");
     }
     case Program:
-        return QProcess::startDetached(plan.program, plan.args, QDir::homePath()) ? QStringLiteral("started")
+        return RayeStdio::startDetached(plan.program, plan.args, QDir::homePath()) ? QStringLiteral("started")
                                                                                  : QStringLiteral("notfound");
     case AsRoot:
         break;
