@@ -20,7 +20,7 @@ msgid "Put a page in the scanner, then try again."
 msgstr "Placez une page dans le scanner, puis réessayez."
 
 msgctxt "@info"
-msgid "The scan was cancelled."
+msgid "The scan was canceled."
 msgstr "La numérisation a été annulée."
 
 msgctxt "@info"

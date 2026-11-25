@@ -43,9 +43,13 @@ void ScanController::dismissMessage()
         say({}, false);
 }
 
-void ScanController::run(const QStringList &arguments, Done done)
+void ScanController::run(const QStringList &arguments, Done done, Task task)
 {
     auto *process = new QProcess(this);
+    if (task == Task::Picture) {
+        m_process = process;
+        Q_EMIT busyChanged();
+    }
     QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
     env.insert(QStringLiteral("LC_ALL"), QStringLiteral("C"));
     env.insert(QStringLiteral("LANGUAGE"), QStringLiteral("C"));
@@ -192,7 +196,7 @@ void ScanController::takePicture(bool forPreview)
         if (code != 0) {
             // -1: the program was ended (Cancel), which is not a failure
             if (code == -1)
-                say(i18nc("@info", "The scan was cancelled."), false);
+                say(i18nc("@info", "The scan was canceled."), false);
             else
                 say(ScanLogic::friendlyError(err), true);
             return;
@@ -219,7 +223,7 @@ void ScanController::takePicture(bool forPreview)
             return;
         }
         showPage(m_document.count() - 1);
-    });
+    }, Task::Picture);
 }
 
 void ScanController::cancel()

@@ -77,7 +77,10 @@ Q_SIGNALS:
 
 private:
     using Done = std::function<void(int code, const QByteArray &out, const QString &err)>;
-    void run(const QStringList &arguments, Done done);
+    // a scan or a preview is the task: busy, and Cancel ends it; the
+    // list of scanners is not (searching says it)
+    enum class Task { None, Picture };
+    void run(const QStringList &arguments, Done done, Task task = Task::None);
     void say(const QString &text, bool error);
     void loadCapabilities();
     void takePicture(bool forPreview);

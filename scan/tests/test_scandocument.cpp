@@ -56,7 +56,12 @@ private Q_SLOTS:
         QCOMPARE(bytes.count("/Type /Page\n"), 3);
         QVERIFY(!QFile::exists(path + ".part"));
         // 300 px at 150 dpi is 2 in: 144 pt wide, 192 pt high
-        QVERIFY2(bytes.contains("/MediaBox [0 0 144 192]"), "page size from the scan resolution");
+        // Qt writes the box with decimals: "/MediaBox [0 0 144.000000 192.000000]"
+        static const QRegularExpression box(QStringLiteral("/MediaBox \\[0 0 ([0-9.]+) ([0-9.]+)\\]"));
+        const auto match = box.match(QString::fromLatin1(bytes));
+        QVERIFY2(match.hasMatch(), "a page box");
+        QCOMPARE(qRound(match.captured(1).toDouble()), 144);
+        QCOMPARE(qRound(match.captured(2).toDouble()), 192);
     }
 
     void picturesGetANumberOnlyWhenThereAreSeveral()

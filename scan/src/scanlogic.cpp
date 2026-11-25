@@ -106,7 +106,7 @@ QString friendlyError(const QString &output)
     if (text.contains(QLatin1String("out of documents")) || text.contains(QLatin1String("feeder")))
         return i18nc("@info", "Put a page in the scanner, then try again.");
     if (text.contains(QLatin1String("cancelled")) || text.contains(QLatin1String("canceled")))
-        return i18nc("@info", "The scan was cancelled.");
+        return i18nc("@info", "The scan was canceled.");
     if (text.contains(QLatin1String("invalid argument")))
         return i18nc("@info", "The scanner didn't accept those settings. Try another resolution.");
     if (text.contains(QLatin1String("i/o error")) || text.contains(QLatin1String("error during device i/o"))

@@ -93,6 +93,27 @@ esac
         QCOMPARE(scan.document()->count(), 0);
     }
 
+    void cancelEndsTheScanAndSaysNoError()
+    {
+        QTemporaryDir bin;
+        write(bin.filePath("scanimage"), R"(#!/bin/sh
+case "$1" in
+-L) echo "device \`test:0' is a Noname virtual" ;;
+-d) [ "$3" = "--help" ] || exec sleep 30 ;;
+esac
+)");
+        qputenv("PATH", QByteArray(bin.path().toLocal8Bit() + ":" + m_path));
+        ScanController scan;
+        scan.refresh();
+        QTRY_COMPARE_WITH_TIMEOUT(scan.devices().size(), 1, 3000);
+        scan.scan();
+        QVERIFY(scan.busy());
+        scan.cancel();
+        QTRY_VERIFY_WITH_TIMEOUT(!scan.busy(), 3000);
+        QVERIFY(!scan.messageIsError());
+        QCOMPARE(scan.document()->count(), 0);
+    }
+
     void noScannerAndNoProgramAreBothSaid()
     {
         qputenv("PATH", "/nonexistent");
