@@ -109,7 +109,8 @@
       "name": {"en": "Scan", "fr": "Numériser"},
       "comment": {"en": "Scan documents and pictures", "fr": "Numériser des documents et des images"},
       "keywords": {"en": "scanner;document;pdf;", "fr": "numériseur;scanner;document;pdf;"},
-      "icon": "raye-scan"
+      "icon": "raye-scan",
+      "replaced_by": "org.raye.scan.desktop"
     },
     "org.kde.kdeconnect.app.desktop": {
       "name": {"en": "Phone Connection", "fr": "Connexion au téléphone"},

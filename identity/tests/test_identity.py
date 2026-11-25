@@ -130,6 +130,11 @@ class Table(unittest.TestCase):
         self.assertEqual(self.table["org.kde.kclock.desktop"].get("replaced_by"),
                          "org.raye.clock.desktop")
 
+    def test_skanpage_gives_way_to_raye_scan(self):
+        # both are called Scan: without this, Start lists two Scans
+        self.assertEqual(self.table["org.kde.skanpage.desktop"].get("replaced_by"),
+                         "org.raye.scan.desktop")
+
 
 class Generator(unittest.TestCase):
     def setUp(self):
