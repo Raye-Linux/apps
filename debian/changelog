@@ -1,3 +1,12 @@
+raye-apps (1.0~rc3) resolute; urgency=medium
+
+  * New Scan app: preview, then scan one page or many into a single PDF, or
+    into JPEG or PNG pictures, in color or gray, at the resolution you pick.
+    USB scanners and network scanners (eSCL, WSD) show up by themselves.
+  * Cancel in Scan now stops the scan.
+
+ -- techoraye <190692880+techoraye@users.noreply.github.com>  Thu, 26 Nov 2026 03:00:00 +0000
+
 raye-apps (1.0~rc1) resolute; urgency=medium
 
   * Task Manager's Run no longer starts apps with closed input and output
