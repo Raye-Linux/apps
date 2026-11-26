@@ -65,6 +65,10 @@ add_test(NAME build/root-terms
 add_test(NAME build/american
     COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_american.py)
 
+# every app speaks Spanish, German, Brazilian Portuguese and Italian too
+add_test(NAME build/languages
+    COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_po_languages.py)
+
 # org.raye.ui comes with raye-style: every app that imports it depends on it
 add_test(NAME build/style-depends
     COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_style_depends.py)

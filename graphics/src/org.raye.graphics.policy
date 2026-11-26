@@ -9,8 +9,16 @@
   <action id="org.raye.graphics.apply">
     <description>Change the settings of the graphics card</description>
     <description xml:lang="fr">Modifier les paramètres de la carte graphique</description>
+    <description xml:lang="es">Cambiar la configuración de la tarjeta gráfica</description>
+    <description xml:lang="de">Einstellungen der Grafikkarte ändern</description>
+    <description xml:lang="pt_BR">Alterar as configurações da placa de vídeo</description>
+    <description xml:lang="it">Modifica le impostazioni della scheda grafica</description>
     <message>Graphics Card wants to change the settings of your graphics card</message>
     <message xml:lang="fr">Carte graphique veut modifier les paramètres de votre carte graphique</message>
+    <message xml:lang="es">Tarjeta gráfica quiere cambiar la configuración de tu tarjeta gráfica</message>
+    <message xml:lang="de">Grafikkarte möchte die Einstellungen Ihrer Grafikkarte ändern</message>
+    <message xml:lang="pt_BR">A Placa de vídeo quer alterar as configurações da sua placa de vídeo</message>
+    <message xml:lang="it">Scheda grafica vuole modificare le impostazioni della scheda grafica</message>
     <icon_name>org.raye.graphics</icon_name>
     <defaults>
       <allow_any>no</allow_any>
