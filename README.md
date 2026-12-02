@@ -29,4 +29,4 @@ as their header says; the texts are in `LICENSES/`.
 ## Links
 
 - Website: https://rayelinux.com
-- Discord: https://discord.gg/TrxhUkabyB (questions, bug reports, news)
+- Discord: https://discord.gg/rayelinux (questions, bug reports, news)
