@@ -6,8 +6,10 @@
 
 #include <QDir>
 #include <QFile>
+#include <QFileInfo>
 #include <QMap>
 #include <QSaveFile>
+#include <QStandardPaths>
 
 namespace Raye::TaskManager
 {
@@ -41,6 +43,18 @@ bool shownIn(const DesktopEntry &e, const QString &desktop)
         }
     }
     return true;
+}
+
+bool tryExecAvailable(const QString &tryExec)
+{
+    if (tryExec.isEmpty()) {
+        return true;
+    }
+    const QFileInfo info(tryExec);
+    if (info.isAbsolute()) {
+        return info.isFile() && info.isExecutable();
+    }
+    return !QStandardPaths::findExecutable(tryExec).isEmpty();
 }
 
 // The [Desktop Entry] group with the two keys that switch it off taken
@@ -80,12 +94,13 @@ QList<AutostartEntry> listAutostart(const QStringList &systemDirs, const QString
 {
     // file name -> path, lowest precedence first so the later win
     QMap<QString, QString> chosen;
-    QMap<QString, bool> inSystem;
+    QMap<QString, QString> systemPath;
     for (auto dir = systemDirs.crbegin(); dir != systemDirs.crend(); ++dir) {
         const QStringList names = QDir(*dir).entryList({QStringLiteral("*.desktop")}, QDir::Files);
         for (const QString &name : names) {
-            chosen.insert(name, QDir(*dir).filePath(name));
-            inSystem.insert(name, true);
+            const QString path = QDir(*dir).filePath(name);
+            chosen.insert(name, path);
+            systemPath.insert(name, path);
         }
     }
     const QStringList own = QDir(userDir).entryList({QStringLiteral("*.desktop")}, QDir::Files);
@@ -96,13 +111,23 @@ QList<AutostartEntry> listAutostart(const QStringList &systemDirs, const QString
     QList<AutostartEntry> out;
     for (auto it = chosen.constBegin(); it != chosen.constEnd(); ++it) {
         const DesktopEntry e = parseDesktopEntry(readFile(it.value()), lang);
-        if (!e.valid || !shownIn(e, desktop)) {
+        const QString sysFile = systemPath.value(it.key());
+        const bool personal = it.value().startsWith(userDir + QLatin1Char('/'));
+        const DesktopEntry sys = !sysFile.isEmpty() && personal ? parseDesktopEntry(readFile(sysFile), lang) : e;
+        if (!e.valid || !shownIn(e, desktop) || !tryExecAvailable(e.tryExec.isEmpty() ? sys.tryExec : e.tryExec)) {
             continue;
         }
-        const bool personal = it.value().startsWith(userDir + QLatin1Char('/'));
         // a system file with Hidden=true is a deleted entry, not a
         // switched-off one: nothing to show
         if (e.hidden && !personal) {
+            continue;
+        }
+        const bool enabled = !e.hidden && e.autostartEnabled;
+        // pieces of the desktop (NoDisplay=true in the system autostart folder,
+        // such as VMware User Agent, Spice vdagent, Raye Display Sanity): keep
+        // them out of Startup apps unless the person explicitly turned one off,
+        // matching Raye Settings
+        if (!sysFile.isEmpty() && sys.noDisplay && enabled) {
             continue;
         }
         AutostartEntry a;
@@ -111,8 +136,8 @@ QList<AutostartEntry> listAutostart(const QStringList &systemDirs, const QString
         a.icon = e.icon;
         a.comment = e.comment;
         a.exec = e.exec;
-        a.enabled = !e.hidden && e.autostartEnabled;
-        a.systemEntry = inSystem.value(it.key());
+        a.enabled = enabled;
+        a.systemEntry = !sysFile.isEmpty();
         a.path = it.value();
         out.append(a);
     }

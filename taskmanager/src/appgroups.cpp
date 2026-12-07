@@ -199,6 +199,8 @@ DesktopEntry parseDesktopEntry(const QByteArray &text, const QString &lang)
             e.icon = value;
         } else if (key == QLatin1String("Exec")) {
             e.exec = value;
+        } else if (key == QLatin1String("TryExec")) {
+            e.tryExec = value;
         } else if (key == QLatin1String("Comment")) {
             e.comment = value;
         } else if (key == QLatin1String("StartupWMClass")) {
