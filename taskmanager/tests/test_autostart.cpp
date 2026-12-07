@@ -131,6 +131,34 @@ private Q_SLOTS:
         QCOMPARE(parseCpuStatUsage("usage_usec 1234\nuser_usec 1000\n"), 1234);
         QCOMPARE(parseCpuStatUsage(""), -1);
     }
+
+    void hidesSystemPlumbingAndMissingTryExec()
+    {
+        QTemporaryDir root;
+        const QString sys = root.path() + QStringLiteral("/etc");
+        const QString user = root.path() + QStringLiteral("/home");
+        write(sys + QStringLiteral("/vmware-user.desktop"),
+              "[Desktop Entry]\nName=VMware User Agent\nExec=/usr/bin/vmware-user\nNoDisplay=true\n");
+        write(sys + QStringLiteral("/raye-display-sanity.desktop"),
+              "[Desktop Entry]\nName=Raye Display Sanity\nExec=/usr/libexec/raye-display-sanity\nNoDisplay=true\n");
+        write(sys + QStringLiteral("/disabled-plumbing.desktop"),
+              "[Desktop Entry]\nName=Disabled Plumbing\nExec=/usr/bin/foo\nNoDisplay=true\n");
+        write(user + QStringLiteral("/disabled-plumbing.desktop"),
+              "[Desktop Entry]\nName=Disabled Plumbing\nExec=/usr/bin/foo\nHidden=true\n");
+        write(sys + QStringLiteral("/missing-bin.desktop"),
+              "[Desktop Entry]\nName=Missing\nExec=/no/such/bin\nTryExec=/no/such/bin\n");
+        write(sys + QStringLiteral("/visible.desktop"),
+              "[Desktop Entry]\nName=Visible App\nExec=/bin/sh\nTryExec=/bin/sh\n");
+
+        const QList<AutostartEntry> list = listAutostart({sys}, user, QStringLiteral("en"), QStringLiteral("KDE"));
+        QVERIFY(!find(list, QStringLiteral("vmware-user.desktop")));
+        QVERIFY(!find(list, QStringLiteral("raye-display-sanity.desktop")));
+        QVERIFY(!find(list, QStringLiteral("missing-bin.desktop")));
+        QVERIFY(find(list, QStringLiteral("visible.desktop")));
+        const AutostartEntry *disabled = find(list, QStringLiteral("disabled-plumbing.desktop"));
+        QVERIFY(disabled);
+        QVERIFY(!disabled->enabled);
+    }
 };
 
 QTEST_GUILESS_MAIN(TestAutostart)
