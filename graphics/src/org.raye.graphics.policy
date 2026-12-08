@@ -13,12 +13,16 @@
     <description xml:lang="de">Einstellungen der Grafikkarte ändern</description>
     <description xml:lang="pt_BR">Alterar as configurações da placa de vídeo</description>
     <description xml:lang="it">Modifica le impostazioni della scheda grafica</description>
+    <description xml:lang="ru">Изменить настройки видеокарты</description>
+    <description xml:lang="uk">Змінити налаштування відеокарти</description>
     <message>Graphics Card wants to change the settings of your graphics card</message>
     <message xml:lang="fr">Carte graphique veut modifier les paramètres de votre carte graphique</message>
     <message xml:lang="es">Tarjeta gráfica quiere cambiar la configuración de tu tarjeta gráfica</message>
     <message xml:lang="de">Grafikkarte möchte die Einstellungen Ihrer Grafikkarte ändern</message>
     <message xml:lang="pt_BR">A Placa de vídeo quer alterar as configurações da sua placa de vídeo</message>
     <message xml:lang="it">Scheda grafica vuole modificare le impostazioni della scheda grafica</message>
+    <message xml:lang="ru">Программа «Видеокарта» хочет изменить настройки вашей видеокарты</message>
+    <message xml:lang="uk">Програма «Відеокарта» хоче змінити налаштування вашої відеокарти</message>
     <icon_name>org.raye.graphics</icon_name>
     <defaults>
       <allow_any>no</allow_any>
