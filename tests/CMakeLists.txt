@@ -72,3 +72,7 @@ add_test(NAME build/languages
 # org.raye.ui comes with raye-style: every app that imports it depends on it
 add_test(NAME build/style-depends
     COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_style_depends.py)
+
+# every app window fits the screen: its size on 1920x1080, maximized on a small screen
+add_test(NAME build/window-fit
+    COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_window_fit.py)

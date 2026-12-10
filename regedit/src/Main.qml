@@ -22,6 +22,11 @@ MicaWindow {
     minimumHeight: 460
     title: i18n("Registry Editor")
     visible: true
+    // a screen too small for the page: the window opens maximized
+    Component.onCompleted: {
+        if (width > Screen.desktopAvailableWidth * 0.9 || height > Screen.desktopAvailableHeight * 0.9)
+            showMaximized()
+    }
 
     property string selectedValue: ""
     property string message: ""

@@ -23,6 +23,11 @@ MicaWindow {
     minimumHeight: 520
     title: i18n("Clock")
     visible: true
+    // a screen too small for the page: the window opens maximized
+    Component.onCompleted: {
+        if (width > Screen.desktopAvailableWidth * 0.9 || height > Screen.desktopAvailableHeight * 0.9)
+            showMaximized()
+    }
 
     readonly property var pages: [
         { glyph: "timer", text: i18nc("@title:tab", "Timer") },

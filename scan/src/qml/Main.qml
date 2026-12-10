@@ -21,6 +21,11 @@ MicaWindow {
     minimumHeight: 480
     title: i18n("Scan")
     visible: true
+    // a screen too small for the page: the window opens maximized
+    Component.onCompleted: {
+        if (width > Screen.desktopAvailableWidth * 0.9 || height > Screen.desktopAvailableHeight * 0.9)
+            showMaximized()
+    }
 
     readonly property var resolutions: [75, 150, 300, 600]
     readonly property var formats: ["pdf", "jpg", "png"]

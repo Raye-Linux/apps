@@ -26,6 +26,11 @@ MicaWindow {
     minimumHeight: 480
     title: i18n("Graphics Card")
     visible: true
+    // a screen too small for the page: the window opens maximized
+    Component.onCompleted: {
+        if (width > Screen.desktopAvailableWidth * 0.9 || height > Screen.desktopAvailableHeight * 0.9)
+            showMaximized()
+    }
 
     readonly property bool tunable: graphics.card.tunable === true
     readonly property var pages: tunable ? [

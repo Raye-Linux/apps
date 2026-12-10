@@ -24,6 +24,11 @@ MicaWindow {
     minimumHeight: 440
     title: i18n("Control Panel")
     visible: true
+    // a screen too small for the page: the window opens maximized
+    Component.onCompleted: {
+        if (width > Screen.desktopAvailableWidth * 0.9 || height > Screen.desktopAvailableHeight * 0.9)
+            showMaximized()
+    }
 
     // "" = home; a category id; or "admin" (System Tools)
     property string place: ""
