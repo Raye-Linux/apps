@@ -48,6 +48,7 @@ struct DesktopEntry {
     QString name;
     QString icon;
     QString exec;
+    QString tryExec;
     QString comment;
     QString startupWMClass;
     bool hidden = false;

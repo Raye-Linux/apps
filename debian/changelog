@@ -1,3 +1,12 @@
+raye-apps (1.0.2) resolute; urgency=medium
+
+  * Hide system plumbing autostart entries (NoDisplay=true, such as VMware
+    User Agent, Spice vdagent, Raye Display Sanity) and unavailable TryExec
+    entries from Task Manager's Startup apps page, matching Raye Settings.
+  * Add Ukrainian localization across Raye Apps.
+
+ -- techoraye <contact.techoraye@pm.me>  Mon, 07 Dec 2026 01:00:00 +0000
+
 raye-apps (1.0~rc3) resolute; urgency=medium
 
   * New Scan app: preview, then scan one page or many into a single PDF, or
