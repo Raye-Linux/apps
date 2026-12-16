@@ -254,7 +254,7 @@ private Q_SLOTS:
         QCOMPARE(readings.at(0).slot, QStringLiteral("0000:01:00.0"));
         applyNvidia(cards, readings);
         QCOMPARE(cards.at(0).busyPercent, 42);
-        QCOMPARE(cards.at(0).vramUsed, 1024ull * 1024);
+        QCOMPARE(cards.at(0).vramUsed, 1024ull * 1024 * 1024);
         QCOMPARE(cards.at(0).vramTotal, 12288ull * 1024 * 1024);
 
         // "[N/A]" is no load, and another driver's card is left alone
