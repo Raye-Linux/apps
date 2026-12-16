@@ -1,3 +1,11 @@
+raye-apps (1.0.4) resolute; urgency=medium
+
+  * Task Manager shows the load and memory of an NVIDIA card on the
+    Performance page; the proprietary driver gives none in sysfs, so it is
+    read from nvidia-smi while the window shows.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Wed, 16 Dec 2026 14:00:00 +0000
+
 raye-apps (1.0.3) resolute; urgency=medium
 
   * Calendar, Clock, Graphics, Scan, Control Panel, Registry Editor and

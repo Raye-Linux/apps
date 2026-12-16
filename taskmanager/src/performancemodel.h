@@ -12,6 +12,8 @@
 
 #include <QHash>
 #include <QObject>
+#include <QPointer>
+#include <QProcess>
 #include <QQmlEngine>
 #include <QTimer>
 #include <QVariantList>
@@ -90,6 +92,11 @@ private:
     };
 
     bool m_active = true;
+    // one nvidia-smi while the window shows and a card runs NVIDIA's driver
+    void startNvidiaSmi();
+    void stopNvidiaSmi();
+    QPointer<QProcess> m_smi;
+    QList<NvidiaReading> m_nvidia;
     QTimer m_timer;
     qint64 m_lastAt = 0;
     CpuInfo m_cpuInfo;

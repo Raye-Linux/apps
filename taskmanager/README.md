@@ -99,6 +99,8 @@ rather than a 0 that was never measured.
 **GPU, per process**, needs the DRM fdinfo of every process, which only
 some drivers fill. The card's own load is on the Performance page when
 its driver gives one (`gpu_busy_percent`), and the page says so when not.
+NVIDIA's own driver gives none in sysfs: one `nvidia-smi` prints a line a
+second while the window shows, and the card's load and memory come from it.
 
 ## Efficiency mode: measured, and one-way
 

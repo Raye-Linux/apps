@@ -235,6 +235,37 @@ private Q_SLOTS:
         QCOMPARE(g.at(1).busyPercent, -1);
         QCOMPARE(g.at(1).name, QStringLiteral("i915"));
     }
+
+    // NVIDIA's own driver keeps no load in sysfs: nvidia-smi says it
+    void nvidiaCardsGetTheirLoadFromNvidiaSmi()
+    {
+        QTemporaryDir root;
+        const QString sys = root.path();
+        write(sys + QStringLiteral("/class/drm/card0/device/vendor"), "0x10de\n");
+        write(sys + QStringLiteral("/class/drm/card0/device/device"), "0x2504\n");
+        write(sys + QStringLiteral("/class/drm/card0/device/uevent"), "DRIVER=nvidia\nPCI_SLOT_NAME=0000:01:00.0\n");
+        QList<GpuInfo> cards = readGpus(sys, QByteArray());
+        QCOMPARE(cards.size(), 1);
+        QCOMPARE(cards.at(0).slot, QStringLiteral("0000:01:00.0"));
+        QCOMPARE(cards.at(0).busyPercent, -1);
+
+        const QList<NvidiaReading> readings = parseNvidiaSmi("00000000:01:00.0, 42, 1024, 12288\n[bad line\n");
+        QCOMPARE(readings.size(), 1);
+        QCOMPARE(readings.at(0).slot, QStringLiteral("0000:01:00.0"));
+        applyNvidia(cards, readings);
+        QCOMPARE(cards.at(0).busyPercent, 42);
+        QCOMPARE(cards.at(0).vramUsed, 1024ull * 1024);
+        QCOMPARE(cards.at(0).vramTotal, 12288ull * 1024 * 1024);
+
+        // "[N/A]" is no load, and another driver's card is left alone
+        const QList<NvidiaReading> none = parseNvidiaSmi("00000000:01:00.0, [N/A], [N/A], [N/A]\n");
+        QCOMPARE(none.at(0).busy, -1);
+        QList<GpuInfo> amd = readGpus(sys, QByteArray());
+        amd[0].driver = QStringLiteral("amdgpu");
+        applyNvidia(amd, readings);
+        QCOMPARE(amd.at(0).busyPercent, -1);
+        QVERIFY(!nvidiaSmiArguments().isEmpty());
+    }
 };
 
 QTEST_GUILESS_MAIN(TestSysInfo)

@@ -4,8 +4,10 @@
 #include "performancemodel.h"
 
 #include <QDateTime>
+#include <algorithm>
 #include <QFile>
 #include <QNetworkInterface>
+#include <QStandardPaths>
 
 namespace Raye::TaskManager
 {
@@ -81,6 +83,9 @@ void PerformanceModel::setActive(bool active)
         return;
     }
     m_active = active;
+    if (!active) {
+        stopNvidiaSmi();
+    }
     m_timer.setInterval(active ? IntervalMs : IdleIntervalMs);
     Q_EMIT activeChanged();
 }
@@ -210,6 +215,13 @@ void PerformanceModel::refresh()
         m_pciIds = readWhole(QStringLiteral("/usr/share/misc/pci.ids"));
         cards = readGpus(QStringLiteral("/sys"), m_pciIds);
     }
+    const bool nvidia = std::any_of(cards.cbegin(), cards.cend(), [](const GpuInfo &g) { return g.driver == QLatin1String("nvidia"); });
+    if (nvidia && m_active) {
+        startNvidiaSmi();
+    } else {
+        stopNvidiaSmi();
+    }
+    applyNvidia(cards, m_nvidia);
     for (const GpuInfo &g : std::as_const(cards)) {
         Series &series = m_series[QStringLiteral("gpu:") + g.card];
         series.push(qMax(0, g.busyPercent), HistoryLength);
@@ -228,6 +240,57 @@ void PerformanceModel::refresh()
     m_adapterList.setDevices(m_adapters);
     m_gpuList.setDevices(m_gpus);
     Q_EMIT sampled();
+}
+
+void PerformanceModel::startNvidiaSmi()
+{
+    if (m_smi) {
+        return;
+    }
+    const QString program = QStandardPaths::findExecutable(QStringLiteral("nvidia-smi"));
+    if (program.isEmpty()) {
+        return;
+    }
+    QProcess *smi = new QProcess(this);
+    m_smi = smi;
+    connect(smi, &QProcess::readyReadStandardOutput, this, [this, smi] {
+        QList<NvidiaReading> latest;
+        while (smi->canReadLine()) {
+            latest = parseNvidiaSmi(smi->readLine());
+            if (!latest.isEmpty()) {
+                // one line per card: a second's readings are the last few
+                for (const NvidiaReading &r : std::as_const(latest)) {
+                    m_nvidia.removeIf([&r](const NvidiaReading &old) { return old.slot == r.slot; });
+                    m_nvidia.append(r);
+                }
+            }
+        }
+    });
+    connect(smi, &QProcess::finished, this, [this, smi] {
+        if (m_smi == smi) {
+            m_nvidia.clear();
+        }
+        smi->deleteLater();
+    });
+    connect(smi, &QProcess::errorOccurred, this, [smi](QProcess::ProcessError e) {
+        if (e == QProcess::FailedToStart) {
+            smi->deleteLater();
+        }
+    });
+    smi->start(program, nvidiaSmiArguments());
+}
+
+void PerformanceModel::stopNvidiaSmi()
+{
+    if (!m_smi) {
+        return;
+    }
+    QProcess *smi = m_smi;
+    m_smi = nullptr;
+    m_nvidia.clear();
+    smi->disconnect(this);
+    connect(smi, &QProcess::finished, smi, &QObject::deleteLater);
+    smi->terminate();
 }
 
 double PerformanceModel::cpuPercent() const

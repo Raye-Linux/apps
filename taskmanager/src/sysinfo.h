@@ -141,6 +141,7 @@ qulonglong parseUptime(const QByteArray &text);
 
 struct GpuInfo {
     QString card; // card0
+    QString slot; // 0000:01:00.0, as the uevent names it
     QString name;
     QString driver;
     int busyPercent = -1; // -1: the driver does not say
@@ -152,6 +153,24 @@ struct GpuInfo {
 // PCI device. pciIds is the text of pci.ids, for the names; empty is
 // fine, the name is then the driver's.
 QList<GpuInfo> readGpus(const QString &sysRoot, const QByteArray &pciIds);
+
+// What nvidia-smi says of one card: NVIDIA's own driver gives no load in sysfs.
+struct NvidiaReading {
+    QString slot; // 0000:01:00.0, lower case
+    int busy = -1;
+    qulonglong vramUsed = 0;
+    qulonglong vramTotal = 0;
+};
+
+// The arguments nvidia-smi is run with (one process printing a line per
+// second per card; a new one each second would open the driver each time),
+// and a reader for the lines it prints.
+QStringList nvidiaSmiArguments();
+QList<NvidiaReading> parseNvidiaSmi(const QByteArray &csv);
+
+// Fills the load and memory of the cards that run NVIDIA's driver. One
+// card of that driver takes the only reading; with several, the slot decides.
+void applyNvidia(QList<GpuInfo> &cards, const QList<NvidiaReading> &readings);
 
 // "Vendor Device" for two hex ids, from pci.ids. Empty when unknown.
 QString pciName(const QByteArray &pciIds, const QString &vendor, const QString &device);

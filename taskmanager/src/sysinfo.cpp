@@ -355,6 +355,9 @@ QList<GpuInfo> readGpus(const QString &sysRoot, const QByteArray &pciIds)
             if (line.startsWith("DRIVER=")) {
                 g.driver = QString::fromUtf8(line.mid(7)).trimmed();
             }
+            if (line.startsWith("PCI_SLOT_NAME=")) {
+                g.slot = QString::fromUtf8(line.mid(14)).trimmed().toLower();
+            }
         }
         g.name = pciName(pciIds, vendor, readLine(dev + QStringLiteral("device")));
         if (g.name.isEmpty()) {
@@ -369,6 +372,65 @@ QList<GpuInfo> readGpus(const QString &sysRoot, const QByteArray &pciIds)
         out.append(g);
     }
     return out;
+}
+
+QStringList nvidiaSmiArguments()
+{
+    return {QStringLiteral("--query-gpu=pci.bus_id,utilization.gpu,memory.used,memory.total"),
+            QStringLiteral("--format=csv,noheader,nounits"), QStringLiteral("-lms"), QStringLiteral("1000")};
+}
+
+QList<NvidiaReading> parseNvidiaSmi(const QByteArray &csv)
+{
+    // "[N/A]" and the like are no value
+    const auto whole = [](const QString &v) {
+        bool ok = false;
+        const double d = v.toDouble(&ok);
+        return ok ? qlonglong(d + 0.5) : qlonglong(-1);
+    };
+    QList<NvidiaReading> out;
+    for (const QByteArray &raw : csv.split('\n')) {
+        const QStringList v = QString::fromUtf8(raw).trimmed().split(QLatin1Char(','));
+        if (v.size() != 4) {
+            continue;
+        }
+        NvidiaReading r;
+        // 00000000:01:00.0 -> 0000:01:00.0
+        QString bus = v.at(0).trimmed().toLower();
+        if (bus.size() == 16 && bus.startsWith(QLatin1String("0000"))) {
+            bus = bus.mid(4);
+        }
+        r.slot = bus;
+        r.busy = int(whole(v.at(1).trimmed()));
+        const qlonglong used = whole(v.at(2).trimmed());
+        const qlonglong total = whole(v.at(3).trimmed());
+        r.vramUsed = used < 0 ? 0 : qulonglong(used) * 1024 * 1024;
+        r.vramTotal = total < 0 ? 0 : qulonglong(total) * 1024 * 1024;
+        out.append(r);
+    }
+    return out;
+}
+
+void applyNvidia(QList<GpuInfo> &cards, const QList<NvidiaReading> &readings)
+{
+    int nvidia = 0;
+    for (const GpuInfo &g : std::as_const(cards)) {
+        nvidia += g.driver == QLatin1String("nvidia");
+    }
+    for (GpuInfo &g : cards) {
+        if (g.driver != QLatin1String("nvidia")) {
+            continue;
+        }
+        for (const NvidiaReading &r : readings) {
+            if (r.slot != g.slot && nvidia > 1) {
+                continue;
+            }
+            g.busyPercent = r.busy;
+            g.vramUsed = r.vramUsed;
+            g.vramTotal = r.vramTotal;
+            break;
+        }
+    }
 }
 
 } // namespace Raye::TaskManager
