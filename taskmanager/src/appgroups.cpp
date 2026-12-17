@@ -58,6 +58,11 @@ bool lessByKey(SortKey key, const DisplayRow &a, const DisplayRow &b)
             return a.gpu < b.gpu;
         }
         break;
+    case SortKey::CpuTime:
+        if (a.cpuSeconds != b.cpuSeconds) {
+            return a.cpuSeconds < b.cpuSeconds;
+        }
+        break;
     case SortKey::Pid:
         return a.pid < b.pid;
     case SortKey::Name:
@@ -85,6 +90,7 @@ DisplayRow rowOf(const ProcEntry &e, DisplayRow::Kind kind, int section)
     r.memory = e.memory;
     r.disk = e.disk;
     r.gpu = e.gpu;
+    r.cpuSeconds = e.cpuSeconds;
     r.efficiency = e.efficiency;
     r.state = e.state;
     r.pids = {e.pid};
@@ -288,6 +294,7 @@ QList<DisplayRow> buildDisplayRows(const QList<ProcEntry> &entries, const QSet<Q
         for (const ProcEntry &e : members) {
             group.count++;
             group.cpu += e.cpu;
+            group.cpuSeconds += e.cpuSeconds;
             group.memory += e.memory;
             group.pid = qMin(group.pid, e.pid);
             group.pids.append(e.pid);

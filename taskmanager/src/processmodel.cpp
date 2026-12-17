@@ -103,6 +103,10 @@ ProcessModel::ProcessModel(QObject *parent)
     if (size > 0) {
         m_pageSize = int(size);
     }
+    const long ticks = ::sysconf(_SC_CLK_TCK);
+    if (ticks > 0) {
+        m_clockTicks = ticks;
+    }
     m_ownUid = ::getuid();
     m_timer.setInterval(DefaultIntervalMs);
     connect(&m_timer, &QTimer::timeout, this, &ProcessModel::refresh);
@@ -395,6 +399,7 @@ QList<ProcEntry> ProcessModel::entries() const
         e.memory = residentBytes(row.stat, m_pageSize);
         e.disk = row.diskRate;
         e.gpu = row.gpuPercent;
+        e.cpuSeconds = double(row.stat.utime + row.stat.stime) / double(m_clockTicks);
         e.efficiency = isEfficiencyMode(row.stat);
         e.appId = row.app.id;
         e.appName = row.appName;

@@ -55,6 +55,8 @@ QVariant ProcessGroupsModel::data(const QModelIndex &index, int role) const
         return row.disk;
     case GpuRole:
         return row.gpu;
+    case CpuTimeRole:
+        return row.cpuSeconds;
     case EfficiencyRole:
         return row.efficiency;
     case StateRole:
@@ -86,6 +88,7 @@ QHash<int, QByteArray> ProcessGroupsModel::roleNames() const
         {MemoryRole, "memory"},
         {DiskRole, "disk"},
         {GpuRole, "gpu"},
+        {CpuTimeRole, "cpuTime"},
         {EfficiencyRole, "efficiency"},
         {StateRole, "state"},
         {ExpandedRole, "expanded"},
@@ -202,11 +205,13 @@ void ProcessGroupsModel::rebuild()
         key = SortKey::Gpu;
     } else if (m_sortColumn == QLatin1String("pid")) {
         key = SortKey::Pid;
+    } else if (m_sortColumn == QLatin1String("cputime")) {
+        key = SortKey::CpuTime;
     }
     const QList<DisplayRow> rows = m_source ? buildDisplayRows(m_source->entries(), m_expanded, key, m_sortDescending, m_filter)
                                             : QList<DisplayRow>();
     replaceRows(m_rows, rows, [](const DisplayRow &r) { return r.key; }, [](const DisplayRow &a, const DisplayRow &b) {
-        return a.cpu == b.cpu && a.memory == b.memory && a.disk == b.disk && a.gpu == b.gpu && a.count == b.count && a.state == b.state
+        return a.cpu == b.cpu && a.memory == b.memory && a.disk == b.disk && a.gpu == b.gpu && a.cpuSeconds == b.cpuSeconds && a.count == b.count && a.state == b.state
             && a.efficiency == b.efficiency && a.name == b.name && a.icon == b.icon && a.expanded == b.expanded && a.pids == b.pids;
     });
     Q_EMIT rowsRebuilt();

@@ -28,13 +28,15 @@ class Pages(unittest.TestCase):
         found = {}
         for body in loaders:
             page = re.search(r"\b(\w+Page) \{", body)
-            active = re.search(r"\n {24}active: root\.page === (\d+)\s*\n", body)
+            active = re.search(r"\n {24}active: root\.page === (\d+|root\.appHistoryPage)\s*\n", body)
             self.assertIsNotNone(page)
             self.assertIsNotNone(active, f"{page.group(1)} is not made on demand")
-            found[page.group(1)] = int(active.group(1))
+            found[page.group(1)] = active.group(1)
+        # App history: a tab of the Windows 10 look, after Settings
+        self.assertEqual(found.pop("AppHistoryPage"), "root.appHistoryPage")
         self.assertEqual(sorted(found), sorted(OTHERS))
         for index, name in enumerate(OTHERS, start=1):
-            self.assertEqual(found[name], index, name)
+            self.assertEqual(found[name], str(index), name)
 
     def test_no_page_binds_a_property_to_itself(self):
         # inside a Loader's component, "performance: performance" names the

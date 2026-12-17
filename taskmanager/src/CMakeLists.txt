@@ -53,6 +53,7 @@ qt_add_qml_module(raye-taskmanager
         PerformancePage.qml
         StartupPage.qml
         UsersPage.qml
+        AppHistoryPage.qml
         DetailsPage.qml
         ServicesPage.qml
         SettingsPage.qml)

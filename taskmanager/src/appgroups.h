@@ -77,6 +77,7 @@ struct ProcEntry {
     qlonglong memory = 0;
     double disk = -1.0; // bytes per second; -1 when it cannot be read
     double gpu = -1.0; // percent of the card; -1 when the driver gives none
+    double cpuSeconds = 0.0; // CPU time used since the process started
     bool efficiency = false;
     QString appId;
     QString appName;
@@ -98,13 +99,14 @@ struct DisplayRow {
     qlonglong memory = 0;
     double disk = -1.0;
     double gpu = -1.0;
+    double cpuSeconds = 0.0; // App history: every process of the group added up
     bool efficiency = false;
     char state = 'S';
     bool expanded = false;
     QList<int> pids;
 };
 
-enum class SortKey { Name, Cpu, Memory, Disk, Gpu, Pid };
+enum class SortKey { Name, Cpu, Memory, Disk, Gpu, Pid, CpuTime };
 
 // The rows of the Processes page: a header per section, an app row per
 // group (and its processes under it when expanded), and the background

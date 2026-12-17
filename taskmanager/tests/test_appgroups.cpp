@@ -186,6 +186,23 @@ private Q_SLOTS:
         QCOMPARE(buildDisplayRows({c}, {}, SortKey::Name, false, {}).at(1).gpu, -1.0);
     }
 
+    // App history (Windows 10 look): the CPU time an app used, every
+    // process of it added up, and sorted by it
+    void cpuTimeSumsPerApp()
+    {
+        ProcEntry a = proc(1, QStringLiteral("a"), QStringLiteral("org.writer"));
+        ProcEntry b = proc(2, QStringLiteral("b"), QStringLiteral("org.writer"));
+        ProcEntry c = proc(3, QStringLiteral("c"), QStringLiteral("org.game"));
+        a.cpuSeconds = 12.5;
+        b.cpuSeconds = 7.5;
+        c.cpuSeconds = 30;
+        QCOMPARE(proc(4, QStringLiteral("d")).cpuSeconds, 0.0);
+        const QList<DisplayRow> rows = buildDisplayRows({a, b, c}, {}, SortKey::CpuTime, true, {});
+        QCOMPARE(rows.at(1).name, QStringLiteral("game"));
+        QCOMPARE(rows.at(1).cpuSeconds, 30.0);
+        QCOMPARE(rows.at(2).cpuSeconds, 20.0);
+    }
+
     void aGroupNeverShowsMoreThanAHundredOfTheCard()
     {
         ProcEntry a = proc(1, QStringLiteral("a"), QStringLiteral("x.app"));

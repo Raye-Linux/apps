@@ -47,6 +47,7 @@ public:
         MemoryRole,
         DiskRole,
         GpuRole,
+        CpuTimeRole,
         EfficiencyRole,
         StateRole,
         ExpandedRole,

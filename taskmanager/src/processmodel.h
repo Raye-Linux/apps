@@ -214,6 +214,7 @@ private:
     qulonglong m_previousTotal = 0;
     bool m_firstSampleTaken = false;
     int m_pageSize = 4096;
+    long m_clockTicks = 100; // jiffies per second, for CPU time
     QString m_procRoot = QStringLiteral("/proc");
     QTimer m_timer;
 

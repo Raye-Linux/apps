@@ -2,11 +2,13 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 // The Task Manager's window: the search box along the top, the
-// navigation pane on the left, and one page at a time.
+// navigation pane on the left, and one page at a time. In the Windows 10
+// look (Tokens.windows10, rayeshellrc [Appearance] Look) the pages are
+// tabs along the top instead, in that layout's order, with App history.
 //
-// App history is not one of the pages: Linux keeps no per-app total
-// across sessions, and an empty page where Windows shows a month of
-// figures reads as a fault in the machine. See ../README.md.
+// App history shows the CPU time of the apps open now, since each one
+// started: Linux keeps no per-app total across sessions, so the page says
+// so rather than showing a month of figures it does not have.
 //
 // Every colour, radius, spacing and duration comes from Tokens, so the
 // window follows the user's accent and the Night/Day scheme with no
@@ -43,7 +45,18 @@ MicaWindow {
         { glyph: "details", text: i18nc("@title:tab", "Details") },
         { glyph: "services", text: i18nc("@title:tab", "Services") },
     ]
+    readonly property int processesPage: 0
+    readonly property int performancePage: 1
+    readonly property int startupPage: 2
+    readonly property int usersPage: 3
+    readonly property int detailsPage: 4
+    readonly property int servicesPage: 5
     readonly property int settingsPage: pages.length
+    readonly property int appHistoryPage: settingsPage + 1
+    // the tabs of the Windows 10 look, in its order
+    readonly property var tabOrder: [root.processesPage, root.performancePage, root.appHistoryPage, root.startupPage,
+                                     root.usersPage, root.detailsPage, root.servicesPage]
+    readonly property string appHistoryTitle: i18nc("@title:tab", "App history")
     property int page: Math.max(0, Math.min(prefs.startPage, pages.length))
     readonly property bool shown: root.visibility !== Window.Minimized && root.visibility !== Window.Hidden
     // the window's update speed: 1, 2 or 4 seconds, or none
@@ -89,7 +102,39 @@ MicaWindow {
                 anchors.centerIn: parent
                 width: Math.min(420, parent.width - 2 * Tokens.s8)
                 visible: root.page !== 1 && root.page !== 3 && root.page !== root.settingsPage
+                         && root.page !== root.appHistoryPage
                 placeholderText: i18nc("@info:placeholder", "Type a name or a process number to search")
+            }
+        }
+
+        // the tabs of the Windows 10 look
+        Item {
+            visible: Tokens.windows10
+            Layout.fillWidth: true
+            Layout.preferredHeight: Tokens.sizeControlHeight
+
+            Row {
+                id: tabBar
+                visible: Tokens.windows10
+                anchors.left: parent.left
+                anchors.leftMargin: Tokens.s3
+                anchors.bottom: parent.bottom
+                spacing: 0
+
+                Repeater {
+                    model: root.tabOrder
+                    delegate: TabButton {
+                        required property int modelData
+                        text: modelData === root.appHistoryPage ? root.appHistoryTitle : root.pages[modelData].text
+                        selected: root.page === modelData
+                        onClicked: root.page = modelData
+                    }
+                }
+                TabButton {
+                    text: i18nc("@title:tab", "Settings")
+                    selected: root.page === root.settingsPage
+                    onClicked: root.page = root.settingsPage
+                }
             }
         }
 
@@ -100,6 +145,7 @@ MicaWindow {
 
             // the navigation pane
             ColumnLayout {
+                visible: !Tokens.windows10
                 Layout.fillHeight: true
                 Layout.fillWidth: false
                 Layout.preferredWidth: prefs.navOpen ? 252 : 48 + Tokens.s2
@@ -221,8 +267,48 @@ MicaWindow {
                             onSpeedChosen: (value) => prefs.speed = value
                         }
                     }
+                    Loader {
+                        active: root.page === root.appHistoryPage
+                        sourceComponent: AppHistoryPage {
+                            model: processes
+                            title: root.appHistoryTitle
+                        }
+                    }
                 }
             }
+        }
+    }
+
+    // a tab of the Windows 10 look: flat, the chosen one on the page's
+    // layer with a line around it and an accent mark along its top
+    component TabButton: QQC2.AbstractButton {
+        id: tab
+        property bool selected: false
+        implicitWidth: label.implicitWidth + 2 * Tokens.s5
+        implicitHeight: Tokens.sizeControlHeight
+        hoverEnabled: true
+        focusPolicy: Qt.StrongFocus
+        Accessible.role: Accessible.PageTab
+        Accessible.name: text
+        Accessible.selected: selected
+        background: Rectangle {
+            color: tab.selected ? Tokens.bgLayer : tab.hovered ? Tokens.fillSubtleHover : "transparent"
+            border.width: tab.selected ? 1 : 0
+            border.color: Tokens.strokeCard
+            Rectangle {
+                visible: tab.selected
+                width: parent.width
+                height: 2
+                color: Tokens.accent
+            }
+        }
+        contentItem: Text {
+            id: label
+            text: tab.text
+            font: Tokens.body
+            color: tab.selected ? Tokens.textPrimary : Tokens.textSecondary
+            horizontalAlignment: Text.AlignHCenter
+            verticalAlignment: Text.AlignVCenter
         }
     }
 
