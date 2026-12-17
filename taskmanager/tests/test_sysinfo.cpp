@@ -28,6 +28,34 @@ class TestSysInfo : public QObject
     Q_OBJECT
 
 private Q_SLOTS:
+    // one graph per logical processor: the lines after the first
+    void eachLogicalProcessorHasItsOwnPercent()
+    {
+        const QList<CpuTimes> before = parseCpuTimes("cpu  100 0 100 800 0 0 0 0 0 0\n"
+                                                     "cpu0 50 0 50 400 0 0 0 0 0 0\n"
+                                                     "cpu1 50 0 50 400 0 0 0 0 0 0\n");
+        const QList<CpuTimes> after = parseCpuTimes("cpu  200 0 100 900 0 0 0 0 0 0\n"
+                                                    "cpu0 150 0 50 400 0 0 0 0 0 0\n"
+                                                    "cpu1 50 0 50 500 0 0 0 0 0 0\n");
+        const QList<double> p = corePercents(before, after);
+        QCOMPARE(p.size(), 2);
+        QCOMPARE(p.at(0), 100.0);
+        QCOMPARE(p.at(1), 0.0);
+    }
+
+    // a processor taken offline or brought up between two readings
+    void aChangedProcessorCountIsNotAnError()
+    {
+        const QList<CpuTimes> two = parseCpuTimes("cpu  1 0 0 1 0 0 0 0 0 0\ncpu0 1 0 0 0 0 0 0 0 0 0\ncpu1 0 0 0 1 0 0 0 0 0 0\n");
+        const QList<CpuTimes> three = parseCpuTimes("cpu  2 0 0 2 0 0 0 0 0 0\ncpu0 2 0 0 0 0 0 0 0 0 0\n"
+                                                    "cpu1 0 0 0 2 0 0 0 0 0 0\ncpu2 0 0 0 0 0 0 0 0 0 0\n");
+        QCOMPARE(corePercents(two, three).size(), 3);
+        QCOMPARE(corePercents(three, two).size(), 2);
+        QVERIFY(corePercents({}, two).size() == 2);
+        QCOMPARE(corePercents({}, two).at(0), 0.0);
+        QVERIFY(corePercents(two, {}).isEmpty());
+    }
+
     void cpuLinesInOrder()
     {
         const QByteArray stat = "cpu  100 0 50 800 50 0 0 0 0 0\n"

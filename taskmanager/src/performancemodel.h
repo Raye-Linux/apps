@@ -31,6 +31,9 @@ class PerformanceModel : public QObject
 
     Q_PROPERTY(double cpuPercent READ cpuPercent NOTIFY sampled)
     Q_PROPERTY(QVariantList cpuHistory READ cpuHistory NOTIFY sampled)
+    // one history per logical processor, kept only while trackCores is on
+    Q_PROPERTY(bool trackCores READ trackCores WRITE setTrackCores NOTIFY trackCoresChanged)
+    Q_PROPERTY(QVariantList coreHistories READ coreHistories NOTIFY sampled)
     Q_PROPERTY(int cpuMhz READ cpuMhz NOTIFY sampled)
     Q_PROPERTY(QVariantMap cpuInfo READ cpuInfo CONSTANT)
     Q_PROPERTY(qulonglong uptimeSeconds READ uptimeSeconds NOTIFY sampled)
@@ -63,6 +66,9 @@ public:
 
     double cpuPercent() const;
     QVariantList cpuHistory() const;
+    bool trackCores() const;
+    void setTrackCores(bool on);
+    QVariantList coreHistories() const;
     int cpuMhz() const;
     QVariantMap cpuInfo() const;
     qulonglong uptimeSeconds() const;
@@ -82,6 +88,7 @@ public:
 
 Q_SIGNALS:
     void activeChanged();
+    void trackCoresChanged();
     void sampled();
 
 private:
@@ -104,6 +111,9 @@ private:
     bool m_pciIdsRead = false;
 
     CpuTimes m_cpuBefore;
+    bool m_trackCores = false;
+    QList<CpuTimes> m_coresBefore;
+    QList<Series> m_coreSeries;
     double m_cpu = 0.0;
     Series m_cpuSeries;
     int m_mhz = 0;

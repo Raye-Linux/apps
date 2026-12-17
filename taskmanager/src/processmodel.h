@@ -14,12 +14,15 @@
 #pragma once
 
 #include "appgroups.h"
+#include "gpuusage.h"
 #include "proctable.h"
 
 #include "rowdiff.h"
 
 #include <QAbstractListModel>
 #include <QHash>
+#include <QPointer>
+#include <QProcess>
 #include <QQmlEngine>
 #include <QTimer>
 #include <QVariantList>
@@ -157,6 +160,7 @@ private:
         double cpuPercent = 0.0;
         uint uid = 0;
         double diskRate = -1.0;
+        double gpuPercent = -1.0; // -1: no driver gave a figure
         AppUnit app;
         QString name;
         QString appName;
@@ -184,6 +188,15 @@ private:
     QList<Row> m_rows;
     QHash<int, Known> m_known;
     QHash<int, qulonglong> m_previousIo;
+    // the graphics clients a process had at the last reading, by pid;
+    // a process with none is looked at again only every fifth reading
+    QHash<int, QList<DrmClient>> m_previousDrm;
+    int m_gpuRound = 0;
+    // `nvidia-smi pmon` runs while the window shows and NVIDIA's driver is loaded
+    QPointer<QProcess> m_pmon;
+    QHash<int, int> m_nvidiaProcesses;
+    void startNvidiaPmon();
+    void stopNvidiaPmon();
     QHash<QString, AppLabel> m_labels;
     // Start entries of Windows programs, by StartupWMClass (the .exe name)
     QHash<QString, AppLabel> m_windowsEntries;

@@ -32,6 +32,15 @@ qulonglong readNumber(const QString &path)
 }
 }
 
+QList<double> corePercents(const QList<CpuTimes> &before, const QList<CpuTimes> &after)
+{
+    QList<double> out;
+    for (int i = 1; i < after.size(); ++i) {
+        out.append(i < before.size() && before.at(i).isValid() ? busyPercent(before.at(i), after.at(i)) : 0.0);
+    }
+    return out;
+}
+
 QList<CpuTimes> parseCpuTimes(const QByteArray &procStat)
 {
     QList<CpuTimes> out;

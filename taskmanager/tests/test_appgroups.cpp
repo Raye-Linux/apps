@@ -174,6 +174,37 @@ private Q_SLOTS:
         QCOMPARE(buildDisplayRows({c}, {}, SortKey::Name, false, {}).at(1).disk, -1.0);
     }
 
+    void gpuSumsOnlyWhatIsKnownAndHasNoValueByDefault()
+    {
+        ProcEntry a = proc(1, QStringLiteral("a"), QStringLiteral("x.app"));
+        ProcEntry b = proc(2, QStringLiteral("b"), QStringLiteral("x.app"));
+        a.gpu = 30;
+        b.gpu = -1;
+        QCOMPARE(buildDisplayRows({a, b}, {}, SortKey::Name, false, {}).at(1).gpu, 30.0);
+        ProcEntry c = proc(3, QStringLiteral("c"));
+        QCOMPARE(c.gpu, -1.0);
+        QCOMPARE(buildDisplayRows({c}, {}, SortKey::Name, false, {}).at(1).gpu, -1.0);
+    }
+
+    void aGroupNeverShowsMoreThanAHundredOfTheCard()
+    {
+        ProcEntry a = proc(1, QStringLiteral("a"), QStringLiteral("x.app"));
+        ProcEntry b = proc(2, QStringLiteral("b"), QStringLiteral("x.app"));
+        a.gpu = 70;
+        b.gpu = 60;
+        QCOMPARE(buildDisplayRows({a, b}, {}, SortKey::Name, false, {}).at(1).gpu, 100.0);
+    }
+
+    void gpuColumnSorts()
+    {
+        ProcEntry a = proc(1, QStringLiteral("a"));
+        ProcEntry b = proc(2, QStringLiteral("b"));
+        a.gpu = 5;
+        b.gpu = 50;
+        const QList<DisplayRow> rows = buildDisplayRows({a, b}, {}, SortKey::Gpu, true, {});
+        QCOMPARE(rows.at(1).name, QStringLiteral("b"));
+    }
+
     void treeOfDescendants()
     {
         const QHash<int, int> parent = {{2, 1}, {3, 2}, {4, 2}, {5, 9}, {6, 4}};

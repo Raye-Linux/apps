@@ -27,7 +27,7 @@ class ProcessGroupsModel : public DiffableListModel
 
     Q_PROPERTY(Raye::TaskManager::ProcessModel *source READ source WRITE setSource NOTIFY sourceChanged)
     Q_PROPERTY(QString filter READ filter WRITE setFilter NOTIFY filterChanged)
-    // "name", "cpu", "memory", "disk", "pid"
+    // "name", "cpu", "memory", "disk", "gpu", "pid"
     Q_PROPERTY(QString sortColumn READ sortColumn WRITE setSortColumn NOTIFY sortChanged)
     Q_PROPERTY(bool sortDescending READ sortDescending WRITE setSortDescending NOTIFY sortChanged)
     // machine totals of what is listed, for the column headings
@@ -46,6 +46,7 @@ public:
         CpuRole,
         MemoryRole,
         DiskRole,
+        GpuRole,
         EfficiencyRole,
         StateRole,
         ExpandedRole,

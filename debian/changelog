@@ -1,3 +1,12 @@
+raye-apps (1.0.5) resolute; urgency=medium
+
+  * Task Manager has a GPU column per process: AMD and Intel from the DRM
+    fdinfo of each process, NVIDIA from nvidia-smi pmon; a machine whose
+    driver gives neither shows dashes.
+  * Task Manager can draw one graph per logical processor on the CPU page.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Wed, 17 Dec 2026 07:30:00 +0000
+
 raye-apps (1.0.4) resolute; urgency=medium
 
   * Task Manager shows the load and memory of an NVIDIA card on the

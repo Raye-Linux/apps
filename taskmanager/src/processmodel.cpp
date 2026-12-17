@@ -266,12 +266,64 @@ bool ProcessModel::active() const
     return m_active;
 }
 
+void ProcessModel::startNvidiaPmon()
+{
+    if (m_pmon || !QFile::exists(QStringLiteral("/proc/driver/nvidia/version"))) {
+        return;
+    }
+    const QString program = QStandardPaths::findExecutable(QStringLiteral("nvidia-smi"));
+    if (program.isEmpty()) {
+        return;
+    }
+    QProcess *pmon = new QProcess(this);
+    m_pmon = pmon;
+    connect(pmon, &QProcess::readyReadStandardOutput, this, [this, pmon] {
+        // pmon writes one sample a second as one block of lines: what
+        // arrived together is the current figure of every process
+        QByteArray block;
+        while (pmon->canReadLine()) {
+            block += pmon->readLine();
+        }
+        if (!block.isEmpty()) {
+            m_nvidiaProcesses = parseNvidiaPmon(block);
+        }
+    });
+    connect(pmon, &QProcess::finished, this, [this, pmon] {
+        if (m_pmon == pmon) {
+            m_nvidiaProcesses.clear();
+        }
+        pmon->deleteLater();
+    });
+    connect(pmon, &QProcess::errorOccurred, this, [pmon](QProcess::ProcessError e) {
+        if (e == QProcess::FailedToStart) {
+            pmon->deleteLater();
+        }
+    });
+    pmon->start(program, nvidiaPmonArguments());
+}
+
+void ProcessModel::stopNvidiaPmon()
+{
+    if (!m_pmon) {
+        return;
+    }
+    QProcess *pmon = m_pmon;
+    m_pmon = nullptr;
+    m_nvidiaProcesses.clear();
+    pmon->disconnect(this);
+    connect(pmon, &QProcess::finished, pmon, &QObject::deleteLater);
+    pmon->terminate();
+}
+
 void ProcessModel::setActive(bool active)
 {
     if (active == m_active) {
         return;
     }
     m_active = active;
+    if (!active) {
+        stopNvidiaPmon();
+    }
     m_timer.setInterval(active ? m_intervalMs : IdleIntervalMs);
     Q_EMIT activeChanged();
     if (active) {
@@ -342,6 +394,7 @@ QList<ProcEntry> ProcessModel::entries() const
         e.cpu = row.cpuPercent;
         e.memory = residentBytes(row.stat, m_pageSize);
         e.disk = row.diskRate;
+        e.gpu = row.gpuPercent;
         e.efficiency = isEfficiencyMode(row.stat);
         e.appId = row.app.id;
         e.appName = row.appName;
@@ -447,6 +500,9 @@ void ProcessModel::refresh()
     QHash<int, ProcStat> sample;
     QHash<int, Known> known;
     QHash<int, qulonglong> io;
+    QHash<int, QList<DrmClient>> drm;
+    bool gpuKnown = !m_nvidiaProcesses.isEmpty();
+    ++m_gpuRound;
     const QStringList entries = QDir(m_procRoot).entryList(QDir::Dirs | QDir::NoDotAndDotDot, QDir::NoSort);
     for (const QString &entry : entries) {
         bool numeric = false;
@@ -521,7 +577,36 @@ void ProcessModel::refresh()
                 }
             }
         }
+        if (k.uid == m_ownUid) {
+            const auto hadClients = m_previousDrm.constFind(pid);
+            const bool seenBefore = hadClients != m_previousDrm.constEnd();
+            if ((seenBefore && !hadClients->isEmpty()) || (pid + m_gpuRound) % 5 == 0 || !m_firstSampleTaken) {
+                const QList<DrmClient> clients = readDrmClients(dir);
+                drm.insert(pid, clients);
+                if (!clients.isEmpty()) {
+                    gpuKnown = true;
+                    row.gpuPercent = seenBefore && before != m_previous.constEnd() && before->startTime == stat.startTime
+                                         ? gpuPercent(*hadClients, clients, seconds)
+                                         : 0.0;
+                }
+            } else if (seenBefore) {
+                drm.insert(pid, {});
+            }
+        }
+        if (const auto smi = m_nvidiaProcesses.constFind(pid); smi != m_nvidiaProcesses.constEnd()) {
+            row.gpuPercent = combineGpu(row.gpuPercent, *smi);
+        }
         rows.append(row);
+    }
+    // a column with no source at all shows dashes, not a 0 nobody measured
+    for (Row &row : rows) {
+        if (gpuKnown && row.gpuPercent < 0 && row.uid == m_ownUid) {
+            row.gpuPercent = 0.0;
+        }
+    }
+    m_previousDrm = drm;
+    if (m_active) {
+        startNvidiaPmon();
     }
 
     const int was = int(m_all.size());

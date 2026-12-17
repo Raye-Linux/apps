@@ -35,37 +35,41 @@ QStringList listValue(const QString &value)
     return out;
 }
 
-bool lessByKey(SortKey key, const QString &nameA, double cpuA, qlonglong memA, double diskA, int pidA, const QString &nameB,
-               double cpuB, qlonglong memB, double diskB, int pidB)
+bool lessByKey(SortKey key, const DisplayRow &a, const DisplayRow &b)
 {
     switch (key) {
     case SortKey::Cpu:
-        if (cpuA != cpuB) {
-            return cpuA < cpuB;
+        if (a.cpu != b.cpu) {
+            return a.cpu < b.cpu;
         }
         break;
     case SortKey::Memory:
-        if (memA != memB) {
-            return memA < memB;
+        if (a.memory != b.memory) {
+            return a.memory < b.memory;
         }
         break;
     case SortKey::Disk:
-        if (diskA != diskB) {
-            return diskA < diskB;
+        if (a.disk != b.disk) {
+            return a.disk < b.disk;
+        }
+        break;
+    case SortKey::Gpu:
+        if (a.gpu != b.gpu) {
+            return a.gpu < b.gpu;
         }
         break;
     case SortKey::Pid:
-        return pidA < pidB;
+        return a.pid < b.pid;
     case SortKey::Name:
         break;
     }
     // not localeAwareCompare: this runs thousands of times a second, and
     // process names are plain enough for a case-blind compare
-    const int byName = nameA.compare(nameB, Qt::CaseInsensitive);
+    const int byName = a.name.compare(b.name, Qt::CaseInsensitive);
     if (byName != 0) {
         return byName < 0;
     }
-    return pidA < pidB;
+    return a.pid < b.pid;
 }
 
 DisplayRow rowOf(const ProcEntry &e, DisplayRow::Kind kind, int section)
@@ -80,6 +84,7 @@ DisplayRow rowOf(const ProcEntry &e, DisplayRow::Kind kind, int section)
     r.cpu = e.cpu;
     r.memory = e.memory;
     r.disk = e.disk;
+    r.gpu = e.gpu;
     r.efficiency = e.efficiency;
     r.state = e.state;
     r.pids = {e.pid};
@@ -255,8 +260,8 @@ QList<DisplayRow> buildDisplayRows(const QList<ProcEntry> &entries, const QSet<Q
     QHash<QString, QList<DisplayRow>> children;
 
     const auto less = [key, descending](const DisplayRow &a, const DisplayRow &b) {
-        const bool l = lessByKey(key, a.name, a.cpu, a.memory, a.disk, a.pid, b.name, b.cpu, b.memory, b.disk, b.pid);
-        const bool g = lessByKey(key, b.name, b.cpu, b.memory, b.disk, b.pid, a.name, a.cpu, a.memory, a.disk, a.pid);
+        const bool l = lessByKey(key, a, b);
+        const bool g = lessByKey(key, b, a);
         return descending ? g : l;
     };
 
@@ -278,6 +283,8 @@ QList<DisplayRow> buildDisplayRows(const QList<ProcEntry> &entries, const QSet<Q
         QList<DisplayRow> kids;
         bool anyKnownDisk = false;
         double disk = 0;
+        bool anyKnownGpu = false;
+        double gpu = 0;
         for (const ProcEntry &e : members) {
             group.count++;
             group.cpu += e.cpu;
@@ -289,6 +296,10 @@ QList<DisplayRow> buildDisplayRows(const QList<ProcEntry> &entries, const QSet<Q
                 anyKnownDisk = true;
                 disk += e.disk;
             }
+            if (e.gpu >= 0) {
+                anyKnownGpu = true;
+                gpu += e.gpu;
+            }
             if (nameMatches || matches(e, text)) {
                 kids.append(rowOf(e, DisplayRow::Child, section));
             }
@@ -297,6 +308,7 @@ QList<DisplayRow> buildDisplayRows(const QList<ProcEntry> &entries, const QSet<Q
             continue;
         }
         group.disk = anyKnownDisk ? disk : -1.0;
+        group.gpu = anyKnownGpu ? qMin(100.0, gpu) : -1.0;
         std::sort(group.pids.begin(), group.pids.end());
         // a group found through one of its processes opens, so the match shows
         group.expanded = expanded.contains(group.key) || !nameMatches;

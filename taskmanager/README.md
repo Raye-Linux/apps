@@ -96,11 +96,24 @@ the Performance page.
 another user's process is `Permission denied`, and that row shows a dash
 rather than a 0 that was never measured.
 
-**GPU, per process**, needs the DRM fdinfo of every process, which only
-some drivers fill. The card's own load is on the Performance page when
-its driver gives one (`gpu_busy_percent`), and the page says so when not.
-NVIDIA's own driver gives none in sysfs: one `nvidia-smi` prints a line a
-second while the window shows, and the card's load and memory come from it.
+**GPU, per process**, is read where the driver gives it: AMD, Intel (i915
+and Xe) and the other DRM drivers print what each client of the card used
+in `/proc/<pid>/fdinfo/<fd>` (`drm-engine-<name>` in nanoseconds, or Xe's
+cycles with their own total), and the share of a process is that of its
+busiest engine, as Windows shows it. Only descriptors pointing at
+`/dev/dri` are read, a process with none is looked at again every fifth
+reading, and the own user's processes are the ones readable. NVIDIA's
+driver prints nothing there: `nvidia-smi pmon` gives a share per process
+while the window shows. With neither source on the machine the column is
+dashes, never a 0 nobody measured. The card's own load is on the
+Performance page when its driver gives one (`gpu_busy_percent`); Intel's
+integrated cards give none, and the page says so. NVIDIA's own driver gives
+none in sysfs either: one `nvidia-smi` prints a line a second while the
+window shows, and the card's load and memory come from it.
+
+**One graph per logical processor** is an option on the CPU page, kept
+between runs. The processors' histories are only kept while it is on and
+the CPU page is shown.
 
 ## Efficiency mode: measured, and one-way
 

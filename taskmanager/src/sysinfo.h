@@ -35,6 +35,11 @@ QList<CpuTimes> parseCpuTimes(const QByteArray &procStat);
 // Busy share between two samples, 0 to 100.
 double busyPercent(const CpuTimes &before, const CpuTimes &after);
 
+// Busy share of each logical processor between two parseCpuTimes() results
+// (the machine's own line is skipped). One entry per processor of after;
+// one with no earlier reading, because it was brought online since, is 0.
+QList<double> corePercents(const QList<CpuTimes> &before, const QList<CpuTimes> &after);
+
 // Fields of /proc/meminfo, in bytes.
 struct MemInfo {
     qulonglong total = 0;

@@ -4,11 +4,12 @@
 // The Processes page: apps with their processes under them, then the
 // background processes, and the two actions on the selected row.
 //
-// No Network or GPU column: the kernel keeps no per-process byte count
-// for the network, and no per-process figure for the graphics card that
-// every driver gives. The machine's totals are on the Performance page.
+// No Network column: the kernel keeps no per-process byte count for the
+// network. The machine's totals are on the Performance page.
 // Disk is read from /proc/<pid>/io, which only the owner may read: a row
-// of another user shows a dash, not a 0 that was never measured.
+// of another user shows a dash, not a 0 that was never measured. GPU is
+// read from the DRM fdinfo of AMD and Intel and from nvidia-smi for
+// NVIDIA; a machine whose driver gives neither shows dashes.
 
 pragma ComponentBehavior: Bound
 
@@ -38,6 +39,14 @@ Item {
     // one width per column, for the headings and the rows alike
     readonly property int statusWidth: 136
     readonly property int figureWidth: 96
+
+    // the busiest card, or -1 when no driver says how busy any is
+    readonly property real gpuLoad: {
+        let busiest = -1
+        for (const g of page.performance.gpus)
+            busiest = Math.max(busiest, g.busy)
+        return busiest
+    }
 
     signal runTaskRequested()
 
@@ -139,6 +148,17 @@ Item {
                         text: i18nc("@title:column disk reads and writes", "Disk")
                         total: Fmt.percent(page.performance.diskPercent)
                         busy: page.performance.diskPercent >= 80
+                        sortColumn: groups.sortColumn
+                        sortDescending: groups.sortDescending
+                        onSortRequested: (c, d) => page.sortBy(c, d)
+                    }
+                    HeaderCell {
+                        Layout.preferredWidth: page.figureWidth
+                        column: "gpu"
+                        text: i18nc("@title:column share of the graphics card", "GPU")
+                        readonly property real load: page.gpuLoad
+                        total: load < 0 ? " " : Fmt.percent(load)
+                        busy: load >= 80
                         sortColumn: groups.sortColumn
                         sortDescending: groups.sortDescending
                         onSortRequested: (c, d) => page.sortBy(c, d)

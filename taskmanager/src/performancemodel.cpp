@@ -107,6 +107,14 @@ void PerformanceModel::refresh()
         m_cpuBefore = cpu.first();
     }
     m_cpuSeries.push(m_cpu, HistoryLength);
+    if (m_trackCores) {
+        const QList<double> cores = corePercents(m_coresBefore, cpu);
+        m_coresBefore = cpu;
+        m_coreSeries.resize(cores.size());
+        for (int i = 0; i < cores.size(); ++i) {
+            m_coreSeries[i].push(cores.at(i), HistoryLength);
+        }
+    }
     m_mhz = currentMhz(QStringLiteral("/sys"));
     if (m_mhz == 0) {
         m_mhz = cpuinfoMhz(readWhole(QStringLiteral("/proc/cpuinfo")));
@@ -296,6 +304,32 @@ void PerformanceModel::stopNvidiaSmi()
 double PerformanceModel::cpuPercent() const
 {
     return m_cpu;
+}
+
+bool PerformanceModel::trackCores() const
+{
+    return m_trackCores;
+}
+
+void PerformanceModel::setTrackCores(bool on)
+{
+    if (on == m_trackCores) {
+        return;
+    }
+    m_trackCores = on;
+    // nothing is kept while it is off, and a reading taken long ago is no past
+    m_coresBefore.clear();
+    m_coreSeries.clear();
+    Q_EMIT trackCoresChanged();
+}
+
+QVariantList PerformanceModel::coreHistories() const
+{
+    QVariantList out;
+    for (const Series &s : m_coreSeries) {
+        out.append(QVariant::fromValue(s.toList()));
+    }
+    return out;
 }
 
 QVariantList PerformanceModel::cpuHistory() const

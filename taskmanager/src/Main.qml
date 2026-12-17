@@ -55,6 +55,7 @@ MicaWindow {
         property int startPage: 0
         property string speed: "normal"
         property bool navOpen: true
+        property bool perCore: false
     }
 
     ProcessModel {
@@ -176,6 +177,8 @@ MicaWindow {
                         sourceComponent: PerformancePage {
                             performance: performanceModel
                             processCount: processes.totalCount
+                            perCore: prefs.perCore
+                            onPerCoreToggled: (on) => prefs.perCore = on
                             onRunTaskRequested: runSheet.open()
                         }
                     }

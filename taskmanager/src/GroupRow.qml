@@ -25,6 +25,7 @@ Item {
     required property real cpu
     required property double memory
     required property real disk
+    required property real gpu
     required property bool efficiency
     required property string state
     required property bool expanded
@@ -151,6 +152,12 @@ Item {
             // another user's process: its disk use cannot be read
             text: row.disk < 0 ? "—" : Fmt.rate(row.disk)
             heat: row.disk / 10485760
+        }
+        Figure {
+            width: row.figureWidth
+            // no driver gave a figure for this process: a dash, not a 0
+            text: row.gpu < 0 ? "—" : Fmt.percent(row.gpu)
+            heat: row.gpu / 25
         }
     }
 

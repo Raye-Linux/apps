@@ -19,8 +19,19 @@ Item {
     required property PerformanceModel performance
     property int processCount: 0
     property string current: "cpu"
+    // one graph per logical processor instead of one for the whole CPU
+    property bool perCore: false
+    readonly property bool coresShown: perCore && current === "cpu" && performance.coreHistories.length > 1
 
     signal runTaskRequested()
+    signal perCoreToggled(bool on)
+
+    // the processors' histories are only kept while they are looked at
+    Binding {
+        target: page.performance
+        property: "trackCores"
+        value: page.perCore && page.current === "cpu"
+    }
 
     readonly property var mem: performance.memory
     readonly property var cpuInfo: performance.cpuInfo
@@ -200,11 +211,38 @@ Item {
                         }
                     }
 
+                    CheckRow {
+                        visible: page.current === "cpu" && page.cpuInfo.logical > 1
+                        text: i18nc("@option:check show a graph for each logical processor", "One graph per logical processor")
+                        checked: page.perCore
+                        onToggled: page.perCoreToggled(checked)
+                    }
+
+                    GridLayout {
+                        Layout.fillWidth: true
+                        visible: page.coresShown
+                        readonly property int cores: page.performance.coreHistories.length
+                        columns: Math.max(1, Math.ceil(Math.sqrt(cores)))
+                        columnSpacing: Tokens.s2
+                        rowSpacing: Tokens.s2
+                        Repeater {
+                            model: page.performance.coreHistories.length
+                            delegate: Graph {
+                                required property int index
+                                Layout.fillWidth: true
+                                Layout.preferredHeight: Math.max(60, (page.height * 0.42) / Math.ceil(Math.sqrt(page.performance.coreHistories.length)))
+                                values: page.performance.coreHistories[index] ?? []
+                                color: page.cpuColor
+                                Accessible.name: i18nc("@info:tooltip the graph of one logical processor, its number", "Logical processor %1", index)
+                            }
+                        }
+                    }
+
                     Graph {
                         id: bigGraph
                         Layout.fillWidth: true
                         Layout.preferredHeight: Math.max(200, page.height * 0.42)
-                        visible: !page.gpu || page.gpu.busy >= 0
+                        visible: !page.coresShown && (!page.gpu || page.gpu.busy >= 0)
                         values: page.current === "cpu" ? page.performance.cpuHistory
                               : page.current === "memory" ? page.performance.memoryHistory
                               : page.disk ? page.disk.history
@@ -226,7 +264,7 @@ Item {
 
                     RowLayout {
                         Layout.fillWidth: true
-                        visible: bigGraph.visible
+                        visible: bigGraph.visible || page.coresShown
                         QQC2.Label {
                             Layout.fillWidth: true
                             text: i18nc("@label under a graph: how far back it goes", "60 seconds")

@@ -30,6 +30,21 @@ class Performance(unittest.TestCase):
         for name in ("diskList", "adapterList", "gpuList"):
             self.assertRegex(header, rf"Q_PROPERTY\(QAbstractItemModel \*{name} READ \w+ CONSTANT\)")
 
+    def test_one_graph_per_logical_processor_is_an_option_kept_between_runs(self):
+        main = (SRC / "Main.qml").read_text()
+        self.assertRegex(main, r"property bool perCore:\s*false")
+        self.assertIn("perCore: prefs.perCore", main)
+        self.assertIn("onPerCoreToggled: (on) => prefs.perCore = on", main)
+        # the processors' histories are only kept while the grid shows
+        self.assertRegex(self.page, r"property:\s*\"trackCores\"")
+        self.assertIn("model: page.performance.coreHistories.length", self.page)
+        header = (SRC / "performancemodel.h").read_text()
+        self.assertIn("Q_PROPERTY(QVariantList coreHistories", header)
+        self.assertIn("Q_PROPERTY(bool trackCores", header)
+
+    def test_the_single_graph_stays_when_the_option_is_off(self):
+        self.assertRegex(self.page, r"id: bigGraph[\s\S]*?visible: !page\.coresShown")
+
 
 if __name__ == "__main__":
     unittest.main()

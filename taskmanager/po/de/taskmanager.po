@@ -865,3 +865,15 @@ msgctxt "@item what runs Windows programs, shown in place of its own processes"
 msgid "Windows programs support"
 msgstr "Unterstützung für Windows-Programme"
 
+
+msgctxt "@title:column share of the graphics card"
+msgid "GPU"
+msgstr "GPU"
+
+msgctxt "@option:check show a graph for each logical processor"
+msgid "One graph per logical processor"
+msgstr "Ein Diagramm pro logischem Prozessor"
+
+msgctxt "@info:tooltip the graph of one logical processor, its number"
+msgid "Logical processor %1"
+msgstr "Logischer Prozessor %1"
