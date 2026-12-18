@@ -877,3 +877,15 @@ msgstr "Um gráfico por processador lógico"
 msgctxt "@info:tooltip the graph of one logical processor, its number"
 msgid "Logical processor %1"
 msgstr "Processador lógico %1"
+
+msgctxt "@title:tab"
+msgid "App history"
+msgstr "Histórico de aplicativos"
+
+msgctxt "@info"
+msgid "CPU time used by the apps open now, since each one started. Linux keeps no history for apps that are closed."
+msgstr "Tempo de CPU usado pelos aplicativos abertos, desde que cada um foi iniciado. O Linux não guarda histórico de aplicativos fechados."
+
+msgctxt "@title:column processor time used"
+msgid "CPU time"
+msgstr "Tempo de CPU"

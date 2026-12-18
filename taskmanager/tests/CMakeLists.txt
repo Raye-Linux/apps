@@ -33,3 +33,5 @@ add_test(NAME raye-taskmanager/french
          COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_french.py)
 add_test(NAME raye-taskmanager/pages
          COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_pages.py)
+add_test(NAME raye-taskmanager/windows10-tabs
+         COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_windows10_tabs.py)

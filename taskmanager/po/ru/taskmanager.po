@@ -877,3 +877,15 @@ msgstr "Один график на логический процессор"
 msgctxt "@info:tooltip the graph of one logical processor, its number"
 msgid "Logical processor %1"
 msgstr "Логический процессор %1"
+
+msgctxt "@title:tab"
+msgid "App history"
+msgstr "Журнал приложений"
+
+msgctxt "@info"
+msgid "CPU time used by the apps open now, since each one started. Linux keeps no history for apps that are closed."
+msgstr "Время ЦП, использованное открытыми приложениями с момента их запуска. Linux не хранит журнал для закрытых приложений."
+
+msgctxt "@title:column processor time used"
+msgid "CPU time"
+msgstr "Время ЦП"
