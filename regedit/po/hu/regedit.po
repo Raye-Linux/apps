@@ -1,0 +1,666 @@
+# hu translation of regedit.
+# This file is distributed under the same license as the Raye packages.
+msgid ""
+msgstr ""
+"Project-Id-Version: regedit\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: regedit/src/Main.qml:23 regedit/src/main.cpp:29
+#, kde-format
+msgid "Registry Editor"
+msgstr ""
+
+#: regedit/src/Main.qml:112
+#, kde-format
+msgctxt "@item the name a new value starts with"
+msgid "New value"
+msgstr ""
+
+#: regedit/src/Main.qml:120
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import…"
+msgstr ""
+
+#: regedit/src/Main.qml:121 regedit/src/Main.qml:438
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export…"
+msgstr ""
+
+#: regedit/src/Main.qml:123
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Exit"
+msgstr ""
+
+#: regedit/src/Main.qml:126
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Text value"
+msgstr ""
+
+#: regedit/src/Main.qml:127
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Number value"
+msgstr ""
+
+#: regedit/src/Main.qml:128
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Yes/No value"
+msgstr ""
+
+#: regedit/src/Main.qml:129
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "List value"
+msgstr ""
+
+#: regedit/src/Main.qml:132 regedit/src/Main.qml:424
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Modify…"
+msgstr ""
+
+#: regedit/src/Main.qml:132
+#, kde-format
+msgctxt "@item shortcut"
+msgid "Enter"
+msgstr ""
+
+#: regedit/src/Main.qml:136 regedit/src/Main.qml:426
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete"
+msgstr ""
+
+#: regedit/src/Main.qml:136
+#, kde-format
+msgctxt "@item shortcut"
+msgid "Del"
+msgstr ""
+
+#: regedit/src/Main.qml:137
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Undo"
+msgstr ""
+
+#: regedit/src/Main.qml:137
+#, kde-format
+msgctxt "@item shortcut"
+msgid "Ctrl+Z"
+msgstr ""
+
+#: regedit/src/Main.qml:139 regedit/src/Main.qml:440
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy key name"
+msgstr ""
+
+#: regedit/src/Main.qml:141
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Find…"
+msgstr ""
+
+#: regedit/src/Main.qml:141
+#, kde-format
+msgctxt "@item shortcut"
+msgid "Ctrl+F"
+msgstr ""
+
+#: regedit/src/Main.qml:142
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Find next"
+msgstr ""
+
+#: regedit/src/Main.qml:142
+#, kde-format
+msgctxt "@item shortcut"
+msgid "F3"
+msgstr ""
+
+#: regedit/src/Main.qml:145
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Address bar"
+msgstr ""
+
+#: regedit/src/Main.qml:146
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Refresh"
+msgstr ""
+
+#: regedit/src/Main.qml:146
+#, kde-format
+msgctxt "@item shortcut"
+msgid "F5"
+msgstr ""
+
+#: regedit/src/Main.qml:159 regedit/src/Main.qml:439
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add to Favorites…"
+msgstr ""
+
+#: regedit/src/Main.qml:160
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove Favorite…"
+msgstr ""
+
+#: regedit/src/Main.qml:169
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "About Registry Editor"
+msgstr ""
+
+#: regedit/src/Main.qml:179
+#, kde-format
+msgid "Finished searching through the registry."
+msgstr ""
+
+#: regedit/src/Main.qml:197
+#, kde-format
+msgctxt "@title:menu"
+msgid "File"
+msgstr ""
+
+#: regedit/src/Main.qml:198
+#, kde-format
+msgctxt "@title:menu"
+msgid "Edit"
+msgstr ""
+
+#: regedit/src/Main.qml:199
+#, kde-format
+msgctxt "@title:menu"
+msgid "View"
+msgstr ""
+
+#: regedit/src/Main.qml:200
+#, kde-format
+msgctxt "@title:menu"
+msgid "Favorites"
+msgstr ""
+
+#: regedit/src/Main.qml:201
+#, kde-format
+msgctxt "@title:menu"
+msgid "Help"
+msgstr ""
+
+#: regedit/src/Main.qml:215
+#, kde-format
+msgctxt "@label"
+msgid "Address"
+msgstr ""
+
+#: regedit/src/Main.qml:222
+#, kde-format
+msgid "There is no key named %1."
+msgstr ""
+
+#: regedit/src/Main.qml:303
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr ""
+
+#: regedit/src/Main.qml:304
+#, kde-format
+msgctxt "@title:column"
+msgid "Type"
+msgstr ""
+
+#: regedit/src/Main.qml:305
+#, kde-format
+msgctxt "@title:column"
+msgid "Data"
+msgstr ""
+
+#: regedit/src/Main.qml:383
+#, kde-format
+msgid "This key has no values. Right-click to add one."
+msgstr ""
+
+#: regedit/src/Main.qml:384
+#, kde-format
+msgid "This key has no values of its own. Open it to see what is inside."
+msgstr ""
+
+#: regedit/src/Main.qml:410
+#, kde-format
+msgid "Waiting for the password…"
+msgstr ""
+
+#: regedit/src/Main.qml:412
+#, kde-format
+msgid "Changes here apply to everyone on this PC and need root access."
+msgstr ""
+
+#: regedit/src/Main.qml:413
+#, kde-format
+msgid "These values are read only."
+msgstr ""
+
+#: regedit/src/Main.qml:414
+#, kde-format
+msgid ""
+"A copy of each file is kept before it is changed. Ctrl+Z takes a change back."
+msgstr ""
+
+#: regedit/src/Main.qml:427
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy data"
+msgstr ""
+
+#: regedit/src/Main.qml:451
+#, kde-format
+msgctxt "@title:window"
+msgid "Value"
+msgstr ""
+
+#: regedit/src/Main.qml:451
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit value"
+msgstr ""
+
+#: regedit/src/Main.qml:454
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr ""
+
+#: regedit/src/Main.qml:454 regedit/src/Sheet.qml:16
+#, kde-format
+msgctxt "@action:button"
+msgid "OK"
+msgstr ""
+
+#: regedit/src/Main.qml:457 regedit/src/Main.qml:488
+#, kde-format
+msgctxt "@label"
+msgid "Value name"
+msgstr ""
+
+#: regedit/src/Main.qml:459 regedit/src/Main.qml:490
+#, kde-format
+msgctxt "@label"
+msgid "Value data"
+msgstr ""
+
+#: regedit/src/Main.qml:470
+#, kde-format
+msgid ""
+"This value is locked for everyone on this PC, or the file cannot be changed "
+"here."
+msgstr ""
+
+#: regedit/src/Main.qml:479
+#, kde-format
+msgctxt "@title:window"
+msgid "New number value"
+msgstr ""
+
+#: regedit/src/Main.qml:480
+#, kde-format
+msgctxt "@title:window"
+msgid "New Yes/No value"
+msgstr ""
+
+#: regedit/src/Main.qml:481
+#, kde-format
+msgctxt "@title:window"
+msgid "New list value"
+msgstr ""
+
+#: regedit/src/Main.qml:482
+#, kde-format
+msgctxt "@title:window"
+msgid "New text value"
+msgstr ""
+
+#: regedit/src/Main.qml:496 regedit/src/registry.cpp:616
+#, kde-format
+msgid "Type true or false."
+msgstr ""
+
+#: regedit/src/Main.qml:496
+#, kde-format
+msgid "Write the list as ['one', 'two']."
+msgstr ""
+
+#: regedit/src/Main.qml:504
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete this value?"
+msgstr ""
+
+#: regedit/src/Main.qml:505
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr ""
+
+#: regedit/src/Main.qml:513
+#, kde-format
+msgid ""
+"%1 goes back to its default value in the apps that read it. Ctrl+Z puts it "
+"back."
+msgstr ""
+
+#: regedit/src/Main.qml:521
+#, kde-format
+msgctxt "@title:window"
+msgid "Find"
+msgstr ""
+
+#: regedit/src/Main.qml:522
+#, kde-format
+msgctxt "@action:button"
+msgid "Find next"
+msgstr ""
+
+#: regedit/src/Main.qml:526
+#, kde-format
+msgctxt "@label"
+msgid "Find what"
+msgstr ""
+
+#: regedit/src/Main.qml:528
+#, kde-format
+msgctxt "@label"
+msgid "Look at"
+msgstr ""
+
+#: regedit/src/Main.qml:529
+#, kde-format
+msgctxt "@option:check"
+msgid "Keys"
+msgstr ""
+
+#: regedit/src/Main.qml:530
+#, kde-format
+msgctxt "@option:check"
+msgid "Values"
+msgstr ""
+
+#: regedit/src/Main.qml:531
+#, kde-format
+msgctxt "@option:check"
+msgid "Data"
+msgstr ""
+
+#: regedit/src/Main.qml:532
+#, kde-format
+msgctxt "@option:check"
+msgid "Match whole string only"
+msgstr ""
+
+#: regedit/src/Main.qml:537
+#, kde-format
+msgctxt "@title:window"
+msgid "Add to Favorites"
+msgstr ""
+
+#: regedit/src/Main.qml:540
+#, kde-format
+msgctxt "@label"
+msgid "Favorite name"
+msgstr ""
+
+#: regedit/src/Main.qml:546
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Favorite"
+msgstr ""
+
+#: regedit/src/Main.qml:547
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr ""
+
+#: regedit/src/Main.qml:566
+#, kde-format
+msgctxt "@title:window"
+msgid "Import into the registry?"
+msgstr ""
+
+#: regedit/src/Main.qml:567
+#, kde-format
+msgctxt "@action:button"
+msgid "Import"
+msgstr ""
+
+#: regedit/src/Main.qml:573
+#, kde-format
+msgid "Nothing in this file can be imported here."
+msgstr ""
+
+#: regedit/src/Main.qml:574
+#, kde-format
+msgid "One value will be changed. A copy of each file is kept first."
+msgid_plural "%1 values will be changed. A copy of each file is kept first."
+msgstr[0] ""
+msgstr[1] ""
+
+#: regedit/src/Main.qml:583
+#, kde-format
+msgid "One value is skipped: its key is not here, or cannot be changed."
+msgid_plural ""
+"%1 values are skipped: their key is not here, or cannot be changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: regedit/src/Main.qml:592
+#, kde-format
+msgctxt "@title:window"
+msgid "Registry Editor"
+msgstr ""
+
+#: regedit/src/Main.qml:597
+#, kde-format
+msgid "Version %1"
+msgstr ""
+
+#: regedit/src/Main.qml:604
+#, kde-format
+msgid ""
+"Shows the settings of your apps and of the system as one tree, and changes "
+"them the careful way: only the value's line changes, a copy of the file is "
+"kept first, and Ctrl+Z takes a change back."
+msgstr ""
+
+#: regedit/src/Main.qml:612
+#, kde-format
+msgctxt "@title:window"
+msgid "Export registry file"
+msgstr ""
+
+#: regedit/src/Main.qml:615 regedit/src/Main.qml:624
+#, kde-format
+msgctxt "@item file type"
+msgid "Registry files (*.rayereg)"
+msgstr ""
+
+#: regedit/src/Main.qml:622
+#, kde-format
+msgctxt "@title:window"
+msgid "Import registry file"
+msgstr ""
+
+#: regedit/src/Sheet.qml:80
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr ""
+
+#: regedit/src/ValueRow.qml:31 regedit/src/ValueRow.qml:40
+#, kde-format
+msgctxt "@item value type"
+msgid "Number"
+msgstr ""
+
+#: regedit/src/ValueRow.qml:32 regedit/src/ValueRow.qml:38
+#, kde-format
+msgctxt "@item value type"
+msgid "Yes/No"
+msgstr ""
+
+#: regedit/src/ValueRow.qml:33
+#, kde-format
+msgctxt "@item value type"
+msgid "List"
+msgstr ""
+
+#: regedit/src/ValueRow.qml:34 regedit/src/ValueRow.qml:37
+#: regedit/src/ValueRow.qml:46
+#, kde-format
+msgctxt "@item value type"
+msgid "Text"
+msgstr ""
+
+#: regedit/src/ValueRow.qml:41
+#, kde-format
+msgctxt "@item value type"
+msgid "Decimal number"
+msgstr ""
+
+#: regedit/src/ValueRow.qml:42
+#, kde-format
+msgctxt "@item value type"
+msgid "List of text"
+msgstr ""
+
+#: regedit/src/ValueRow.qml:44
+#, kde-format
+msgctxt "@item value type, %1 is a GVariant type such as (ii)"
+msgid "Value (%1)"
+msgstr ""
+
+#: regedit/src/registry.cpp:148
+#, kde-format
+msgctxt "@item the top of the registry tree"
+msgid "Computer"
+msgstr ""
+
+#: regedit/src/registry.cpp:550
+#, kde-format
+msgid ""
+"Read only: this file comes with the %1 package, and an edit here would stop "
+"updates from changing it."
+msgstr ""
+
+#: regedit/src/registry.cpp:610
+#, kde-format
+msgid "This value must be of the type %1."
+msgstr ""
+
+#: regedit/src/registry.cpp:613
+#, kde-format
+msgid "Type a whole number."
+msgstr ""
+
+#: regedit/src/registry.cpp:616
+#, kde-format
+msgid "Type yes or no."
+msgstr ""
+
+#: regedit/src/registry.cpp:620
+#, kde-format
+msgid "This value must stay on one line."
+msgstr ""
+
+#: regedit/src/registry.cpp:657
+#, kde-format
+msgid "There is already a value named %1."
+msgstr ""
+
+#: regedit/src/registry.cpp:665
+#, kde-format
+msgid "Open a folder first, then add the value there."
+msgstr ""
+
+#: regedit/src/registry.cpp:671
+#, kde-format
+msgid "This is not a valid value: %1"
+msgstr ""
+
+#: regedit/src/registry.cpp:701 regedit/src/registry.cpp:1061
+#, kde-format
+msgid "The key %1 is no longer there."
+msgstr ""
+
+#: regedit/src/registry.cpp:763
+#, kde-format
+msgid "%1 could not be changed."
+msgstr ""
+
+#: regedit/src/registry.cpp:784
+#, kde-format
+msgid "The change was not allowed."
+msgstr ""
+
+#: regedit/src/registry.cpp:786
+#, kde-format
+msgid ""
+"%1 can't be changed in Registry Editor: a program running as root would load "
+"what it names."
+msgstr ""
+
+#: regedit/src/registry.cpp:788
+#, kde-format
+msgid "This file comes with a package and is read only here."
+msgstr ""
+
+#: regedit/src/registry.cpp:790
+#, kde-format
+msgid "This file can't be changed in Registry Editor."
+msgstr ""
+
+#: regedit/src/registry.cpp:815
+#, kde-format
+msgid "The value could not be changed."
+msgstr ""
+
+#: regedit/src/registry.cpp:918
+#, kde-format
+msgid "The file could not be saved: %1"
+msgstr ""
+
+#: regedit/src/registry.cpp:922
+#, kde-format
+msgid "Exported one key."
+msgid_plural "Exported %1 keys."
+msgstr[0] ""
+msgstr[1] ""
+
+#: regedit/src/registry.cpp:932
+#, kde-format
+msgid "The file could not be opened."
+msgstr ""
+
+#: regedit/src/registry.cpp:939
+#, kde-format
+msgid "This is not a file the Registry Editor made (line %1)."
+msgstr ""
+
+#: regedit/src/registry.cpp:1003
+#, kde-format
+msgid "Imported one value."
+msgid_plural "Imported %1 values."
+msgstr[0] ""
+msgstr[1] ""

@@ -1,0 +1,603 @@
+# hu translation of graphics.
+# This file is distributed under the same license as the Raye packages.
+msgid ""
+msgstr ""
+"Project-Id-Version: graphics\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: graphics/src/graphicsmodel.cpp:379
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The change was stopped before the end. Check the settings and try again."
+msgstr ""
+
+#: graphics/src/graphicsmodel.cpp:384
+#, kde-format
+msgctxt "@info"
+msgid "The card is back on its own settings."
+msgstr ""
+
+#: graphics/src/graphicsmodel.cpp:385
+#, kde-format
+msgctxt "@info"
+msgid "Your settings are on. They come back each time the PC starts."
+msgstr ""
+
+#: graphics/src/graphicsmodel.cpp:393
+#, kde-format
+msgctxt "@info"
+msgid "This card can't be found anymore. Close the panel and open it again."
+msgstr ""
+
+#: graphics/src/graphicsmodel.cpp:396
+#, kde-format
+msgctxt "@info"
+msgid "The card doesn't accept these settings. Nothing was changed."
+msgstr ""
+
+#: graphics/src/graphicsmodel.cpp:399
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The card refused part of the change. Use Restore defaults if it misbehaves."
+msgstr ""
+
+#: graphics/src/graphicsmodel.cpp:409
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Root access is needed to change the card, and it can't be asked for here."
+msgstr ""
+
+#: graphics/src/main.cpp:43 graphics/src/qml/Main.qml:27
+#, kde-format
+msgid "Graphics Card"
+msgstr ""
+
+#: graphics/src/qml/ActionBar.qml:46
+#, kde-format
+msgctxt "@action:button while it works"
+msgid "Applying…"
+msgstr ""
+
+#: graphics/src/qml/ActionBar.qml:46
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply"
+msgstr ""
+
+#: graphics/src/qml/ActionBar.qml:52
+#, kde-format
+msgctxt "@action:button"
+msgid "Discard changes"
+msgstr ""
+
+#: graphics/src/qml/ActionBar.qml:60
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore defaults"
+msgstr ""
+
+#: graphics/src/qml/CurveEditor.qml:159
+#, kde-format
+msgctxt "@info:tooltip a point of the fan curve"
+msgid "%1 °C, fan at %2%"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:40
+#, kde-format
+msgctxt "@title"
+msgid "Fan"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:50
+#, kde-format
+msgctxt "@info"
+msgid "This card drives its fan itself and doesn't let it be changed."
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:51
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This graphics card has no fan of its own: it is cooled with the rest of the "
+"PC."
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:58
+#, kde-format
+msgctxt "@label"
+msgid "Fan control"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:60
+#, kde-format
+msgctxt "@info"
+msgid "The fan follows the curve below."
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:61
+#, kde-format
+msgctxt "@info"
+msgid "The card speeds its fan up and down by itself."
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:64
+#, kde-format
+msgctxt "@item fan control"
+msgid "Automatic"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:64
+#, kde-format
+msgctxt "@item fan control"
+msgid "Custom curve"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:83
+#, kde-format
+msgctxt "@label"
+msgid "Fan speed by hotspot temperature"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:84
+#, kde-format
+msgctxt "@label"
+msgid "Fan speed by temperature"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:91
+#, kde-format
+msgctxt "@info temperature and fan speed now"
+msgid "Now %1, fan at %2"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:92
+#, kde-format
+msgctxt "@info temperature now"
+msgid "Now %1"
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:118
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The card follows this curve itself. Drag a point, or click it and use the "
+"arrow keys."
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:119
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Above %1 the fan always runs at full speed. Drag a point, or click it and "
+"use the arrow keys."
+msgstr ""
+
+#: graphics/src/qml/FanPage.qml:126
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset curve"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:18
+#, kde-format
+msgctxt "@info memory size in gibibytes"
+msgid "%1 GB"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:19
+#, kde-format
+msgctxt "@info memory size in mebibytes"
+msgid "%1 MB"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:22
+#, kde-format
+msgctxt "@info a share, as a percentage"
+msgid "%1%"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:25
+#, kde-format
+msgctxt "@info a clock speed"
+msgid "%1 MHz"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:28
+#, kde-format
+msgctxt "@info a temperature"
+msgid "%1 °C"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:31
+#, kde-format
+msgctxt "@info a power"
+msgid "%1 W"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:34
+#, kde-format
+msgctxt "@info a fan speed in turns a minute"
+msgid "%1 RPM"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:40
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Default"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:41
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Games in full screen"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:42
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Games in a window"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:43
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Power saving"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:44
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Video"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:45
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Virtual reality"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:46
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Compute"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:47
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Capped"
+msgstr ""
+
+#: graphics/src/qml/Fmt.qml:48
+#, kde-format
+msgctxt "@item workload profile"
+msgid "Uncapped"
+msgstr ""
+
+#: graphics/src/qml/Main.qml:37 graphics/src/qml/Main.qml:41
+#, kde-format
+msgctxt "@title:tab"
+msgid "Overview"
+msgstr ""
+
+#: graphics/src/qml/Main.qml:38
+#, kde-format
+msgctxt "@title:tab"
+msgid "Performance"
+msgstr ""
+
+#: graphics/src/qml/Main.qml:39
+#, kde-format
+msgctxt "@title:tab"
+msgid "Fan"
+msgstr ""
+
+#: graphics/src/qml/Main.qml:108
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close navigation"
+msgstr ""
+
+#: graphics/src/qml/Main.qml:108
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open navigation"
+msgstr ""
+
+#: graphics/src/qml/Main.qml:156
+#, kde-format
+msgctxt "@label"
+msgid "Graphics card"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:44
+#, kde-format
+msgctxt "@title"
+msgid "Graphics card"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:53
+#, kde-format
+msgctxt "@info"
+msgid "NVIDIA graphics"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:53
+#, kde-format
+msgctxt "@info"
+msgid "AMD Radeon graphics"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:66
+#, kde-format
+msgctxt "@label"
+msgid "NVIDIA Control Panel"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:68
+#, kde-format
+msgctxt "@info"
+msgid "Change this card's settings: performance, displays, color and more."
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:69
+#, kde-format
+msgctxt "@info"
+msgid ""
+"It comes with the NVIDIA driver, which Raye installs when the PC is online. "
+"Check Settings > Raye Update > Optional updates."
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Open"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:80
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The readings of this card show up here once the NVIDIA driver is installed."
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:88
+#, kde-format
+msgctxt "@info"
+msgid "No graphics card was found."
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:89
+#, kde-format
+msgctxt "@info"
+msgid "This PC has Intel graphics."
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:90
+#, kde-format
+msgctxt "@info"
+msgid "This graphics card isn't one this panel knows."
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:92
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This panel shows and changes the settings of AMD Radeon cards, and shows "
+"NVIDIA cards. Your card sets itself up: there is nothing to change here. "
+"Display settings are in Settings > Display."
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:98
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This card runs on an older driver, so its settings can't be changed here."
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:113
+#, kde-format
+msgctxt "@label graphics card use"
+msgid "GPU"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:115
+#, kde-format
+msgctxt "@info"
+msgid "Memory controller %1"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:121
+#, kde-format
+msgctxt "@label"
+msgid "Clock speed"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:123 graphics/src/qml/OverviewPage.qml:153
+#, kde-format
+msgctxt "@info"
+msgid "Memory %1"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:131
+#, kde-format
+msgctxt "@label"
+msgid "Video memory"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:131
+#, kde-format
+msgctxt "@label"
+msgid "Reserved video memory"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:133 graphics/src/qml/OverviewPage.qml:143
+#, kde-format
+msgctxt "@info used of total"
+msgid "of %1"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:141
+#, kde-format
+msgctxt "@label"
+msgid "Shared memory"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:150
+#, kde-format
+msgctxt "@label"
+msgid "Temperature"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:152
+#, kde-format
+msgctxt "@info hottest point of the chip"
+msgid "Hotspot %1"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:162
+#, kde-format
+msgctxt "@label"
+msgid "Power"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:164
+#, kde-format
+msgctxt "@info"
+msgid "Limit %1"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:172
+#, kde-format
+msgctxt "@label"
+msgid "Fan"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:175
+#, kde-format
+msgctxt "@info"
+msgid "Stopped while cool"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:202
+#, kde-format
+msgctxt "@label"
+msgid "Driver"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:204
+#, kde-format
+msgctxt "@label"
+msgid "Location"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:205
+#, kde-format
+msgctxt "@info PCI address"
+msgid "PCI %1"
+msgstr ""
+
+#: graphics/src/qml/OverviewPage.qml:206
+#, kde-format
+msgctxt "@label card firmware"
+msgid "Firmware"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:24
+#, kde-format
+msgctxt "@item performance mode"
+msgid "Automatic (recommended)"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:25
+#, kde-format
+msgctxt "@item performance mode"
+msgid "Power saving"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:26
+#, kde-format
+msgctxt "@item performance mode"
+msgid "Maximum performance"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:51
+#, kde-format
+msgctxt "@title"
+msgid "Performance"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:61
+#, kde-format
+msgctxt "@label"
+msgid "Performance mode"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:63
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The workload profile below sets the card's speed. Set it back to Default to "
+"choose a mode here."
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:64
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Automatic speeds the card up when there is work and lets it rest when there "
+"is none."
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:77
+#, kde-format
+msgctxt "@label"
+msgid "Workload profile"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:78
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Tunes how fast the card reacts for one kind of work. Default suits most "
+"people."
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:105
+#, kde-format
+msgctxt "@label"
+msgid "Power limit"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:112
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The most power the card may draw. Lower runs cooler and quieter, higher can "
+"be a little faster."
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:149
+#, kde-format
+msgctxt "@action:button the card's own power limit"
+msgid "Default"
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:155
+#, kde-format
+msgctxt "@info"
+msgid "The card's own limit is %1."
+msgstr ""
+
+#: graphics/src/qml/TuningPage.qml:167
+#, kde-format
+msgctxt "@info"
+msgid "This card doesn't let its performance settings be changed."
+msgstr ""

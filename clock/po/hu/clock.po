@@ -1,0 +1,681 @@
+# hu translation of clock.
+# This file is distributed under the same license as the Raye packages.
+msgid ""
+msgstr ""
+"Project-Id-Version: clock\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: clock/src/clockmodel.cpp:38
+#, kde-format
+msgctxt "@item alarm sound"
+msgid "Chimes"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:40
+#, kde-format
+msgctxt "@item alarm sound"
+msgid "Marimba"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:42
+#, kde-format
+msgctxt "@item alarm sound"
+msgid "Pulse"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:44
+#, kde-format
+msgctxt "@item alarm sound"
+msgid "Dawn"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:45
+#, kde-format
+msgctxt "@item alarm sound"
+msgid "Glow"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:164
+#, kde-format
+msgctxt "@info city, country"
+msgid "%1, %2"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:174
+#, kde-format
+msgctxt "@info part of: Rings in…"
+msgid "%1 day"
+msgid_plural "%1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/clockmodel.cpp:176
+#, kde-format
+msgctxt "@info part of: Rings in…"
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/clockmodel.cpp:179
+#, kde-format
+msgctxt "@info part of: Rings in…"
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/clockmodel.cpp:181
+#, kde-format
+msgctxt "@info"
+msgid "Rings in less than a minute"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:183
+#, kde-format
+msgctxt "@info %1 is a length of time"
+msgid "Rings in %1"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:184
+#, kde-format
+msgctxt "@info %1 and %2 are lengths of time"
+msgid "Rings in %1, %2"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:209
+#, kde-format
+msgctxt "@info"
+msgid "Snoozed until %1"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:260
+#, kde-format
+msgctxt "@info"
+msgid "Tomorrow"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:261
+#, kde-format
+msgctxt "@info"
+msgid "Yesterday"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:262
+#, kde-format
+msgctxt "@info"
+msgid "Today"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:267
+#, kde-format
+msgctxt "@info"
+msgid "Same time"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:269
+#, kde-format
+msgctxt "@info"
+msgid "%1 hour ahead"
+msgid_plural "%1 hours ahead"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/clockmodel.cpp:270
+#, kde-format
+msgctxt "@info"
+msgid "%1 hour behind"
+msgid_plural "%1 hours behind"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/clockmodel.cpp:272
+#, kde-format
+msgctxt "@info hours and minutes"
+msgid "%1 h %2 min ahead"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:273
+#, kde-format
+msgctxt "@info hours and minutes"
+msgid "%1 h %2 min behind"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:360
+#, kde-format
+msgctxt "@info"
+msgid "Could not save the alarms: %1"
+msgstr ""
+
+#: clock/src/clockmodel.cpp:370
+#, kde-format
+msgctxt "@info"
+msgid "Could not save the timers: %1"
+msgstr ""
+
+#: clock/src/main.cpp:45 clock/src/qml/Main.qml:24
+#, kde-format
+msgid "Clock"
+msgstr ""
+
+#: clock/src/qml/AlarmCard.qml:65 clock/src/qml/AlarmSheet.qml:222
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete alarm"
+msgstr ""
+
+#: clock/src/qml/AlarmCard.qml:72
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Alarm on"
+msgstr ""
+
+#: clock/src/qml/AlarmCard.qml:98
+#, kde-format
+msgctxt "@info alarm with no name"
+msgid "Alarm"
+msgstr ""
+
+#: clock/src/qml/AlarmCard.qml:118
+#, kde-format
+msgctxt "@info alarm that rings once"
+msgid "Only once"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:26
+#, kde-format
+msgctxt "@item snooze"
+msgid "Off"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:27 clock/src/qml/AlarmSheet.qml:28
+#: clock/src/qml/AlarmSheet.qml:29 clock/src/qml/AlarmSheet.qml:30
+#, kde-format
+msgctxt "@item snooze"
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/qml/AlarmSheet.qml:31
+#, kde-format
+msgctxt "@item snooze"
+msgid "1 hour"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:70
+#, kde-format
+msgctxt "@title:window"
+msgid "Add new alarm"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:70
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit alarm"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:109
+#, kde-format
+msgctxt "@label"
+msgid "Hour"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:121
+#, kde-format
+msgctxt "@label"
+msgid "Minute"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:128
+#, kde-format
+msgctxt "@label"
+msgid "AM or PM"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:135
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Alarm name"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:146 clock/src/qml/AlarmSheet.qml:151
+#, kde-format
+msgctxt "@option:check"
+msgid "Repeat alarm"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:184
+#, kde-format
+msgctxt "@label"
+msgid "Alarm sound"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Stop"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Play the sound"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:202
+#, kde-format
+msgctxt "@label"
+msgid "Snooze time"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:209 clock/src/qml/TimerSheet.qml:97
+#, kde-format
+msgctxt "@action:button"
+msgid "Save"
+msgstr ""
+
+#: clock/src/qml/AlarmSheet.qml:216 clock/src/qml/CitySheet.qml:119
+#: clock/src/qml/TimerSheet.qml:104
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:33
+#, kde-format
+msgctxt "@info"
+msgid "Alarms wake your PC from sleep."
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:34
+#, kde-format
+msgctxt "@info"
+msgid "This PC can't wake from sleep for alarms."
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:36
+#, kde-format
+msgctxt "@info"
+msgid ""
+"They do not ring when it is shut down. An alarm missed then shows as a "
+"notification when you sign in."
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:37
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Alarms only ring while it is on. An alarm missed while it slept shows as a "
+"notification when it wakes."
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:122
+#, kde-format
+msgctxt "@info"
+msgid "No alarms yet"
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:128
+#, kde-format
+msgctxt "@info"
+msgid "Select + to set one."
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:141 clock/src/qml/TimersPage.qml:141
+#: clock/src/qml/WorldPage.qml:159
+#, kde-format
+msgctxt "@action:button"
+msgid "Done"
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:141
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit alarms"
+msgstr ""
+
+#: clock/src/qml/AlarmsPage.qml:148
+#, kde-format
+msgctxt "@action:button"
+msgid "Add an alarm"
+msgstr ""
+
+#: clock/src/qml/CityCard.qml:68
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove city"
+msgstr ""
+
+#: clock/src/qml/CitySheet.qml:29
+#, kde-format
+msgctxt "@title:window"
+msgid "Add a new city"
+msgstr ""
+
+#: clock/src/qml/CitySheet.qml:36
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter a city or a country"
+msgstr ""
+
+#: clock/src/qml/CitySheet.qml:108
+#, kde-format
+msgctxt "@info"
+msgid "No city found"
+msgstr ""
+
+#: clock/src/qml/Main.qml:33
+#, kde-format
+msgctxt "@title:tab"
+msgid "Timer"
+msgstr ""
+
+#: clock/src/qml/Main.qml:34
+#, kde-format
+msgctxt "@title:tab"
+msgid "Alarm"
+msgstr ""
+
+#: clock/src/qml/Main.qml:35
+#, kde-format
+msgctxt "@title:tab"
+msgid "Stopwatch"
+msgstr ""
+
+#: clock/src/qml/Main.qml:36
+#, kde-format
+msgctxt "@title:tab"
+msgid "World clock"
+msgstr ""
+
+#: clock/src/qml/Main.qml:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close navigation"
+msgstr ""
+
+#: clock/src/qml/Main.qml:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open navigation"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:57 clock/src/qml/TimerSheet.qml:60
+#, kde-format
+msgctxt "@label short for hours"
+msgid "hr"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:59 clock/src/qml/TimerSheet.qml:61
+#, kde-format
+msgctxt "@label short for minutes"
+msgid "min"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:61 clock/src/qml/TimerSheet.qml:62
+#, kde-format
+msgctxt "@label short for seconds"
+msgid "sec"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:92 clock/src/qml/TimerCard.qml:111
+#, kde-format
+msgctxt "@action:button"
+msgid "Pause"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:92 clock/src/qml/TimerCard.qml:111
+#, kde-format
+msgctxt "@action:button"
+msgid "Start"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:98
+#, kde-format
+msgctxt "@action:button stopwatch"
+msgid "Lap"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:105 clock/src/qml/TimerCard.qml:116
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:130
+#, kde-format
+msgctxt "@title:column"
+msgid "Laps"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:136
+#, kde-format
+msgctxt "@title:column"
+msgid "Time"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:143
+#, kde-format
+msgctxt "@title:column"
+msgid "Total"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:188
+#, kde-format
+msgctxt "@info lap"
+msgid "Fastest"
+msgstr ""
+
+#: clock/src/qml/StopwatchPage.qml:188
+#, kde-format
+msgctxt "@info lap"
+msgid "Slowest"
+msgstr ""
+
+#: clock/src/qml/TimerCard.qml:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete timer"
+msgstr ""
+
+#: clock/src/qml/TimerCard.qml:92
+#, kde-format
+msgctxt "@info"
+msgid "Time's up"
+msgstr ""
+
+#: clock/src/qml/TimerCard.qml:93
+#, kde-format
+msgctxt "@info time a timer ends"
+msgid "Ends at %1"
+msgstr ""
+
+#: clock/src/qml/TimerCard.qml:95
+#, kde-format
+msgctxt "@info"
+msgid "Paused"
+msgstr ""
+
+#: clock/src/qml/TimerSheet.qml:52
+#, kde-format
+msgctxt "@title:window"
+msgid "Add new timer"
+msgstr ""
+
+#: clock/src/qml/TimerSheet.qml:52
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit timer"
+msgstr ""
+
+#: clock/src/qml/TimerSheet.qml:90
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Timer name"
+msgstr ""
+
+#: clock/src/qml/TimersPage.qml:36
+#, kde-format
+msgctxt "@info timer length"
+msgid "%1 hr"
+msgid_plural "%1 hr"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/qml/TimersPage.qml:38 clock/src/tool.cpp:99 clock/src/tool.cpp:101
+#, kde-format
+msgctxt "@info timer length"
+msgid "%1 min"
+msgid_plural "%1 min"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/qml/TimersPage.qml:40 clock/src/tool.cpp:102
+#: clock/src/tool.cpp:103
+#, kde-format
+msgctxt "@info timer length"
+msgid "%1 sec"
+msgid_plural "%1 sec"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/qml/TimersPage.qml:121
+#, kde-format
+msgctxt "@info"
+msgid "No timers yet"
+msgstr ""
+
+#: clock/src/qml/TimersPage.qml:127
+#, kde-format
+msgctxt "@info"
+msgid "Select + to add one."
+msgstr ""
+
+#: clock/src/qml/TimersPage.qml:141
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit timers"
+msgstr ""
+
+#: clock/src/qml/TimersPage.qml:148
+#, kde-format
+msgctxt "@action:button"
+msgid "Add new timer"
+msgstr ""
+
+#: clock/src/qml/WorldPage.qml:49
+#, kde-format
+msgctxt "@title"
+msgid "Local time"
+msgstr ""
+
+#: clock/src/qml/WorldPage.qml:74
+#, kde-format
+msgctxt "@info date format, QDate pattern"
+msgid "dddd, MMMM d, yyyy"
+msgstr ""
+
+#: clock/src/qml/WorldPage.qml:134
+#, kde-format
+msgctxt "@info day, then how far: Today, 6 hours ahead"
+msgid "%1, %2"
+msgstr ""
+
+#: clock/src/qml/WorldPage.qml:147
+#, kde-format
+msgctxt "@info"
+msgid "Select + to see the time in another city."
+msgstr ""
+
+#: clock/src/qml/WorldPage.qml:159
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit cities"
+msgstr ""
+
+#: clock/src/qml/WorldPage.qml:166
+#, kde-format
+msgctxt "@action:button"
+msgid "Add a city"
+msgstr ""
+
+#: clock/src/tool.cpp:98
+#, kde-format
+msgctxt "@info timer length"
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/tool.cpp:168
+#, kde-format
+msgctxt "@title"
+msgid "Timer"
+msgstr ""
+
+#: clock/src/tool.cpp:169
+#, kde-format
+msgctxt "@info"
+msgid "Timer ended at %1"
+msgstr ""
+
+#: clock/src/tool.cpp:170
+#, kde-format
+msgctxt "@info timer length"
+msgid "Time's up: %1"
+msgstr ""
+
+#: clock/src/tool.cpp:172
+#, kde-format
+msgctxt "@action:button"
+msgid "Restart"
+msgstr ""
+
+#: clock/src/tool.cpp:173 clock/src/tool.cpp:201
+#, kde-format
+msgctxt "@action:button"
+msgid "Dismiss"
+msgstr ""
+
+#: clock/src/tool.cpp:188
+#, kde-format
+msgctxt "@title"
+msgid "Alarm"
+msgstr ""
+
+#: clock/src/tool.cpp:190
+#, kde-format
+msgctxt "@title"
+msgid "Missed alarm"
+msgstr ""
+
+#: clock/src/tool.cpp:190
+#, kde-format
+msgctxt "@info alarm name, time"
+msgid "%1, %2"
+msgstr ""
+
+#: clock/src/tool.cpp:200
+#, kde-format
+msgctxt "@action:button"
+msgid "Snooze %1 min"
+msgid_plural "Snooze %1 min"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clock/src/tool.cpp:283
+#, kde-format
+msgctxt "@action:button"
+msgid "Open"
+msgstr ""
+
+#: clock/src/tool.cpp:295
+#, kde-format
+msgctxt "@title"
+msgid "Clock"
+msgstr ""

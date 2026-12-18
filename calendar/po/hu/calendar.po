@@ -1,0 +1,830 @@
+# hu translation of calendar.
+# This file is distributed under the same license as the Raye packages.
+msgid ""
+msgstr ""
+"Project-Id-Version: calendar\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: calendar/src/calendarmodel.cpp:72
+#, kde-format
+msgctxt "@info"
+msgid "Your calendar could not be saved: %1"
+msgstr ""
+
+#: calendar/src/calendarmodel.cpp:107
+#, kde-format
+msgctxt "@item no holidays"
+msgid "None"
+msgstr ""
+
+#: calendar/src/calendarmodel.cpp:272
+#, kde-format
+msgctxt "@info"
+msgid "The file could not be read: %1"
+msgstr ""
+
+#: calendar/src/calendarmodel.cpp:285
+#, kde-format
+msgctxt "@info"
+msgid "One change to a single date of a repeating event was left out."
+msgid_plural "%1 changes to single dates of repeating events were left out."
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/src/calendarmodel.cpp:296
+#, kde-format
+msgctxt "@info"
+msgid "The file could not be written: %1"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:13
+#, kde-format
+msgctxt "@info holiday"
+msgid "New Year's Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:14
+#, kde-format
+msgctxt "@info holiday"
+msgid "Good Friday"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:15
+#, kde-format
+msgctxt "@info holiday"
+msgid "Easter Monday"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:16
+#, kde-format
+msgctxt "@info holiday"
+msgid "National Patriots' Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:17
+#, kde-format
+msgctxt "@info holiday"
+msgid "Victoria Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:18
+#, kde-format
+msgctxt "@info holiday"
+msgid "Saint-Jean-Baptiste Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:19
+#, kde-format
+msgctxt "@info holiday"
+msgid "Canada Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:20
+#, kde-format
+msgctxt "@info holiday"
+msgid "Labour Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:21
+#, kde-format
+msgctxt "@info holiday"
+msgid "Truth and Reconciliation Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:22
+#, kde-format
+msgctxt "@info holiday"
+msgid "Thanksgiving"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:23
+#, kde-format
+msgctxt "@info holiday"
+msgid "Remembrance Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:24
+#, kde-format
+msgctxt "@info holiday"
+msgid "Christmas Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:25
+#, kde-format
+msgctxt "@info holiday"
+msgid "Boxing Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:26
+#, kde-format
+msgctxt "@info holiday"
+msgid "Labour Day (May 1)"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:27
+#, kde-format
+msgctxt "@info holiday"
+msgid "Victory in Europe Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:28
+#, kde-format
+msgctxt "@info holiday"
+msgid "Ascension Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:29
+#, kde-format
+msgctxt "@info holiday"
+msgid "Whit Monday"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:30
+#, kde-format
+msgctxt "@info holiday"
+msgid "Bastille Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:31
+#, kde-format
+msgctxt "@info holiday"
+msgid "Assumption Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:32
+#, kde-format
+msgctxt "@info holiday"
+msgid "All Saints' Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:33
+#, kde-format
+msgctxt "@info holiday"
+msgid "Armistice Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:34
+#, kde-format
+msgctxt "@info holiday"
+msgid "Belgian National Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:35
+#, kde-format
+msgctxt "@info holiday"
+msgid "Swiss National Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:36
+#, kde-format
+msgctxt "@info holiday"
+msgid "St. Stephen's Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:37
+#, kde-format
+msgctxt "@info holiday"
+msgid "Martin Luther King Jr. Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:38
+#, kde-format
+msgctxt "@info holiday"
+msgid "Presidents' Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:39
+#, kde-format
+msgctxt "@info holiday"
+msgid "Memorial Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:40
+#, kde-format
+msgctxt "@info holiday"
+msgid "Juneteenth"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:41
+#, kde-format
+msgctxt "@info holiday"
+msgid "Independence Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:42
+#, kde-format
+msgctxt "@info holiday"
+msgid "Labor Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:43
+#, kde-format
+msgctxt "@info holiday"
+msgid "Columbus Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:44
+#, kde-format
+msgctxt "@info holiday"
+msgid "Veterans Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:45
+#, kde-format
+msgctxt "@info holiday"
+msgid "Thanksgiving Day"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:46
+#, kde-format
+msgctxt "@info holiday"
+msgid "Early May bank holiday"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:47
+#, kde-format
+msgctxt "@info holiday"
+msgid "Spring bank holiday"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:48
+#, kde-format
+msgctxt "@info holiday"
+msgid "Summer bank holiday"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:57
+#, kde-format
+msgctxt "@item holidays of"
+msgid "Canada (Quebec)"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:59
+#, kde-format
+msgctxt "@item holidays of"
+msgid "Canada"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:61
+#, kde-format
+msgctxt "@item holidays of"
+msgid "France"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:63
+#, kde-format
+msgctxt "@item holidays of"
+msgid "Belgium"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:65
+#, kde-format
+msgctxt "@item holidays of"
+msgid "Switzerland"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:67
+#, kde-format
+msgctxt "@item holidays of"
+msgid "United States"
+msgstr ""
+
+#: calendar/src/holidaynames.cpp:69
+#, kde-format
+msgctxt "@item holidays of"
+msgid "United Kingdom"
+msgstr ""
+
+#: calendar/src/main.cpp:54 calendar/src/qml/Main.qml:27
+#, kde-format
+msgid "Calendar"
+msgstr ""
+
+#: calendar/src/qml/AgendaView.qml:39
+#, kde-format
+msgctxt "@info"
+msgid "Nothing in the next three months"
+msgstr ""
+
+#: calendar/src/qml/AgendaView.qml:65
+#, kde-format
+msgctxt "@title day"
+msgid "Today"
+msgstr ""
+
+#: calendar/src/qml/AgendaView.qml:66
+#, kde-format
+msgctxt "@title day"
+msgid "Tomorrow"
+msgstr ""
+
+#: calendar/src/qml/AgendaView.qml:67 calendar/src/tool.cpp:59
+#, kde-format
+msgctxt "@info date format, QDate pattern"
+msgid "dddd, MMMM d"
+msgstr ""
+
+#: calendar/src/qml/AgendaView.qml:92
+#, kde-format
+msgctxt "@info"
+msgid "Holiday"
+msgstr ""
+
+#: calendar/src/qml/AgendaView.qml:92
+#, kde-format
+msgctxt "@info"
+msgid "All day"
+msgstr ""
+
+#: calendar/src/qml/AgendaView.qml:111 calendar/src/qml/EventChip.qml:24
+#: calendar/src/qml/TimeGrid.qml:203
+#, kde-format
+msgctxt "@info an event with no title"
+msgid "(No title)"
+msgstr ""
+
+#: calendar/src/qml/DateField.qml:20
+#, kde-format
+msgctxt "@info date format, QDate pattern"
+msgid "ddd, MMM d, yyyy"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:37 calendar/src/qml/EventSheet.qml:50
+#, kde-format
+msgctxt "@item reminder"
+msgid "None"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:38
+#, kde-format
+msgctxt "@item reminder"
+msgid "When it starts"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:39
+#, kde-format
+msgctxt "@item reminder"
+msgid "5 minutes before"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:40
+#, kde-format
+msgctxt "@item reminder"
+msgid "10 minutes before"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:41
+#, kde-format
+msgctxt "@item reminder"
+msgid "15 minutes before"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:42
+#, kde-format
+msgctxt "@item reminder"
+msgid "30 minutes before"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:43
+#, kde-format
+msgctxt "@item reminder"
+msgid "1 hour before"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:44
+#, kde-format
+msgctxt "@item reminder"
+msgid "2 hours before"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:45
+#, kde-format
+msgctxt "@item reminder"
+msgid "1 day before"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:46
+#, kde-format
+msgctxt "@item reminder"
+msgid "1 week before"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:51
+#, kde-format
+msgctxt "@item reminder"
+msgid "On the day, at 9:00 AM"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:52
+#, kde-format
+msgctxt "@item reminder"
+msgid "The day before, at 9:00 AM"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:53
+#, kde-format
+msgctxt "@item reminder"
+msgid "A week before, at 9:00 AM"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:56
+#, kde-format
+msgctxt "@item repeat"
+msgid "Does not repeat"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:57
+#, kde-format
+msgctxt "@item repeat"
+msgid "Every day"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:58
+#, kde-format
+msgctxt "@item repeat"
+msgid "Every week on %1"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:59
+#, kde-format
+msgctxt "@item repeat"
+msgid "Every month on day %1"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:60 calendar/src/qml/Main.qml:86
+#, kde-format
+msgctxt "@info date format, QDate pattern"
+msgid "MMMM d"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:60
+#, kde-format
+msgctxt "@item repeat"
+msgid "Every year on %1"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:206
+#, kde-format
+msgctxt "@title"
+msgid "New event"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:206
+#, kde-format
+msgctxt "@title"
+msgid "Edit event"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:214
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add a title"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:221 calendar/src/qml/EventSheet.qml:223
+#, kde-format
+msgctxt "@label"
+msgid "All day"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:232
+#, kde-format
+msgctxt "@label"
+msgid "Starts"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:256
+#, kde-format
+msgctxt "@label"
+msgid "Ends"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:270
+#, kde-format
+msgctxt "@label"
+msgid "Repeat"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:284
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This event repeats in a way Calendar can't show yet, so only its first date "
+"appears. Pick another repeat to replace it."
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:291
+#, kde-format
+msgctxt "@label"
+msgid "Reminder"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:302
+#, kde-format
+msgctxt "@label"
+msgid "Color"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:313
+#, kde-format
+msgctxt "@info colour of an event"
+msgid "Accent color"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:314
+#, kde-format
+msgctxt "@info colour of an event"
+msgid "Color %1"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:336
+#, kde-format
+msgctxt "@label"
+msgid "Location"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:340
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add a place"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:349
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add a note"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:374
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:387
+#, kde-format
+msgctxt "@action:inmenu delete"
+msgid "Only this one"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:389
+#, kde-format
+msgctxt "@action:inmenu delete"
+msgid "Every time it repeats"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:397
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr ""
+
+#: calendar/src/qml/EventSheet.qml:401
+#, kde-format
+msgctxt "@action:button"
+msgid "Save"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:36
+#, kde-format
+msgctxt "@title:tab"
+msgid "Day"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:37
+#, kde-format
+msgctxt "@title:tab"
+msgid "Week"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:38
+#, kde-format
+msgctxt "@title:tab"
+msgid "Month"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:39
+#, kde-format
+msgctxt "@title:tab"
+msgid "Agenda"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:63
+#, kde-format
+msgctxt "@info"
+msgid "One event added"
+msgid_plural "%1 events added"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/src/qml/Main.qml:77
+#, kde-format
+msgctxt "@info date format, QDate pattern"
+msgid "dddd, MMMM d, yyyy"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:86
+#, kde-format
+msgctxt "@title"
+msgid "From %1"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:143
+#, kde-format
+msgctxt "@action:button"
+msgid "New event"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:176
+#, kde-format
+msgctxt "@label"
+msgid "Holidays"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:192
+#, kde-format
+msgctxt "@info"
+msgid "Your events stay on this computer."
+msgstr ""
+
+#: calendar/src/qml/Main.qml:223
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Hide the side pane"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:223
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the side pane"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:228
+#, kde-format
+msgctxt "@action:button"
+msgid "Today"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:233
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Previous"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:238
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Next"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:256
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "More"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:263
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import a calendar file…"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:264
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export my calendar…"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:339
+#, kde-format
+msgctxt "@info"
+msgid "Saved"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:344
+#, kde-format
+msgctxt "@title:window"
+msgid "Import a calendar file"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:345 calendar/src/qml/Main.qml:355
+#, kde-format
+msgctxt "@item file type"
+msgid "Calendar files (*.ics)"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:350
+#, kde-format
+msgctxt "@title:window"
+msgid "Export my calendar"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:354
+#, kde-format
+msgctxt "@info file name, no extension"
+msgid "My calendar"
+msgstr ""
+
+#: calendar/src/qml/Main.qml:356
+#, kde-format
+msgctxt "@info"
+msgid "Calendar exported"
+msgstr ""
+
+#: calendar/src/qml/MiniMonth.qml:50
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Previous month"
+msgstr ""
+
+#: calendar/src/qml/MiniMonth.qml:55
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Next month"
+msgstr ""
+
+#: calendar/src/qml/MonthView.qml:106
+#, kde-format
+msgctxt "@info date format, QDate pattern"
+msgid "MMM d"
+msgstr ""
+
+#: calendar/src/qml/MonthView.qml:137
+#, kde-format
+msgctxt "@action:button events of a day that do not fit"
+msgid "+%1 more"
+msgid_plural "+%1 more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/src/qml/TimeField.qml:71
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pick a time"
+msgstr ""
+
+#: calendar/src/tool.cpp:57
+#, kde-format
+msgctxt "@info"
+msgid "Today"
+msgstr ""
+
+#: calendar/src/tool.cpp:58
+#, kde-format
+msgctxt "@info"
+msgid "Tomorrow"
+msgstr ""
+
+#: calendar/src/tool.cpp:65
+#, kde-format
+msgctxt "@info"
+msgid "In %1 minute"
+msgid_plural "In %1 minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/src/tool.cpp:67
+#, kde-format
+msgctxt "@info the event has begun"
+msgid "Now"
+msgstr ""
+
+#: calendar/src/tool.cpp:68
+#, kde-format
+msgctxt "@info day, start - end"
+msgid "%1, %2 – %3"
+msgstr ""
+
+#: calendar/src/tool.cpp:115
+#, kde-format
+msgctxt "@action:button"
+msgid "Open"
+msgstr ""
+
+#: calendar/src/tool.cpp:116
+#, kde-format
+msgctxt "@action:button remind again in a few minutes"
+msgid "Later"
+msgstr ""
+
+#: calendar/src/tool.cpp:117
+#, kde-format
+msgctxt "@action:button"
+msgid "Dismiss"
+msgstr ""
+
+#: calendar/src/tool.cpp:123
+#, kde-format
+msgctxt "@info"
+msgid "Event"
+msgstr ""
+
+#: calendar/src/tool.cpp:125
+#, kde-format
+msgctxt "@title"
+msgid "Calendar"
+msgstr ""

@@ -1,0 +1,282 @@
+# hu translation of scan.
+# This file is distributed under the same license as the Raye packages.
+msgid ""
+msgstr ""
+"Project-Id-Version: scan\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: scan/src/main.cpp:29 scan/src/qml/Main.qml:22
+#, kde-format
+msgid "Scan"
+msgstr ""
+
+#: scan/src/main.cpp:35
+#, kde-format
+msgid "Scan with this scanner"
+msgstr ""
+
+#: scan/src/qml/Main.qml:41
+#, kde-format
+msgid "Save the scan"
+msgstr ""
+
+#: scan/src/qml/Main.qml:43
+#, kde-format
+msgid "PDF document (*.pdf)"
+msgstr ""
+
+#: scan/src/qml/Main.qml:43
+#, kde-format
+msgid "JPEG picture (*.jpg)"
+msgstr ""
+
+#: scan/src/qml/Main.qml:43
+#, kde-format
+msgid "PNG picture (*.png)"
+msgstr ""
+
+#: scan/src/qml/Main.qml:63 scan/src/qml/Main.qml:83
+#, kde-format
+msgctxt "@label"
+msgid "Scanner"
+msgstr ""
+
+#: scan/src/qml/Main.qml:74
+#, kde-format
+msgid "Looking for scanners…"
+msgstr ""
+
+#: scan/src/qml/Main.qml:75 scan/src/qml/Main.qml:197
+#, kde-format
+msgid "No scanner found"
+msgstr ""
+
+#: scan/src/qml/Main.qml:88
+#, kde-format
+msgctxt "@action:button"
+msgid "Look for scanners"
+msgstr ""
+
+#: scan/src/qml/Main.qml:95 scan/src/qml/Main.qml:104
+#, kde-format
+msgctxt "@label"
+msgid "Color"
+msgstr ""
+
+#: scan/src/qml/Main.qml:101
+#, kde-format
+msgid "Color"
+msgstr ""
+
+#: scan/src/qml/Main.qml:101
+#, kde-format
+msgid "Grayscale"
+msgstr ""
+
+#: scan/src/qml/Main.qml:109 scan/src/qml/Main.qml:118
+#, kde-format
+msgctxt "@label"
+msgid "Resolution"
+msgstr ""
+
+#: scan/src/qml/Main.qml:115
+#, kde-format
+msgid "%1 dpi"
+msgstr ""
+
+#: scan/src/qml/Main.qml:123 scan/src/qml/Main.qml:132
+#, kde-format
+msgctxt "@label"
+msgid "Save as"
+msgstr ""
+
+#: scan/src/qml/Main.qml:129
+#, kde-format
+msgid "PDF"
+msgstr ""
+
+#: scan/src/qml/Main.qml:129
+#, kde-format
+msgid "JPEG"
+msgstr ""
+
+#: scan/src/qml/Main.qml:129
+#, kde-format
+msgid "PNG"
+msgstr ""
+
+#: scan/src/qml/Main.qml:140
+#, kde-format
+msgctxt "@action:button"
+msgid "Preview"
+msgstr ""
+
+#: scan/src/qml/Main.qml:146
+#, kde-format
+msgctxt "@action:button"
+msgid "Scan another page"
+msgstr ""
+
+#: scan/src/qml/Main.qml:147
+#, kde-format
+msgctxt "@action:button"
+msgid "Scan"
+msgstr ""
+
+#: scan/src/qml/Main.qml:155
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr ""
+
+#: scan/src/qml/Main.qml:189
+#, kde-format
+msgid "The scanned picture"
+msgstr ""
+
+#: scan/src/qml/Main.qml:197
+#, kde-format
+msgid "Ready to scan"
+msgstr ""
+
+#: scan/src/qml/Main.qml:207
+#, kde-format
+msgid ""
+"Turn your scanner on and connect it to your network or to a USB port, then "
+"look again."
+msgstr ""
+
+#: scan/src/qml/Main.qml:208
+#, kde-format
+msgid "Put your page in the scanner, then press Preview or Scan."
+msgstr ""
+
+#: scan/src/qml/Main.qml:280
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove this page"
+msgstr ""
+
+#: scan/src/qml/Main.qml:287
+#, kde-format
+msgctxt "@action:button"
+msgid "Save…"
+msgstr ""
+
+#: scan/src/qml/Main.qml:296
+#, kde-format
+msgctxt "@action:button"
+msgid "Start over"
+msgstr ""
+
+#: scan/src/scancontroller.cpp:187
+#, kde-format
+msgctxt "@info"
+msgid "No scanner found. Turn it on, then look again."
+msgstr ""
+
+#: scan/src/scancontroller.cpp:193
+#, kde-format
+msgctxt "@info"
+msgid "Previewing…"
+msgstr ""
+
+#: scan/src/scancontroller.cpp:193
+#, kde-format
+msgctxt "@info"
+msgid "Scanning…"
+msgstr ""
+
+#: scan/src/scancontroller.cpp:199 scan/src/scanlogic.cpp:109
+#, kde-format
+msgctxt "@info"
+msgid "The scan was canceled."
+msgstr ""
+
+#: scan/src/scancontroller.cpp:206
+#, kde-format
+msgctxt "@info"
+msgid "The scanner sent nothing readable. Try again."
+msgstr ""
+
+#: scan/src/scancontroller.cpp:222
+#, kde-format
+msgctxt "@info"
+msgid "The page could not be kept. Is the disk full?"
+msgstr ""
+
+#: scan/src/scancontroller.cpp:253
+#, kde-format
+msgctxt "@info"
+msgid "Pick a folder on this computer."
+msgstr ""
+
+#: scan/src/scancontroller.cpp:268
+#, kde-format
+msgctxt "@info %1 is a file name"
+msgid "Saved as %1."
+msgstr ""
+
+#: scan/src/scandocument.cpp:95
+#, kde-format
+msgctxt "@info"
+msgid "A scanned page could not be read back."
+msgstr ""
+
+#: scan/src/scandocument.cpp:104 scan/src/scandocument.cpp:132
+#, kde-format
+msgctxt "@info"
+msgid "The PDF could not be written."
+msgstr ""
+
+#: scan/src/scandocument.cpp:121
+#, kde-format
+msgctxt "@info"
+msgid "There is nothing to save yet. Scan a page first."
+msgstr ""
+
+#: scan/src/scandocument.cpp:138 scan/src/scandocument.cpp:152
+#, kde-format
+msgctxt "@info"
+msgid "The file could not be saved there."
+msgstr ""
+
+#: scan/src/scanlogic.cpp:105
+#, kde-format
+msgctxt "@info"
+msgid "The scanner is busy. Try again in a moment."
+msgstr ""
+
+#: scan/src/scanlogic.cpp:107
+#, kde-format
+msgctxt "@info"
+msgid "Put a page in the scanner, then try again."
+msgstr ""
+
+#: scan/src/scanlogic.cpp:111
+#, kde-format
+msgctxt "@info"
+msgid "The scanner didn't accept those settings. Try another resolution."
+msgstr ""
+
+#: scan/src/scanlogic.cpp:114
+#, kde-format
+msgctxt "@info"
+msgid "The scanner stopped answering. Check that it is on and connected."
+msgstr ""
+
+#: scan/src/scanlogic.cpp:116
+#, kde-format
+msgctxt "@info"
+msgid "No scanner found."
+msgstr ""
+
+#: scan/src/scanlogic.cpp:117
+#, kde-format
+msgctxt "@info"
+msgid "The scan didn't work."
+msgstr ""
