@@ -17,6 +17,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 TOOL = ROOT / "raye-app-overrides"
 TABLE = ROOT / "identity.json"
+LANGUAGES = ["en", "fr", "de", "es", "hu", "it", "pt_BR", "ru", "uk"]
 
 # Words nobody using Raye should read in the Start menu, search or Open with.
 UPSTREAM = re.compile(
@@ -95,7 +96,7 @@ class Table(unittest.TestCase):
             ("org.kde.ark.desktop", "Archive Manager", "Gestionnaire d'archives"),
             ("nvidia-settings.desktop", "NVIDIA Control Panel", "Panneau de configuration NVIDIA"),
         ):
-            self.assertEqual(self.table[desktop_id]["name"], {"en": en, "fr": fr})
+            self.assertEqual({k: self.table[desktop_id]["name"][k] for k in ("en", "fr")}, {"en": en, "fr": fr})
 
     def test_every_entry_either_hides_or_has_both_languages(self):
         for desktop_id, app in self.table.items():
@@ -104,7 +105,7 @@ class Table(unittest.TestCase):
                 self.assertTrue(app.get("hidden"), f"{desktop_id}: no name and not hidden")
                 continue
             for key in ("name", "comment"):
-                self.assertEqual(sorted(app[key]), ["en", "fr"], f"{desktop_id} {key}")
+                self.assertEqual(sorted(app[key]), sorted(LANGUAGES), f"{desktop_id} {key}")
                 for text in app[key].values():
                     self.assertTrue(text.strip(), f"{desktop_id} {key}")
             self.assertTrue(app.get("icon"), f"{desktop_id}: no icon")
@@ -116,7 +117,7 @@ class Table(unittest.TestCase):
                     self.assertIsNone(UPSTREAM.search(text), f"{desktop_id} {key} {lang}: {text}")
 
     def test_no_two_visible_apps_share_a_name(self):
-        for lang in ("en", "fr"):
+        for lang in LANGUAGES:
             seen = {}
             for desktop_id, app in self.table.items():
                 if app.get("hidden") or "name" not in app:

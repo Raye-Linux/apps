@@ -3,6 +3,13 @@
   <mime-type type="application/x-raye-registry">
     <comment>Registry file</comment>
     <comment xml:lang="fr">Fichier du Registre</comment>
+    <comment xml:lang="de">Registrierungsdatei</comment>
+    <comment xml:lang="es">Archivo del Registro</comment>
+    <comment xml:lang="hu">Beállításjegyzék-fájl</comment>
+    <comment xml:lang="it">File di registro</comment>
+    <comment xml:lang="pt_BR">Arquivo do Registro</comment>
+    <comment xml:lang="ru">Файл реестра</comment>
+    <comment xml:lang="uk">Файл реєстру</comment>
     <sub-class-of type="text/plain"/>
     <glob pattern="*.rayereg"/>
     <icon name="org.raye.regedit"/>

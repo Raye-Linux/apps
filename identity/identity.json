@@ -1,146 +1,146 @@
 {
   "apps": {
     "org.kde.konsole.desktop": {
-      "name": {"en": "Terminal", "fr": "Terminal"},
-      "comment": {"en": "Type commands and run tools", "fr": "Saisir des commandes et lancer des outils"},
-      "keywords": {"en": "command;shell;prompt;console;cmd;", "fr": "commande;invite;console;cmd;"},
+      "name": {"en": "Terminal", "fr": "Terminal", "de": "Terminal", "es": "Terminal", "hu": "Terminál", "it": "Terminale", "pt_BR": "Terminal", "ru": "Терминал", "uk": "Термінал"},
+      "comment": {"en": "Type commands and run tools", "fr": "Saisir des commandes et lancer des outils", "de": "Befehle eingeben und Werkzeuge ausführen", "es": "Escribe comandos y ejecuta herramientas", "hu": "Parancsok beírása és eszközök futtatása", "it": "Digita comandi ed esegui strumenti", "pt_BR": "Digite comandos e execute ferramentas", "ru": "Ввод команд и запуск инструментов", "uk": "Введення команд і запуск інструментів"},
+      "keywords": {"en": "command;shell;prompt;console;cmd;", "fr": "commande;invite;console;cmd;", "de": "befehl;shell;eingabeaufforderung;konsole;cmd;", "es": "comando;shell;símbolo;consola;cmd;", "hu": "parancs;shell;parancssor;konzol;cmd;", "it": "comando;shell;prompt;console;cmd;", "pt_BR": "comando;shell;prompt;console;cmd;", "ru": "команда;оболочка;командная строка;консоль;cmd;", "uk": "команда;оболонка;командний рядок;консоль;cmd;"},
       "icon": "utilities-terminal"
     },
     "org.kde.kate.desktop": {
-      "name": {"en": "Text Editor", "fr": "Éditeur de texte"},
-      "comment": {"en": "Write and edit text files", "fr": "Écrire et modifier des fichiers texte"},
-      "keywords": {"en": "notepad;notes;text;code;", "fr": "bloc-notes;notes;texte;code;"},
+      "name": {"en": "Text Editor", "fr": "Éditeur de texte", "de": "Texteditor", "es": "Editor de texto", "hu": "Szövegszerkesztő", "it": "Editor di testo", "pt_BR": "Editor de Texto", "ru": "Текстовый редактор", "uk": "Текстовий редактор"},
+      "comment": {"en": "Write and edit text files", "fr": "Écrire et modifier des fichiers texte", "de": "Textdateien schreiben und bearbeiten", "es": "Escribe y edita archivos de texto", "hu": "Szövegfájlok írása és szerkesztése", "it": "Scrivi e modifica file di testo", "pt_BR": "Escreva e edite arquivos de texto", "ru": "Создание и редактирование текстовых файлов", "uk": "Створення та редагування текстових файлів"},
+      "keywords": {"en": "notepad;notes;text;code;", "fr": "bloc-notes;notes;texte;code;", "de": "notepad;notizen;text;code;", "es": "bloc de notas;notas;texto;código;", "hu": "jegyzettömb;jegyzet;szöveg;kód;", "it": "blocco note;note;testo;codice;", "pt_BR": "bloco de notas;notas;texto;código;", "ru": "блокнот;заметки;текст;код;", "uk": "блокнот;нотатки;текст;код;"},
       "icon": "accessories-text-editor"
     },
     "org.kde.kwrite.desktop": {"hidden": true},
     "org.kde.kcalc.desktop": {
-      "name": {"en": "Calculator", "fr": "Calculatrice"},
-      "comment": {"en": "Do quick and scientific calculations", "fr": "Faire des calculs simples ou scientifiques"},
-      "keywords": {"en": "math;calc;numbers;", "fr": "maths;calcul;nombres;"},
+      "name": {"en": "Calculator", "fr": "Calculatrice", "de": "Rechner", "es": "Calculadora", "hu": "Számológép", "it": "Calcolatrice", "pt_BR": "Calculadora", "ru": "Калькулятор", "uk": "Калькулятор"},
+      "comment": {"en": "Do quick and scientific calculations", "fr": "Faire des calculs simples ou scientifiques", "de": "Schnell und wissenschaftlich rechnen", "es": "Haz cálculos rápidos y científicos", "hu": "Gyors és tudományos számítások", "it": "Fai calcoli rapidi e scientifici", "pt_BR": "Faça cálculos rápidos e científicos", "ru": "Быстрые и инженерные вычисления", "uk": "Швидкі та наукові обчислення"},
+      "keywords": {"en": "math;calc;numbers;", "fr": "maths;calcul;nombres;", "de": "mathe;rechnen;zahlen;", "es": "matemáticas;calcular;números;", "hu": "matek;számolás;számok;", "it": "matematica;calcolo;numeri;", "pt_BR": "matemática;cálculo;números;", "ru": "математика;счёт;числа;", "uk": "математика;рахунок;числа;"},
       "icon": "accessories-calculator"
     },
     "org.kde.gwenview.desktop": {
-      "name": {"en": "Photos", "fr": "Photos"},
-      "comment": {"en": "View your pictures", "fr": "Regarder vos images"},
-      "keywords": {"en": "image;picture;viewer;gallery;", "fr": "image;photo;visionneuse;galerie;"},
+      "name": {"en": "Photos", "fr": "Photos", "de": "Fotos", "es": "Fotos", "hu": "Fényképek", "it": "Foto", "pt_BR": "Fotos", "ru": "Фотографии", "uk": "Фотографії"},
+      "comment": {"en": "View your pictures", "fr": "Regarder vos images", "de": "Ihre Bilder ansehen", "es": "Mira tus imágenes", "hu": "Képei megtekintése", "it": "Guarda le tue immagini", "pt_BR": "Veja suas imagens", "ru": "Просмотр ваших изображений", "uk": "Перегляд ваших зображень"},
+      "keywords": {"en": "image;picture;viewer;gallery;", "fr": "image;photo;visionneuse;galerie;", "de": "bild;foto;betrachter;galerie;", "es": "imagen;foto;visor;galería;", "hu": "kép;fénykép;nézegető;galéria;", "it": "immagine;foto;visualizzatore;galleria;", "pt_BR": "imagem;foto;visualizador;galeria;", "ru": "изображение;фото;просмотр;галерея;", "uk": "зображення;фото;переглядач;галерея;"},
       "icon": "multimedia-photo-viewer"
     },
     "org.kde.haruna.desktop": {
-      "name": {"en": "Media Player", "fr": "Lecteur multimédia"},
-      "comment": {"en": "Play videos and audio files", "fr": "Lire des vidéos et des fichiers audio"},
-      "keywords": {"en": "video;movie;film;player;", "fr": "vidéo;film;lecteur;"},
+      "name": {"en": "Media Player", "fr": "Lecteur multimédia", "de": "Medienwiedergabe", "es": "Reproductor multimedia", "hu": "Médialejátszó", "it": "Lettore multimediale", "pt_BR": "Reprodutor de mídia", "ru": "Медиаплеер", "uk": "Медіапрогравач"},
+      "comment": {"en": "Play videos and audio files", "fr": "Lire des vidéos et des fichiers audio", "de": "Videos und Audiodateien abspielen", "es": "Reproduce archivos de vídeo y audio", "hu": "Videó- és hangfájlok lejátszása", "it": "Riproduci file video e audio", "pt_BR": "Reproduza arquivos de vídeo e áudio", "ru": "Воспроизведение видео и аудио", "uk": "Відтворення відео та аудіо"},
+      "keywords": {"en": "video;movie;film;player;", "fr": "vidéo;film;lecteur;", "de": "video;film;player;", "es": "vídeo;película;reproductor;", "hu": "videó;film;lejátszó;", "it": "video;film;lettore;", "pt_BR": "vídeo;filme;player;", "ru": "видео;фильм;плеер;", "uk": "відео;фільм;програвач;"},
       "icon": "multimedia-video-player"
     },
     "org.kde.elisa.desktop": {
-      "name": {"en": "Music", "fr": "Musique"},
-      "comment": {"en": "Listen to your music", "fr": "Écouter votre musique"},
-      "keywords": {"en": "audio;song;album;playlist;", "fr": "audio;chanson;album;liste de lecture;"},
+      "name": {"en": "Music", "fr": "Musique", "de": "Musik", "es": "Música", "hu": "Zene", "it": "Musica", "pt_BR": "Músicas", "ru": "Музыка", "uk": "Музика"},
+      "comment": {"en": "Listen to your music", "fr": "Écouter votre musique", "de": "Ihre Musik hören", "es": "Escucha tu música", "hu": "Zenéi hallgatása", "it": "Ascolta la tua musica", "pt_BR": "Ouça suas músicas", "ru": "Слушайте свою музыку", "uk": "Слухайте свою музику"},
+      "keywords": {"en": "audio;song;album;playlist;", "fr": "audio;chanson;album;liste de lecture;", "de": "audio;lied;album;wiedergabeliste;", "es": "audio;canción;álbum;lista;", "hu": "hang;dal;album;lejátszási lista;", "it": "audio;canzone;album;playlist;", "pt_BR": "áudio;música;álbum;playlist;", "ru": "аудио;песня;альбом;плейлист;", "uk": "аудіо;пісня;альбом;список відтворення;"},
       "icon": "multimedia-audio-player"
     },
     "org.kde.okular.desktop": {
-      "name": {"en": "Document Viewer", "fr": "Visionneuse de documents"},
-      "comment": {"en": "Read PDF files and e-books", "fr": "Lire des PDF et des livres numériques"},
+      "name": {"en": "Document Viewer", "fr": "Visionneuse de documents", "de": "Dokumentenbetrachter", "es": "Visor de documentos", "hu": "Dokumentummegjelenítő", "it": "Visualizzatore di documenti", "pt_BR": "Visualizador de documentos", "ru": "Просмотр документов", "uk": "Перегляд документів"},
+      "comment": {"en": "Read PDF files and e-books", "fr": "Lire des PDF et des livres numériques", "de": "PDF-Dateien und E-Books lesen", "es": "Lee archivos PDF y libros electrónicos", "hu": "PDF-fájlok és e-könyvek olvasása", "it": "Leggi file PDF ed ebook", "pt_BR": "Leia arquivos PDF e e-books", "ru": "Чтение файлов PDF и электронных книг", "uk": "Читання файлів PDF та електронних книжок"},
       "icon": "document-viewer",
       "hidden": true
     },
     "org.kde.ark.desktop": {
-      "name": {"en": "Archive Manager", "fr": "Gestionnaire d'archives"},
-      "comment": {"en": "Open and create zip files", "fr": "Ouvrir et créer des fichiers zip"},
+      "name": {"en": "Archive Manager", "fr": "Gestionnaire d'archives", "de": "Archivverwaltung", "es": "Gestor de archivos comprimidos", "hu": "Archívumkezelő", "it": "Gestore di archivi", "pt_BR": "Gerenciador de arquivos compactados", "ru": "Менеджер архивов", "uk": "Менеджер архівів"},
+      "comment": {"en": "Open and create zip files", "fr": "Ouvrir et créer des fichiers zip", "de": "ZIP-Dateien öffnen und erstellen", "es": "Abre y crea archivos zip", "hu": "ZIP-fájlok megnyitása és készítése", "it": "Apri e crea file zip", "pt_BR": "Abra e crie arquivos zip", "ru": "Открытие и создание zip-файлов", "uk": "Відкриття та створення zip-файлів"},
       "icon": "utilities-file-archiver",
       "hidden": true
     },
     "org.kde.spectacle.desktop": {
-      "name": {"en": "Screen Capture", "fr": "Capture d'écran"},
-      "comment": {"en": "Take a picture of your screen", "fr": "Prendre une image de votre écran"},
-      "keywords": {"en": "screenshot;snip;print screen;", "fr": "capture;copie d'écran;impression écran;"},
+      "name": {"en": "Screen Capture", "fr": "Capture d'écran", "de": "Bildschirmaufnahme", "es": "Captura de pantalla", "hu": "Képernyőfelvétel", "it": "Cattura schermo", "pt_BR": "Captura de tela", "ru": "Снимок экрана", "uk": "Знімок екрана"},
+      "comment": {"en": "Take a picture of your screen", "fr": "Prendre une image de votre écran", "de": "Ein Bild Ihres Bildschirms machen", "es": "Haz una imagen de tu pantalla", "hu": "Kép készítése a képernyőről", "it": "Scatta un'immagine dello schermo", "pt_BR": "Tire uma imagem da sua tela", "ru": "Сделать снимок вашего экрана", "uk": "Зробити знімок вашого екрана"},
+      "keywords": {"en": "screenshot;snip;print screen;", "fr": "capture;copie d'écran;impression écran;", "de": "bildschirmfoto;screenshot;ausschneiden;druck;", "es": "captura;recorte;imprimir pantalla;", "hu": "képernyőkép;kivágás;print screen;", "it": "schermata;ritaglio;stamp;", "pt_BR": "captura;recorte;print screen;", "ru": "скриншот;ножницы;print screen;", "uk": "скріншот;вирізати;print screen;"},
       "icon": "accessories-screenshot"
     },
     "org.kde.plasma-systemmonitor.desktop": {
-      "name": {"en": "Task Manager", "fr": "Gestionnaire des tâches"},
-      "comment": {"en": "See what is running and how hard your computer works", "fr": "Voir ce qui tourne et l'effort de votre ordinateur"},
-      "keywords": {"en": "process;performance;memory;cpu;", "fr": "processus;performances;mémoire;processeur;"},
+      "name": {"en": "Task Manager", "fr": "Gestionnaire des tâches", "de": "Task-Manager", "es": "Administrador de tareas", "hu": "Feladatkezelő", "it": "Gestione attività", "pt_BR": "Gerenciador de tarefas", "ru": "Диспетчер задач", "uk": "Диспетчер завдань"},
+      "comment": {"en": "See what is running and how hard your computer works", "fr": "Voir ce qui tourne et l'effort de votre ordinateur", "de": "Sehen, was läuft und wie stark Ihr Computer arbeitet", "es": "Mira qué se está ejecutando y cuánto trabaja tu equipo", "hu": "Lássa, mi fut, és mennyire dolgozik a számítógép", "it": "Guarda cosa è in esecuzione e quanto lavora il computer", "pt_BR": "Veja o que está em execução e quanto o computador trabalha", "ru": "Что запущено и насколько загружен компьютер", "uk": "Що запущено і наскільки завантажений комп’ютер"},
+      "keywords": {"en": "process;performance;memory;cpu;", "fr": "processus;performances;mémoire;processeur;", "de": "prozess;leistung;speicher;cpu;", "es": "proceso;rendimiento;memoria;cpu;", "hu": "folyamat;teljesítmény;memória;cpu;", "it": "processo;prestazioni;memoria;cpu;", "pt_BR": "processo;desempenho;memória;cpu;", "ru": "процесс;производительность;память;cpu;", "uk": "процес;продуктивність;пам’ять;cpu;"},
       "icon": "utilities-system-monitor",
       "replaced_by": "org.raye.taskmanager.desktop"
     },
     "org.kde.kclock.desktop": {
-      "name": {"en": "Clock", "fr": "Horloge"},
-      "comment": {"en": "Alarms, timers and world clocks", "fr": "Alarmes, minuteurs et horloges du monde"},
-      "keywords": {"en": "alarm;timer;stopwatch;", "fr": "alarme;minuteur;chronomètre;"},
+      "name": {"en": "Clock", "fr": "Horloge", "de": "Uhr", "es": "Reloj", "hu": "Óra", "it": "Orologio", "pt_BR": "Relógio", "ru": "Часы", "uk": "Годинник"},
+      "comment": {"en": "Alarms, timers and world clocks", "fr": "Alarmes, minuteurs et horloges du monde", "de": "Wecker, Timer und Weltuhren", "es": "Alarmas, temporizadores y relojes mundiales", "hu": "Ébresztők, időzítők és világórák", "it": "Sveglie, timer e orologi dal mondo", "pt_BR": "Alarmes, temporizadores e relógios mundiais", "ru": "Будильники, таймеры и мировое время", "uk": "Будильники, таймери та світовий час"},
+      "keywords": {"en": "alarm;timer;stopwatch;", "fr": "alarme;minuteur;chronomètre;", "de": "wecker;timer;stoppuhr;", "es": "alarma;temporizador;cronómetro;", "hu": "ébresztő;időzítő;stopper;", "it": "sveglia;timer;cronometro;", "pt_BR": "alarme;temporizador;cronômetro;", "ru": "будильник;таймер;секундомер;", "uk": "будильник;таймер;секундомір;"},
       "icon": "raye-clock",
       "replaced_by": "org.raye.clock.desktop"
     },
     "org.kde.krecorder.desktop": {
-      "name": {"en": "Sound Recorder", "fr": "Enregistreur audio"},
-      "comment": {"en": "Record your voice", "fr": "Enregistrer votre voix"},
-      "keywords": {"en": "audio;microphone;voice;", "fr": "audio;micro;voix;"},
+      "name": {"en": "Sound Recorder", "fr": "Enregistreur audio", "de": "Sprachrekorder", "es": "Grabadora de sonidos", "hu": "Hangrögzítő", "it": "Registratore vocale", "pt_BR": "Gravador de Som", "ru": "Диктофон", "uk": "Диктофон"},
+      "comment": {"en": "Record your voice", "fr": "Enregistrer votre voix", "de": "Ihre Stimme aufnehmen", "es": "Graba tu voz", "hu": "Hangja felvétele", "it": "Registra la tua voce", "pt_BR": "Grave sua voz", "ru": "Запись вашего голоса", "uk": "Запис вашого голосу"},
+      "keywords": {"en": "audio;microphone;voice;", "fr": "audio;micro;voix;", "de": "audio;mikrofon;stimme;", "es": "audio;micrófono;voz;", "hu": "hang;mikrofon;felvétel;", "it": "audio;microfono;voce;", "pt_BR": "áudio;microfone;voz;", "ru": "аудио;микрофон;голос;", "uk": "аудіо;мікрофон;голос;"},
       "icon": "raye-sound-recorder"
     },
     "org.kde.kolourpaint.desktop": {
-      "name": {"en": "Paint", "fr": "Paint"},
-      "comment": {"en": "Draw and touch up pictures", "fr": "Dessiner et retoucher des images"},
-      "keywords": {"en": "draw;image;sketch;", "fr": "dessin;image;croquis;"},
+      "name": {"en": "Paint", "fr": "Paint", "de": "Paint", "es": "Paint", "hu": "Paint", "it": "Paint", "pt_BR": "Paint", "ru": "Paint", "uk": "Paint"},
+      "comment": {"en": "Draw and touch up pictures", "fr": "Dessiner et retoucher des images", "de": "Zeichnen und Bilder nachbessern", "es": "Dibuja y retoca imágenes", "hu": "Rajzolás és képek retusálása", "it": "Disegna e ritocca immagini", "pt_BR": "Desenhe e retoque imagens", "ru": "Рисование и ретушь изображений", "uk": "Малювання та ретуш зображень"},
+      "keywords": {"en": "draw;image;sketch;", "fr": "dessin;image;croquis;", "de": "zeichnen;bild;skizze;", "es": "dibujar;imagen;boceto;", "hu": "rajz;kép;vázlat;", "it": "disegno;immagine;schizzo;", "pt_BR": "desenho;imagem;esboço;", "ru": "рисовать;изображение;набросок;", "uk": "малювати;зображення;ескіз;"},
       "icon": "raye-paint"
     },
     "org.kde.kcharselect.desktop": {
-      "name": {"en": "Character Map", "fr": "Table des caractères"},
-      "comment": {"en": "Find and copy special characters", "fr": "Trouver et copier des caractères spéciaux"},
-      "keywords": {"en": "symbol;unicode;letter;", "fr": "symbole;unicode;lettre;"},
+      "name": {"en": "Character Map", "fr": "Table des caractères", "de": "Zeichentabelle", "es": "Mapa de caracteres", "hu": "Karaktertábla", "it": "Mappa caratteri", "pt_BR": "Mapa de caracteres", "ru": "Таблица символов", "uk": "Таблиця символів"},
+      "comment": {"en": "Find and copy special characters", "fr": "Trouver et copier des caractères spéciaux", "de": "Sonderzeichen finden und kopieren", "es": "Busca y copia caracteres especiales", "hu": "Különleges karakterek keresése és másolása", "it": "Trova e copia caratteri speciali", "pt_BR": "Encontre e copie caracteres especiais", "ru": "Поиск и копирование специальных символов", "uk": "Пошук і копіювання спеціальних символів"},
+      "keywords": {"en": "symbol;unicode;letter;", "fr": "symbole;unicode;lettre;", "de": "symbol;unicode;buchstabe;", "es": "símbolo;unicode;letra;", "hu": "szimbólum;unicode;betű;", "it": "simbolo;unicode;lettera;", "pt_BR": "símbolo;unicode;letra;", "ru": "символ;юникод;буква;", "uk": "символ;юнікод;літера;"},
       "icon": "accessories-character-map"
     },
     "org.kde.partitionmanager.desktop": {
-      "name": {"en": "Disk Management", "fr": "Gestion des disques"},
-      "comment": {"en": "Format disks and change their partitions", "fr": "Formater les disques et modifier leurs partitions"},
-      "keywords": {"en": "partition;format;drive;", "fr": "partition;formater;lecteur;"},
+      "name": {"en": "Disk Management", "fr": "Gestion des disques", "de": "Datenträgerverwaltung", "es": "Administración de discos", "hu": "Lemezkezelés", "it": "Gestione disco", "pt_BR": "Gerenciamento de Disco", "ru": "Управление дисками", "uk": "Керування дисками"},
+      "comment": {"en": "Format disks and change their partitions", "fr": "Formater les disques et modifier leurs partitions", "de": "Datenträger formatieren und Partitionen ändern", "es": "Formatea discos y cambia sus particiones", "hu": "Lemezek formázása és partícióik módosítása", "it": "Formatta dischi e modifica le partizioni", "pt_BR": "Formate discos e altere suas partições", "ru": "Форматирование дисков и изменение разделов", "uk": "Форматування дисків і зміна розділів"},
+      "keywords": {"en": "partition;format;drive;", "fr": "partition;formater;lecteur;", "de": "partition;formatieren;laufwerk;", "es": "partición;formatear;unidad;", "hu": "partíció;formázás;meghajtó;", "it": "partizione;formattare;unità;", "pt_BR": "partição;formatar;unidade;", "ru": "раздел;форматирование;диск;", "uk": "розділ;форматування;диск;"},
       "icon": "partitionmanager"
     },
     "org.kde.kinfocenter.desktop": {
-      "name": {"en": "System Information", "fr": "Informations système"},
-      "comment": {"en": "See what is inside your computer", "fr": "Voir ce que contient votre ordinateur"},
-      "keywords": {"en": "hardware;specs;about;", "fr": "matériel;caractéristiques;"},
+      "name": {"en": "System Information", "fr": "Informations système", "de": "Systeminformationen", "es": "Información del sistema", "hu": "Rendszerinformáció", "it": "Informazioni di sistema", "pt_BR": "Informações do sistema", "ru": "Сведения о системе", "uk": "Відомості про систему"},
+      "comment": {"en": "See what is inside your computer", "fr": "Voir ce que contient votre ordinateur", "de": "Sehen, was in Ihrem Computer steckt", "es": "Mira qué hay dentro de tu equipo", "hu": "Lássa, mi van a számítógépében", "it": "Guarda cosa c'è nel tuo computer", "pt_BR": "Veja o que há dentro do seu computador", "ru": "Что внутри вашего компьютера", "uk": "Що всередині вашого комп’ютера"},
+      "keywords": {"en": "hardware;specs;about;", "fr": "matériel;caractéristiques;", "de": "hardware;daten;info;", "es": "hardware;especificaciones;acerca de;", "hu": "hardver;adatok;névjegy;", "it": "hardware;specifiche;informazioni;", "pt_BR": "hardware;especificações;sobre;", "ru": "оборудование;характеристики;о системе;", "uk": "обладнання;характеристики;про систему;"},
       "icon": "raye-system-info"
     },
     "org.kde.krdc.desktop": {
-      "name": {"en": "Remote Desktop", "fr": "Bureau à distance"},
-      "comment": {"en": "Use another computer from this one", "fr": "Utiliser un autre ordinateur depuis celui-ci"},
-      "keywords": {"en": "rdp;vnc;remote;", "fr": "rdp;vnc;distance;"},
+      "name": {"en": "Remote Desktop", "fr": "Bureau à distance", "de": "Remotedesktop", "es": "Escritorio remoto", "hu": "Távoli asztal", "it": "Desktop remoto", "pt_BR": "Área de trabalho remota", "ru": "Удалённый рабочий стол", "uk": "Віддалений робочий стіл"},
+      "comment": {"en": "Use another computer from this one", "fr": "Utiliser un autre ordinateur depuis celui-ci", "de": "Von hier aus einen anderen Computer bedienen", "es": "Usa otro equipo desde este", "hu": "Másik számítógép használata erről a gépről", "it": "Usa un altro computer da questo", "pt_BR": "Use outro computador a partir deste", "ru": "Управление другим компьютером с этого", "uk": "Керування іншим комп’ютером із цього"},
+      "keywords": {"en": "rdp;vnc;remote;", "fr": "rdp;vnc;distance;", "de": "rdp;vnc;fernzugriff;", "es": "rdp;vnc;remoto;", "hu": "rdp;vnc;távoli;", "it": "rdp;vnc;remoto;", "pt_BR": "rdp;vnc;remoto;", "ru": "rdp;vnc;удалённый;", "uk": "rdp;vnc;віддалений;"},
       "icon": "raye-remote-desktop"
     },
     "org.kde.skanpage.desktop": {
-      "name": {"en": "Scan", "fr": "Numériser"},
-      "comment": {"en": "Scan documents and pictures", "fr": "Numériser des documents et des images"},
-      "keywords": {"en": "scanner;document;pdf;", "fr": "numériseur;scanner;document;pdf;"},
+      "name": {"en": "Scan", "fr": "Numériser", "de": "Scannen", "es": "Escanear", "hu": "Beolvasás", "it": "Scansione", "pt_BR": "Digitalizar", "ru": "Сканирование", "uk": "Сканування"},
+      "comment": {"en": "Scan documents and pictures", "fr": "Numériser des documents et des images", "de": "Dokumente und Bilder scannen", "es": "Escanea documentos e imágenes", "hu": "Dokumentumok és képek beolvasása", "it": "Scansiona documenti e immagini", "pt_BR": "Digitalize documentos e imagens", "ru": "Сканирование документов и изображений", "uk": "Сканування документів і зображень"},
+      "keywords": {"en": "scanner;document;pdf;", "fr": "numériseur;scanner;document;pdf;", "de": "scanner;dokument;pdf;", "es": "escáner;documento;pdf;", "hu": "szkenner;dokumentum;pdf;", "it": "scanner;documento;pdf;", "pt_BR": "scanner;documento;pdf;", "ru": "сканер;документ;pdf;", "uk": "сканер;документ;pdf;"},
       "icon": "raye-scan",
       "replaced_by": "org.raye.scan.desktop"
     },
     "org.kde.kdeconnect.app.desktop": {
-      "name": {"en": "Phone Connection", "fr": "Connexion au téléphone"},
-      "comment": {"en": "Use your phone with this computer", "fr": "Utiliser votre téléphone avec cet ordinateur"},
-      "keywords": {"en": "android;mobile;phone;sms;", "fr": "android;mobile;téléphone;sms;"},
+      "name": {"en": "Phone Connection", "fr": "Connexion au téléphone", "de": "Telefonverbindung", "es": "Conexión con el teléfono", "hu": "Telefonkapcsolat", "it": "Collegamento al telefono", "pt_BR": "Conexão com o telefone", "ru": "Связь с телефоном", "uk": "Зв’язок із телефоном"},
+      "comment": {"en": "Use your phone with this computer", "fr": "Utiliser votre téléphone avec cet ordinateur", "de": "Ihr Telefon mit diesem Computer nutzen", "es": "Usa tu teléfono con este equipo", "hu": "Telefonja használata ezzel a számítógéppel", "it": "Usa il telefono con questo computer", "pt_BR": "Use seu telefone com este computador", "ru": "Используйте телефон вместе с компьютером", "uk": "Користуйтеся телефоном разом із комп’ютером"},
+      "keywords": {"en": "android;mobile;phone;sms;", "fr": "android;mobile;téléphone;sms;", "de": "android;handy;telefon;sms;", "es": "android;móvil;teléfono;sms;", "hu": "android;mobil;telefon;sms;", "it": "android;cellulare;telefono;sms;", "pt_BR": "android;celular;telefone;sms;", "ru": "android;мобильный;телефон;смс;", "uk": "android;мобільний;телефон;смс;"},
       "icon": "raye-phone"
     },
     "btrfs-assistant.desktop": {
-      "name": {"en": "Restore Points", "fr": "Points de restauration"},
-      "comment": {"en": "Go back to an earlier state of your system", "fr": "Revenir à un état antérieur de votre système"},
-      "keywords": {"en": "snapshot;backup;rollback;", "fr": "instantané;sauvegarde;restauration;"},
+      "name": {"en": "Restore Points", "fr": "Points de restauration", "de": "Wiederherstellungspunkte", "es": "Puntos de restauración", "hu": "Visszaállítási pontok", "it": "Punti di ripristino", "pt_BR": "Pontos de restauração", "ru": "Точки восстановления", "uk": "Точки відновлення"},
+      "comment": {"en": "Go back to an earlier state of your system", "fr": "Revenir à un état antérieur de votre système", "de": "Zu einem früheren Zustand Ihres Systems zurückkehren", "es": "Vuelve a un estado anterior de tu sistema", "hu": "Visszatérés a rendszer korábbi állapotához", "it": "Torna a uno stato precedente del sistema", "pt_BR": "Volte a um estado anterior do sistema", "ru": "Возврат к прежнему состоянию системы", "uk": "Повернення до попереднього стану системи"},
+      "keywords": {"en": "snapshot;backup;rollback;", "fr": "instantané;sauvegarde;restauration;", "de": "snapshot;sicherung;zurücksetzen;", "es": "instantánea;copia;deshacer;", "hu": "pillanatkép;mentés;visszaállítás;", "it": "istantanea;backup;ripristino;", "pt_BR": "snapshot;backup;reverter;", "ru": "снимок;копия;откат;", "uk": "знімок;копія;відкат;"},
       "icon": "raye-restore",
       "hidden": true
     },
     "org.kde.ksystemlog.desktop": {
-      "name": {"en": "Event Viewer", "fr": "Observateur d'événements"},
-      "comment": {"en": "Read what your system has recorded", "fr": "Lire ce que votre système a enregistré"},
+      "name": {"en": "Event Viewer", "fr": "Observateur d'événements", "de": "Ereignisanzeige", "es": "Visor de eventos", "hu": "Eseménynapló", "it": "Visualizzatore eventi", "pt_BR": "Visualizador de eventos", "ru": "Просмотр событий", "uk": "Перегляд подій"},
+      "comment": {"en": "Read what your system has recorded", "fr": "Lire ce que votre système a enregistré", "de": "Lesen, was Ihr System aufgezeichnet hat", "es": "Lee lo que tu sistema ha registrado", "hu": "Olvassa el, mit rögzített a rendszer", "it": "Leggi cosa ha registrato il sistema", "pt_BR": "Leia o que o sistema registrou", "ru": "Что записала ваша система", "uk": "Що записала ваша система"},
       "icon": "utilities-log-viewer",
       "hidden": true
     },
     "org.kde.kwalletmanager.desktop": {
-      "name": {"en": "Saved Passwords", "fr": "Mots de passe enregistrés"},
-      "comment": {"en": "See the passwords your apps have saved", "fr": "Voir les mots de passe enregistrés par vos applications"},
+      "name": {"en": "Saved Passwords", "fr": "Mots de passe enregistrés", "de": "Gespeicherte Kennwörter", "es": "Contraseñas guardadas", "hu": "Mentett jelszavak", "it": "Password salvate", "pt_BR": "Senhas salvas", "ru": "Сохранённые пароли", "uk": "Збережені паролі"},
+      "comment": {"en": "See the passwords your apps have saved", "fr": "Voir les mots de passe enregistrés par vos applications", "de": "Die Kennwörter ansehen, die Ihre Apps gespeichert haben", "es": "Mira las contraseñas que tus aplicaciones han guardado", "hu": "Az alkalmazások által mentett jelszavak megtekintése", "it": "Guarda le password salvate dalle tue app", "pt_BR": "Veja as senhas que seus aplicativos salvaram", "ru": "Пароли, сохранённые вашими приложениями", "uk": "Паролі, які зберегли ваші програми"},
       "icon": "kwalletmanager",
       "hidden": true
     },
     "nvidia-settings.desktop": {
-      "name": {"en": "NVIDIA Control Panel", "fr": "Panneau de configuration NVIDIA"},
-      "comment": {"en": "Change the settings of your NVIDIA graphics card", "fr": "Modifier les paramètres de votre carte graphique NVIDIA"},
-      "keywords": {"en": "nvidia;gpu;graphics;geforce;video card;", "fr": "nvidia;gpu;carte graphique;geforce;carte vidéo;"},
+      "name": {"en": "NVIDIA Control Panel", "fr": "Panneau de configuration NVIDIA", "de": "NVIDIA-Systemsteuerung", "es": "Panel de control de NVIDIA", "hu": "NVIDIA vezérlőpult", "it": "Pannello di controllo NVIDIA", "pt_BR": "Painel de Controle da NVIDIA", "ru": "Панель управления NVIDIA", "uk": "Панель керування NVIDIA"},
+      "comment": {"en": "Change the settings of your NVIDIA graphics card", "fr": "Modifier les paramètres de votre carte graphique NVIDIA", "de": "Einstellungen Ihrer NVIDIA-Grafikkarte ändern", "es": "Cambia la configuración de tu tarjeta gráfica NVIDIA", "hu": "NVIDIA videokártyája beállításainak módosítása", "it": "Modifica le impostazioni della scheda grafica NVIDIA", "pt_BR": "Altere as configurações da sua placa de vídeo NVIDIA", "ru": "Настройки видеокарты NVIDIA", "uk": "Параметри відеокарти NVIDIA"},
+      "keywords": {"en": "nvidia;gpu;graphics;geforce;video card;", "fr": "nvidia;gpu;carte graphique;geforce;carte vidéo;", "de": "nvidia;gpu;grafik;geforce;grafikkarte;", "es": "nvidia;gpu;gráficos;geforce;tarjeta de vídeo;", "hu": "nvidia;gpu;grafika;geforce;videokártya;", "it": "nvidia;gpu;grafica;geforce;scheda video;", "pt_BR": "nvidia;gpu;gráficos;geforce;placa de vídeo;", "ru": "nvidia;gpu;графика;geforce;видеокарта;", "uk": "nvidia;gpu;графіка;geforce;відеокарта;"},
       "icon": "nvidia-settings"
     },
     "systemsettings.desktop": {"hidden": true},

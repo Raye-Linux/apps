@@ -29,7 +29,12 @@ class NotADesktopFile(Exception):
 
 
 def localized(key, texts):
-    return [f"{key}={texts['en']}", f"{key}[fr]={texts['fr']}"]
+    lines = [f"{key}={texts['en']}"]
+    lines += [f"{key}[{lang}]={text}" for lang, text in texts.items() if lang != "en"]
+    # any other Portuguese reads the Brazilian words
+    if "pt_BR" in texts:
+        lines.append(f"{key}[pt]={texts['pt_BR']}")
+    return lines
 
 
 def old_name(head):
@@ -58,7 +63,7 @@ def rewrite(text, app, hide):
         old = old_name(head)
         head = [line for line in head if not WORDS.match(line)]
         added += localized("Name", app["name"]) + localized("Comment", app["comment"])
-        words = dict(app.get("keywords", {"en": "", "fr": ""}))
+        words = dict(app.get("keywords") or dict.fromkeys(app["name"], ""))
         if old and old != app["name"]["en"].lower():
             words = {lang: f"{text}{old};" for lang, text in words.items()}
         if any(words.values()):

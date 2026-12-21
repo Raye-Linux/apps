@@ -1,7 +1,7 @@
 # raye-app-identity: what the stock apps are called and which icon they
 # use in Start, search and Open with. A table and a generator, no C++.
 #
-# identity.json             the names, in English and French
+# identity.json             the names, in every language Raye offers
 # raye-app-overrides        writes them next to the stock .desktop files
 # raye-app-overrides.sh     puts that folder first in XDG_DATA_DIRS
 #
