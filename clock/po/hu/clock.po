@@ -9,673 +9,1346 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:38
 #, kde-format
 msgctxt "@item alarm sound"
 msgid "Chimes"
-msgstr ""
+msgstr "Harangjáték"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:40
 #, kde-format
 msgctxt "@item alarm sound"
 msgid "Marimba"
-msgstr ""
+msgstr "Marimba"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:42
 #, kde-format
 msgctxt "@item alarm sound"
 msgid "Pulse"
-msgstr ""
+msgstr "Lüktetés"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:44
 #, kde-format
 msgctxt "@item alarm sound"
 msgid "Dawn"
-msgstr ""
+msgstr "Hajnal"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:45
 #, kde-format
 msgctxt "@item alarm sound"
 msgid "Glow"
-msgstr ""
+msgstr "Ragyogás"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:164
 #, kde-format
 msgctxt "@info city, country"
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:174
 #, kde-format
 msgctxt "@info part of: Rings in…"
 msgid "%1 day"
 msgid_plural "%1 days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 nap"
+msgstr[1] "%1 nap"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:176
 #, kde-format
 msgctxt "@info part of: Rings in…"
 msgid "%1 hour"
 msgid_plural "%1 hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 óra"
+msgstr[1] "%1 óra"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:179
 #, kde-format
 msgctxt "@info part of: Rings in…"
 msgid "%1 minute"
 msgid_plural "%1 minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 perc"
+msgstr[1] "%1 perc"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:181
 #, kde-format
 msgctxt "@info"
 msgid "Rings in less than a minute"
-msgstr ""
+msgstr "Kevesebb mint egy perc múlva szólal meg"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:183
 #, kde-format
 msgctxt "@info %1 is a length of time"
 msgid "Rings in %1"
-msgstr ""
+msgstr "Megszólal ennyi idő múlva: %1"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:184
 #, kde-format
 msgctxt "@info %1 and %2 are lengths of time"
 msgid "Rings in %1, %2"
-msgstr ""
+msgstr "Megszólal ennyi idő múlva: %1, %2"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:209
 #, kde-format
 msgctxt "@info"
 msgid "Snoozed until %1"
-msgstr ""
+msgstr "Szundi eddig: %1"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:260
 #, kde-format
 msgctxt "@info"
 msgid "Tomorrow"
-msgstr ""
+msgstr "Holnap"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:261
 #, kde-format
 msgctxt "@info"
 msgid "Yesterday"
-msgstr ""
+msgstr "Tegnap"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:262
 #, kde-format
 msgctxt "@info"
 msgid "Today"
-msgstr ""
+msgstr "Ma"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:267
 #, kde-format
 msgctxt "@info"
 msgid "Same time"
-msgstr ""
+msgstr "Azonos idő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:269
 #, kde-format
 msgctxt "@info"
 msgid "%1 hour ahead"
 msgid_plural "%1 hours ahead"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 órával előrébb"
+msgstr[1] "%1 órával előrébb"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:270
 #, kde-format
 msgctxt "@info"
 msgid "%1 hour behind"
 msgid_plural "%1 hours behind"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 órával hátrébb"
+msgstr[1] "%1 órával hátrébb"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:272
 #, kde-format
 msgctxt "@info hours and minutes"
 msgid "%1 h %2 min ahead"
-msgstr ""
+msgstr "%1 ó %2 perccel előrébb"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:273
 #, kde-format
 msgctxt "@info hours and minutes"
 msgid "%1 h %2 min behind"
-msgstr ""
+msgstr "%1 ó %2 perccel hátrébb"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:360
 #, kde-format
 msgctxt "@info"
 msgid "Could not save the alarms: %1"
-msgstr ""
+msgstr "Az ébresztőket nem sikerült menteni: %1"
 
+# Machine translation (2026-12), please review.
 #: clock/src/clockmodel.cpp:370
 #, kde-format
 msgctxt "@info"
 msgid "Could not save the timers: %1"
-msgstr ""
+msgstr "Az időzítőket nem sikerült menteni: %1"
 
+# Machine translation (2026-12), please review.
 #: clock/src/main.cpp:45 clock/src/qml/Main.qml:24
 #, kde-format
 msgid "Clock"
-msgstr ""
+msgstr "Óra"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmCard.qml:65 clock/src/qml/AlarmSheet.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete alarm"
-msgstr ""
+msgstr "Ébresztő törlése"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmCard.qml:72
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Alarm on"
-msgstr ""
+msgstr "Ébresztő be"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmCard.qml:98
 #, kde-format
 msgctxt "@info alarm with no name"
 msgid "Alarm"
-msgstr ""
+msgstr "Ébresztő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmCard.qml:118
 #, kde-format
 msgctxt "@info alarm that rings once"
 msgid "Only once"
-msgstr ""
+msgstr "Csak egyszer"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:26
 #, kde-format
 msgctxt "@item snooze"
 msgid "Off"
-msgstr ""
+msgstr "Ki"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:27 clock/src/qml/AlarmSheet.qml:28
 #: clock/src/qml/AlarmSheet.qml:29 clock/src/qml/AlarmSheet.qml:30
 #, kde-format
 msgctxt "@item snooze"
 msgid "%1 minute"
 msgid_plural "%1 minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 perc"
+msgstr[1] "%1 perc"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:31
 #, kde-format
 msgctxt "@item snooze"
 msgid "1 hour"
-msgstr ""
+msgstr "1 óra"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:70
 #, kde-format
 msgctxt "@title:window"
 msgid "Add new alarm"
-msgstr ""
+msgstr "Új ébresztő hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:70
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit alarm"
-msgstr ""
+msgstr "Ébresztő szerkesztése"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:109
 #, kde-format
 msgctxt "@label"
 msgid "Hour"
-msgstr ""
+msgstr "Óra"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:121
 #, kde-format
 msgctxt "@label"
 msgid "Minute"
-msgstr ""
+msgstr "Perc"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:128
 #, kde-format
 msgctxt "@label"
 msgid "AM or PM"
-msgstr ""
+msgstr "De. vagy du."
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:135
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Alarm name"
-msgstr ""
+msgstr "Ébresztő neve"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:146 clock/src/qml/AlarmSheet.qml:151
 #, kde-format
 msgctxt "@option:check"
 msgid "Repeat alarm"
-msgstr ""
+msgstr "Ébresztő ismétlése"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:184
 #, kde-format
 msgctxt "@label"
 msgid "Alarm sound"
-msgstr ""
+msgstr "Ébresztőhang"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "Stop"
-msgstr ""
+msgstr "Leállítás"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "Play the sound"
-msgstr ""
+msgstr "Hang lejátszása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:202
 #, kde-format
 msgctxt "@label"
 msgid "Snooze time"
-msgstr ""
+msgstr "Szundi időtartama"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:209 clock/src/qml/TimerSheet.qml:97
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
-msgstr ""
+msgstr "Mentés"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmSheet.qml:216 clock/src/qml/CitySheet.qml:119
 #: clock/src/qml/TimerSheet.qml:104
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr ""
+msgstr "Mégse"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:33
 #, kde-format
 msgctxt "@info"
 msgid "Alarms wake your PC from sleep."
-msgstr ""
+msgstr "Az ébresztők felébresztik a számítógépet alvó állapotból."
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:34
 #, kde-format
 msgctxt "@info"
 msgid "This PC can't wake from sleep for alarms."
-msgstr ""
+msgstr "Ez a számítógép nem tud az ébresztők miatt felébredni alvó állapotból."
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:36
 #, kde-format
 msgctxt "@info"
-msgid ""
-"They do not ring when it is shut down. An alarm missed then shows as a "
-"notification when you sign in."
-msgstr ""
+msgid "They do not ring when it is shut down. An alarm missed then shows as a notification when you sign in."
+msgstr "Kikapcsolt számítógépen nem szólalnak meg. Az ekkor elmulasztott ébresztő értesítésként jelenik meg bejelentkezéskor."
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:37
 #, kde-format
 msgctxt "@info"
-msgid ""
-"Alarms only ring while it is on. An alarm missed while it slept shows as a "
-"notification when it wakes."
-msgstr ""
+msgid "Alarms only ring while it is on. An alarm missed while it slept shows as a notification when it wakes."
+msgstr "Az ébresztők csak bekapcsolt állapotban szólalnak meg. Az alvás közben elmulasztott ébresztő ébredéskor értesítésként jelenik meg."
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:122
 #, kde-format
 msgctxt "@info"
 msgid "No alarms yet"
-msgstr ""
+msgstr "Még nincsenek ébresztők"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:128
 #, kde-format
 msgctxt "@info"
 msgid "Select + to set one."
-msgstr ""
+msgstr "Állítson be egyet a + gombbal."
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:141 clock/src/qml/TimersPage.qml:141
 #: clock/src/qml/WorldPage.qml:159
 #, kde-format
 msgctxt "@action:button"
 msgid "Done"
-msgstr ""
+msgstr "Kész"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:141
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit alarms"
-msgstr ""
+msgstr "Ébresztők szerkesztése"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/AlarmsPage.qml:148
 #, kde-format
 msgctxt "@action:button"
 msgid "Add an alarm"
-msgstr ""
+msgstr "Ébresztő hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/CityCard.qml:68
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove city"
-msgstr ""
+msgstr "Város eltávolítása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/CitySheet.qml:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Add a new city"
-msgstr ""
+msgstr "Új város hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/CitySheet.qml:36
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter a city or a country"
-msgstr ""
+msgstr "Írjon be egy várost vagy országot"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/CitySheet.qml:108
 #, kde-format
 msgctxt "@info"
 msgid "No city found"
-msgstr ""
+msgstr "Nem található város"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/Main.qml:33
 #, kde-format
 msgctxt "@title:tab"
 msgid "Timer"
-msgstr ""
+msgstr "Időzítő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/Main.qml:34
 #, kde-format
 msgctxt "@title:tab"
 msgid "Alarm"
-msgstr ""
+msgstr "Ébresztő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/Main.qml:35
 #, kde-format
 msgctxt "@title:tab"
 msgid "Stopwatch"
-msgstr ""
+msgstr "Stopper"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/Main.qml:36
 #, kde-format
 msgctxt "@title:tab"
 msgid "World clock"
-msgstr ""
+msgstr "Világóra"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/Main.qml:96
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close navigation"
-msgstr ""
+msgstr "Navigáció bezárása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/Main.qml:96
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open navigation"
-msgstr ""
+msgstr "Navigáció megnyitása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:57 clock/src/qml/TimerSheet.qml:60
 #, kde-format
 msgctxt "@label short for hours"
 msgid "hr"
-msgstr ""
+msgstr "ó"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:59 clock/src/qml/TimerSheet.qml:61
 #, kde-format
 msgctxt "@label short for minutes"
 msgid "min"
-msgstr ""
+msgstr "p"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:61 clock/src/qml/TimerSheet.qml:62
 #, kde-format
 msgctxt "@label short for seconds"
 msgid "sec"
-msgstr ""
+msgstr "mp"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:92 clock/src/qml/TimerCard.qml:111
 #, kde-format
 msgctxt "@action:button"
 msgid "Pause"
-msgstr ""
+msgstr "Szünet"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:92 clock/src/qml/TimerCard.qml:111
 #, kde-format
 msgctxt "@action:button"
 msgid "Start"
-msgstr ""
+msgstr "Indítás"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:98
 #, kde-format
 msgctxt "@action:button stopwatch"
 msgid "Lap"
-msgstr ""
+msgstr "Részidő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:105 clock/src/qml/TimerCard.qml:116
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset"
-msgstr ""
+msgstr "Visszaállítás"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:130
 #, kde-format
 msgctxt "@title:column"
 msgid "Laps"
-msgstr ""
+msgstr "Körök"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:136
 #, kde-format
 msgctxt "@title:column"
 msgid "Time"
-msgstr ""
+msgstr "Idő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:143
 #, kde-format
 msgctxt "@title:column"
 msgid "Total"
-msgstr ""
+msgstr "Összesen"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:188
 #, kde-format
 msgctxt "@info lap"
 msgid "Fastest"
-msgstr ""
+msgstr "Leggyorsabb"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/StopwatchPage.qml:188
 #, kde-format
 msgctxt "@info lap"
 msgid "Slowest"
-msgstr ""
+msgstr "Leglassabb"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimerCard.qml:57
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete timer"
-msgstr ""
+msgstr "Időzítő törlése"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimerCard.qml:92
 #, kde-format
 msgctxt "@info"
 msgid "Time's up"
-msgstr ""
+msgstr "Lejárt az idő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimerCard.qml:93
 #, kde-format
 msgctxt "@info time a timer ends"
 msgid "Ends at %1"
-msgstr ""
+msgstr "Befejezés: %1"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimerCard.qml:95
 #, kde-format
 msgctxt "@info"
 msgid "Paused"
-msgstr ""
+msgstr "Szüneteltetve"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimerSheet.qml:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Add new timer"
-msgstr ""
+msgstr "Új időzítő hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimerSheet.qml:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit timer"
-msgstr ""
+msgstr "Időzítő szerkesztése"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimerSheet.qml:90
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Timer name"
-msgstr ""
+msgstr "Időzítő neve"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimersPage.qml:36
 #, kde-format
 msgctxt "@info timer length"
 msgid "%1 hr"
 msgid_plural "%1 hr"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 ó"
+msgstr[1] "%1 ó"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimersPage.qml:38 clock/src/tool.cpp:99 clock/src/tool.cpp:101
 #, kde-format
 msgctxt "@info timer length"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 perc"
+msgstr[1] "%1 perc"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimersPage.qml:40 clock/src/tool.cpp:102
 #: clock/src/tool.cpp:103
 #, kde-format
 msgctxt "@info timer length"
 msgid "%1 sec"
 msgid_plural "%1 sec"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 mp"
+msgstr[1] "%1 mp"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimersPage.qml:121
 #, kde-format
 msgctxt "@info"
 msgid "No timers yet"
-msgstr ""
+msgstr "Még nincsenek időzítők"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimersPage.qml:127
 #, kde-format
 msgctxt "@info"
 msgid "Select + to add one."
-msgstr ""
+msgstr "Vegyen fel egyet a + gombbal."
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimersPage.qml:141
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit timers"
-msgstr ""
+msgstr "Időzítők szerkesztése"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/TimersPage.qml:148
 #, kde-format
 msgctxt "@action:button"
 msgid "Add new timer"
-msgstr ""
+msgstr "Új időzítő hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/WorldPage.qml:49
 #, kde-format
 msgctxt "@title"
 msgid "Local time"
-msgstr ""
+msgstr "Helyi idő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/WorldPage.qml:74
 #, kde-format
 msgctxt "@info date format, QDate pattern"
 msgid "dddd, MMMM d, yyyy"
-msgstr ""
+msgstr "yyyy. MMMM d., dddd"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/WorldPage.qml:134
 #, kde-format
 msgctxt "@info day, then how far: Today, 6 hours ahead"
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/WorldPage.qml:147
 #, kde-format
 msgctxt "@info"
 msgid "Select + to see the time in another city."
-msgstr ""
+msgstr "A + gombbal megnézheti egy másik város idejét."
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/WorldPage.qml:159
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit cities"
-msgstr ""
+msgstr "Városok szerkesztése"
 
+# Machine translation (2026-12), please review.
 #: clock/src/qml/WorldPage.qml:166
 #, kde-format
 msgctxt "@action:button"
 msgid "Add a city"
-msgstr ""
+msgstr "Város hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:98
 #, kde-format
 msgctxt "@info timer length"
 msgid "%1 hour"
 msgid_plural "%1 hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 óra"
+msgstr[1] "%1 óra"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:168
 #, kde-format
 msgctxt "@title"
 msgid "Timer"
-msgstr ""
+msgstr "Időzítő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:169
 #, kde-format
 msgctxt "@info"
 msgid "Timer ended at %1"
-msgstr ""
+msgstr "Az időzítő lejárt: %1"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:170
 #, kde-format
 msgctxt "@info timer length"
 msgid "Time's up: %1"
-msgstr ""
+msgstr "Lejárt az idő: %1"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:172
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart"
-msgstr ""
+msgstr "Újraindítás"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:173 clock/src/tool.cpp:201
 #, kde-format
 msgctxt "@action:button"
 msgid "Dismiss"
-msgstr ""
+msgstr "Elvetés"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:188
 #, kde-format
 msgctxt "@title"
 msgid "Alarm"
-msgstr ""
+msgstr "Ébresztő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:190
 #, kde-format
 msgctxt "@title"
 msgid "Missed alarm"
-msgstr ""
+msgstr "Elmulasztott ébresztő"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:190
 #, kde-format
 msgctxt "@info alarm name, time"
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:200
 #, kde-format
 msgctxt "@action:button"
 msgid "Snooze %1 min"
 msgid_plural "Snooze %1 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Szundi %1 perc"
+msgstr[1] "Szundi %1 perc"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:283
 #, kde-format
 msgctxt "@action:button"
 msgid "Open"
-msgstr ""
+msgstr "Megnyitás"
 
+# Machine translation (2026-12), please review.
 #: clock/src/tool.cpp:295
 #, kde-format
 msgctxt "@title"
 msgid "Clock"
-msgstr ""
+msgstr "Óra"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Honolulu"
+msgstr "Honolulu"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Anchorage"
+msgstr "Anchorage"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Vancouver"
+msgstr "Vancouver"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Los Angeles"
+msgstr "Los Angeles"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "San Francisco"
+msgstr "San Francisco"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Seattle"
+msgstr "Seattle"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Phoenix"
+msgstr "Phoenix"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Denver"
+msgstr "Denver"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Edmonton"
+msgstr "Edmonton"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Calgary"
+msgstr "Calgary"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Regina"
+msgstr "Regina"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Winnipeg"
+msgstr "Winnipeg"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Chicago"
+msgstr "Chicago"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Dallas"
+msgstr "Dallas"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Houston"
+msgstr "Houston"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Mexico City"
+msgstr "Mexikóváros"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Toronto"
+msgstr "Toronto"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Ottawa"
+msgstr "Ottawa"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Montreal"
+msgstr "Montréal"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Quebec City"
+msgstr "Québecváros"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "New York"
+msgstr "New York"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Washington"
+msgstr "Washington"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Boston"
+msgstr "Boston"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Miami"
+msgstr "Miami"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Atlanta"
+msgstr "Atlanta"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Halifax"
+msgstr "Halifax"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Moncton"
+msgstr "Moncton"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "St. John's"
+msgstr "St. John's"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Havana"
+msgstr "Havanna"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Port-au-Prince"
+msgstr "Port-au-Prince"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "San Juan"
+msgstr "San Juan"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Fort-de-France"
+msgstr "Fort-de-France"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Pointe-à-Pitre"
+msgstr "Pointe-à-Pitre"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Bogotá"
+msgstr "Bogotá"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Lima"
+msgstr "Lima"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Caracas"
+msgstr "Caracas"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Cayenne"
+msgstr "Cayenne"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Santiago"
+msgstr "Santiago"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Buenos Aires"
+msgstr "Buenos Aires"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "São Paulo"
+msgstr "São Paulo"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Rio de Janeiro"
+msgstr "Rio de Janeiro"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Reykjavik"
+msgstr "Reykjavík"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Dublin"
+msgstr "Dublin"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "London"
+msgstr "London"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Lisbon"
+msgstr "Lisszabon"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Paris"
+msgstr "Párizs"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Lyon"
+msgstr "Lyon"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Marseille"
+msgstr "Marseille"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Brussels"
+msgstr "Brüsszel"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Luxembourg"
+msgstr "Luxembourg"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Amsterdam"
+msgstr "Amszterdam"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Zurich"
+msgstr "Zürich"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Geneva"
+msgstr "Genf"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Berlin"
+msgstr "Berlin"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Madrid"
+msgstr "Madrid"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Barcelona"
+msgstr "Barcelona"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Rome"
+msgstr "Róma"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Vienna"
+msgstr "Bécs"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Prague"
+msgstr "Prága"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Warsaw"
+msgstr "Varsó"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Copenhagen"
+msgstr "Koppenhága"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Oslo"
+msgstr "Oslo"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Stockholm"
+msgstr "Stockholm"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Helsinki"
+msgstr "Helsinki"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Athens"
+msgstr "Athén"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Bucharest"
+msgstr "Bukarest"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Kyiv"
+msgstr "Kijev"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Istanbul"
+msgstr "Isztambul"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Moscow"
+msgstr "Moszkva"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Casablanca"
+msgstr "Casablanca"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Algiers"
+msgstr "Algír"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Tunis"
+msgstr "Tunisz"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Dakar"
+msgstr "Dakar"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Abidjan"
+msgstr "Abidjan"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Lagos"
+msgstr "Lagos"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Kinshasa"
+msgstr "Kinshasa"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Cairo"
+msgstr "Kairó"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Nairobi"
+msgstr "Nairobi"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Johannesburg"
+msgstr "Johannesburg"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Saint-Denis"
+msgstr "Saint-Denis"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Antananarivo"
+msgstr "Antananarivo"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Jerusalem"
+msgstr "Jeruzsálem"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Beirut"
+msgstr "Bejrút"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Riyadh"
+msgstr "Rijád"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Tehran"
+msgstr "Teherán"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Dubai"
+msgstr "Dubaj"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Karachi"
+msgstr "Karacsi"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "New Delhi"
+msgstr "Újdelhi"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Mumbai"
+msgstr "Mumbai"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Kathmandu"
+msgstr "Katmandu"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Dhaka"
+msgstr "Dakka"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Bangkok"
+msgstr "Bangkok"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Hanoi"
+msgstr "Hanoi"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Ho Chi Minh City"
+msgstr "Ho Si Minh-város"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Jakarta"
+msgstr "Jakarta"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Singapore"
+msgstr "Szingapúr"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Kuala Lumpur"
+msgstr "Kuala Lumpur"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Manila"
+msgstr "Manila"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Hong Kong"
+msgstr "Hongkong"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Beijing"
+msgstr "Peking"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Shanghai"
+msgstr "Sanghaj"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Taipei"
+msgstr "Tajpej"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Seoul"
+msgstr "Szöul"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Tokyo"
+msgstr "Tokió"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Perth"
+msgstr "Perth"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Darwin"
+msgstr "Darwin"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Adelaide"
+msgstr "Adelaide"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Brisbane"
+msgstr "Brisbane"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Sydney"
+msgstr "Sydney"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Melbourne"
+msgstr "Melbourne"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Nouméa"
+msgstr "Nouméa"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Papeete"
+msgstr "Papeete"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Auckland"
+msgstr "Auckland"
+
+# Machine translation (2026-12), please review.
+msgctxt "@item city"
+msgid "Suva"
+msgstr "Suva"

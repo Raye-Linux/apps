@@ -9,595 +9,666 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/graphicsmodel.cpp:379
 #, kde-format
 msgctxt "@info"
-msgid ""
-"The change was stopped before the end. Check the settings and try again."
-msgstr ""
+msgid "The change was stopped before the end. Check the settings and try again."
+msgstr "A módosítás a befejezés előtt leállt. Ellenőrizze a beállításokat, és próbálja újra."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/graphicsmodel.cpp:384
 #, kde-format
 msgctxt "@info"
 msgid "The card is back on its own settings."
-msgstr ""
+msgstr "A kártya visszaállt a saját beállításaira."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/graphicsmodel.cpp:385
 #, kde-format
 msgctxt "@info"
 msgid "Your settings are on. They come back each time the PC starts."
-msgstr ""
+msgstr "A beállításai érvényben vannak. A számítógép minden indításakor visszaállnak."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/graphicsmodel.cpp:393
 #, kde-format
 msgctxt "@info"
 msgid "This card can't be found anymore. Close the panel and open it again."
-msgstr ""
+msgstr "Ez a kártya már nem található. Zárja be a panelt, és nyissa meg újra."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/graphicsmodel.cpp:396
 #, kde-format
 msgctxt "@info"
 msgid "The card doesn't accept these settings. Nothing was changed."
-msgstr ""
+msgstr "A kártya nem fogadja el ezeket a beállításokat. Semmi nem változott."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/graphicsmodel.cpp:399
 #, kde-format
 msgctxt "@info"
-msgid ""
-"The card refused part of the change. Use Restore defaults if it misbehaves."
-msgstr ""
+msgid "The card refused part of the change. Use Restore defaults if it misbehaves."
+msgstr "A kártya a módosítás egy részét visszautasította. Ha rendellenesen működik, állítsa vissza az alapértékeket."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/graphicsmodel.cpp:409
 #, kde-format
 msgctxt "@info"
-msgid ""
-"Root access is needed to change the card, and it can't be asked for here."
-msgstr ""
+msgid "Root access is needed to change the card, and it can't be asked for here."
+msgstr "A kártya módosításához root hozzáférés szükséges, és itt nem kérhető."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/main.cpp:43 graphics/src/qml/Main.qml:27
 #, kde-format
 msgid "Graphics Card"
-msgstr ""
+msgstr "Grafikus kártya"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/ActionBar.qml:46
 #, kde-format
 msgctxt "@action:button while it works"
 msgid "Applying…"
-msgstr ""
+msgstr "Alkalmazás…"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/ActionBar.qml:46
 #, kde-format
 msgctxt "@action:button"
 msgid "Apply"
-msgstr ""
+msgstr "Alkalmaz"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/ActionBar.qml:52
 #, kde-format
 msgctxt "@action:button"
 msgid "Discard changes"
-msgstr ""
+msgstr "Módosítások elvetése"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/ActionBar.qml:60
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore defaults"
-msgstr ""
+msgstr "Alapértékek visszaállítása"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/CurveEditor.qml:159
 #, kde-format
 msgctxt "@info:tooltip a point of the fan curve"
 msgid "%1 °C, fan at %2%"
-msgstr ""
+msgstr "%1 °C, ventilátor: %2%"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:40
 #, kde-format
 msgctxt "@title"
 msgid "Fan"
-msgstr ""
+msgstr "Ventilátor"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:50
 #, kde-format
 msgctxt "@info"
 msgid "This card drives its fan itself and doesn't let it be changed."
-msgstr ""
+msgstr "Ez a kártya maga vezérli a ventilátorát, és nem engedi módosítani."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:51
 #, kde-format
 msgctxt "@info"
-msgid ""
-"This graphics card has no fan of its own: it is cooled with the rest of the "
-"PC."
-msgstr ""
+msgid "This graphics card has no fan of its own: it is cooled with the rest of the PC."
+msgstr "Ennek a grafikus kártyának nincs saját ventilátora: a számítógép többi részével együtt hűl."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:58
 #, kde-format
 msgctxt "@label"
 msgid "Fan control"
-msgstr ""
+msgstr "Ventilátorvezérlés"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:60
 #, kde-format
 msgctxt "@info"
 msgid "The fan follows the curve below."
-msgstr ""
+msgstr "A ventilátor az alábbi görbét követi."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:61
 #, kde-format
 msgctxt "@info"
 msgid "The card speeds its fan up and down by itself."
-msgstr ""
+msgstr "A kártya magától gyorsítja és lassítja a ventilátort."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:64
 #, kde-format
 msgctxt "@item fan control"
 msgid "Automatic"
-msgstr ""
+msgstr "Automatikus"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:64
 #, kde-format
 msgctxt "@item fan control"
 msgid "Custom curve"
-msgstr ""
+msgstr "Egyéni görbe"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:83
 #, kde-format
 msgctxt "@label"
 msgid "Fan speed by hotspot temperature"
-msgstr ""
+msgstr "Ventilátorsebesség a csúcshőmérséklet szerint"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:84
 #, kde-format
 msgctxt "@label"
 msgid "Fan speed by temperature"
-msgstr ""
+msgstr "Ventilátorsebesség a hőmérséklet szerint"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:91
 #, kde-format
 msgctxt "@info temperature and fan speed now"
 msgid "Now %1, fan at %2"
-msgstr ""
+msgstr "Jelenleg %1, ventilátor: %2"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:92
 #, kde-format
 msgctxt "@info temperature now"
 msgid "Now %1"
-msgstr ""
+msgstr "Jelenleg %1"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:118
 #, kde-format
 msgctxt "@info"
-msgid ""
-"The card follows this curve itself. Drag a point, or click it and use the "
-"arrow keys."
-msgstr ""
+msgid "The card follows this curve itself. Drag a point, or click it and use the arrow keys."
+msgstr "A kártya maga követi ezt a görbét. Húzzon el egy pontot, vagy kattintson rá, és használja a nyílbillentyűket."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:119
 #, kde-format
 msgctxt "@info"
-msgid ""
-"Above %1 the fan always runs at full speed. Drag a point, or click it and "
-"use the arrow keys."
-msgstr ""
+msgid "Above %1 the fan always runs at full speed. Drag a point, or click it and use the arrow keys."
+msgstr "%1 felett a ventilátor mindig teljes sebességgel forog. Húzzon el egy pontot, vagy kattintson rá, és használja a nyílbillentyűket."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/FanPage.qml:126
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset curve"
-msgstr ""
+msgstr "Görbe visszaállítása"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:18
 #, kde-format
 msgctxt "@info memory size in gibibytes"
 msgid "%1 GB"
-msgstr ""
+msgstr "%1 GB"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:19
 #, kde-format
 msgctxt "@info memory size in mebibytes"
 msgid "%1 MB"
-msgstr ""
+msgstr "%1 MB"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:22
 #, kde-format
 msgctxt "@info a share, as a percentage"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:25
 #, kde-format
 msgctxt "@info a clock speed"
 msgid "%1 MHz"
-msgstr ""
+msgstr "%1 MHz"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:28
 #, kde-format
 msgctxt "@info a temperature"
 msgid "%1 °C"
-msgstr ""
+msgstr "%1 °C"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:31
 #, kde-format
 msgctxt "@info a power"
 msgid "%1 W"
-msgstr ""
+msgstr "%1 W"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:34
 #, kde-format
 msgctxt "@info a fan speed in turns a minute"
 msgid "%1 RPM"
-msgstr ""
+msgstr "%1 ford./perc"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:40
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Default"
-msgstr ""
+msgstr "Alapértelmezett"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:41
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Games in full screen"
-msgstr ""
+msgstr "Játékok teljes képernyőn"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:42
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Games in a window"
-msgstr ""
+msgstr "Játékok ablakban"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:43
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Power saving"
-msgstr ""
+msgstr "Energiatakarékos"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:44
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Video"
-msgstr ""
+msgstr "Videó"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:45
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Virtual reality"
-msgstr ""
+msgstr "Virtuális valóság"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:46
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Compute"
-msgstr ""
+msgstr "Számítás"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:47
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Capped"
-msgstr ""
+msgstr "Korlátozott"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Fmt.qml:48
 #, kde-format
 msgctxt "@item workload profile"
 msgid "Uncapped"
-msgstr ""
+msgstr "Korlátlan"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Main.qml:37 graphics/src/qml/Main.qml:41
 #, kde-format
 msgctxt "@title:tab"
 msgid "Overview"
-msgstr ""
+msgstr "Áttekintés"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Main.qml:38
 #, kde-format
 msgctxt "@title:tab"
 msgid "Performance"
-msgstr ""
+msgstr "Teljesítmény"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Main.qml:39
 #, kde-format
 msgctxt "@title:tab"
 msgid "Fan"
-msgstr ""
+msgstr "Ventilátor"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Main.qml:108
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close navigation"
-msgstr ""
+msgstr "Navigáció bezárása"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Main.qml:108
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open navigation"
-msgstr ""
+msgstr "Navigáció megnyitása"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/Main.qml:156
 #, kde-format
 msgctxt "@label"
 msgid "Graphics card"
-msgstr ""
+msgstr "Grafikus kártya"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:44
 #, kde-format
 msgctxt "@title"
 msgid "Graphics card"
-msgstr ""
+msgstr "Grafikus kártya"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:53
 #, kde-format
 msgctxt "@info"
 msgid "NVIDIA graphics"
-msgstr ""
+msgstr "NVIDIA grafikus vezérlő"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:53
 #, kde-format
 msgctxt "@info"
 msgid "AMD Radeon graphics"
-msgstr ""
+msgstr "AMD Radeon grafikus vezérlő"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:66
 #, kde-format
 msgctxt "@label"
 msgid "NVIDIA Control Panel"
-msgstr ""
+msgstr "NVIDIA vezérlőpult"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:68
 #, kde-format
 msgctxt "@info"
 msgid "Change this card's settings: performance, displays, color and more."
-msgstr ""
+msgstr "A kártya beállításainak módosítása: teljesítmény, kijelzők, szín és egyebek."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:69
 #, kde-format
 msgctxt "@info"
-msgid ""
-"It comes with the NVIDIA driver, which Raye installs when the PC is online. "
-"Check Settings > Raye Update > Optional updates."
-msgstr ""
+msgid "It comes with the NVIDIA driver, which Raye installs when the PC is online. Check Settings > Raye Update > Optional updates."
+msgstr "Az NVIDIA illesztőprogrammal együtt érkezik, amelyet a Raye akkor telepít, amikor a számítógép online. Nézze meg: Beállítások > Raye Update > Választható frissítések."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:72
 #, kde-format
 msgctxt "@action:button"
 msgid "Open"
-msgstr ""
+msgstr "Megnyitás"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:80
 #, kde-format
 msgctxt "@info"
-msgid ""
-"The readings of this card show up here once the NVIDIA driver is installed."
-msgstr ""
+msgid "The readings of this card show up here once the NVIDIA driver is installed."
+msgstr "A kártya mért értékei az NVIDIA illesztőprogram telepítése után jelennek meg itt."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:88
 #, kde-format
 msgctxt "@info"
 msgid "No graphics card was found."
-msgstr ""
+msgstr "Nem található grafikus kártya."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:89
 #, kde-format
 msgctxt "@info"
 msgid "This PC has Intel graphics."
-msgstr ""
+msgstr "Ebben a számítógépben Intel grafikus vezérlő van."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:90
 #, kde-format
 msgctxt "@info"
 msgid "This graphics card isn't one this panel knows."
-msgstr ""
+msgstr "Ez a panel nem ismeri ezt a grafikus kártyát."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:92
 #, kde-format
 msgctxt "@info"
-msgid ""
-"This panel shows and changes the settings of AMD Radeon cards, and shows "
-"NVIDIA cards. Your card sets itself up: there is nothing to change here. "
-"Display settings are in Settings > Display."
-msgstr ""
+msgid "This panel shows and changes the settings of AMD Radeon cards, and shows NVIDIA cards. Your card sets itself up: there is nothing to change here. Display settings are in Settings > Display."
+msgstr "Ez a panel az AMD Radeon kártyák beállításait jeleníti meg és módosítja, az NVIDIA kártyákat pedig megjeleníti. Az Ön kártyája magát állítja be: itt nincs mit módosítani. A kijelzőbeállítások itt találhatók: Beállítások > Kijelző."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:98
 #, kde-format
 msgctxt "@info"
-msgid ""
-"This card runs on an older driver, so its settings can't be changed here."
-msgstr ""
+msgid "This card runs on an older driver, so its settings can't be changed here."
+msgstr "Ez a kártya régebbi illesztőprogrammal fut, ezért a beállításai itt nem módosíthatók."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:113
 #, kde-format
 msgctxt "@label graphics card use"
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:115
 #, kde-format
 msgctxt "@info"
 msgid "Memory controller %1"
-msgstr ""
+msgstr "Memóriavezérlő: %1"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:121
 #, kde-format
 msgctxt "@label"
 msgid "Clock speed"
-msgstr ""
+msgstr "Órajel"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:123 graphics/src/qml/OverviewPage.qml:153
 #, kde-format
 msgctxt "@info"
 msgid "Memory %1"
-msgstr ""
+msgstr "Memória: %1"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:131
 #, kde-format
 msgctxt "@label"
 msgid "Video memory"
-msgstr ""
+msgstr "Videomemória"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:131
 #, kde-format
 msgctxt "@label"
 msgid "Reserved video memory"
-msgstr ""
+msgstr "Fenntartott videomemória"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:133 graphics/src/qml/OverviewPage.qml:143
 #, kde-format
 msgctxt "@info used of total"
 msgid "of %1"
-msgstr ""
+msgstr "/ %1"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:141
 #, kde-format
 msgctxt "@label"
 msgid "Shared memory"
-msgstr ""
+msgstr "Megosztott memória"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:150
 #, kde-format
 msgctxt "@label"
 msgid "Temperature"
-msgstr ""
+msgstr "Hőmérséklet"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:152
 #, kde-format
 msgctxt "@info hottest point of the chip"
 msgid "Hotspot %1"
-msgstr ""
+msgstr "Csúcshőmérséklet: %1"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:162
 #, kde-format
 msgctxt "@label"
 msgid "Power"
-msgstr ""
+msgstr "Teljesítményfelvétel"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:164
 #, kde-format
 msgctxt "@info"
 msgid "Limit %1"
-msgstr ""
+msgstr "Korlát: %1"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:172
 #, kde-format
 msgctxt "@label"
 msgid "Fan"
-msgstr ""
+msgstr "Ventilátor"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:175
 #, kde-format
 msgctxt "@info"
 msgid "Stopped while cool"
-msgstr ""
+msgstr "Leállva, amíg hűvös"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:202
 #, kde-format
 msgctxt "@label"
 msgid "Driver"
-msgstr ""
+msgstr "Illesztőprogram"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:204
 #, kde-format
 msgctxt "@label"
 msgid "Location"
-msgstr ""
+msgstr "Hely"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:205
 #, kde-format
 msgctxt "@info PCI address"
 msgid "PCI %1"
-msgstr ""
+msgstr "PCI %1"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/OverviewPage.qml:206
 #, kde-format
 msgctxt "@label card firmware"
 msgid "Firmware"
-msgstr ""
+msgstr "Belső vezérlőprogram"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:24
 #, kde-format
 msgctxt "@item performance mode"
 msgid "Automatic (recommended)"
-msgstr ""
+msgstr "Automatikus (ajánlott)"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:25
 #, kde-format
 msgctxt "@item performance mode"
 msgid "Power saving"
-msgstr ""
+msgstr "Energiatakarékos"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:26
 #, kde-format
 msgctxt "@item performance mode"
 msgid "Maximum performance"
-msgstr ""
+msgstr "Maximális teljesítmény"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:51
 #, kde-format
 msgctxt "@title"
 msgid "Performance"
-msgstr ""
+msgstr "Teljesítmény"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:61
 #, kde-format
 msgctxt "@label"
 msgid "Performance mode"
-msgstr ""
+msgstr "Teljesítménymód"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:63
 #, kde-format
 msgctxt "@info"
-msgid ""
-"The workload profile below sets the card's speed. Set it back to Default to "
-"choose a mode here."
-msgstr ""
+msgid "The workload profile below sets the card's speed. Set it back to Default to choose a mode here."
+msgstr "Az alábbi terhelési profil határozza meg a kártya sebességét. Ha itt szeretne módot választani, állítsa vissza Alapértelmezettre."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:64
 #, kde-format
 msgctxt "@info"
-msgid ""
-"Automatic speeds the card up when there is work and lets it rest when there "
-"is none."
-msgstr ""
+msgid "Automatic speeds the card up when there is work and lets it rest when there is none."
+msgstr "Az automatikus mód felgyorsítja a kártyát, ha van munka, és pihenteti, ha nincs."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:77
 #, kde-format
 msgctxt "@label"
 msgid "Workload profile"
-msgstr ""
+msgstr "Terhelési profil"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:78
 #, kde-format
 msgctxt "@info"
-msgid ""
-"Tunes how fast the card reacts for one kind of work. Default suits most "
-"people."
-msgstr ""
+msgid "Tunes how fast the card reacts for one kind of work. Default suits most people."
+msgstr "Azt hangolja, milyen gyorsan reagáljon a kártya egy adott munkatípusnál. Az alapértelmezett a legtöbbeknek megfelel."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:105
 #, kde-format
 msgctxt "@label"
 msgid "Power limit"
-msgstr ""
+msgstr "Teljesítménykorlát"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:112
 #, kde-format
 msgctxt "@info"
-msgid ""
-"The most power the card may draw. Lower runs cooler and quieter, higher can "
-"be a little faster."
-msgstr ""
+msgid "The most power the card may draw. Lower runs cooler and quieter, higher can be a little faster."
+msgstr "A kártya által felvehető legnagyobb teljesítmény. Alacsonyabb értékkel hűvösebb és csendesebb, magasabbal kissé gyorsabb lehet."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:149
 #, kde-format
 msgctxt "@action:button the card's own power limit"
 msgid "Default"
-msgstr ""
+msgstr "Alapértelmezett"
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:155
 #, kde-format
 msgctxt "@info"
 msgid "The card's own limit is %1."
-msgstr ""
+msgstr "A kártya saját korlátja: %1."
 
+# Machine translation (2026-12), please review.
 #: graphics/src/qml/TuningPage.qml:167
 #, kde-format
 msgctxt "@info"
 msgid "This card doesn't let its performance settings be changed."
-msgstr ""
+msgstr "Ez a kártya nem engedi módosítani a teljesítménybeállításait."

@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: backend\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Machine translation (2026-12), please review.
+msgctxt "@label an app whose name is not known"
+msgid "An app"
+msgstr "Egy alkalmazás"
+
+# Machine translation (2026-12), please review.
+msgctxt "@title the part of the system that shares the screen"
+msgid "Screen sharing"
+msgstr "Képernyőmegosztás"

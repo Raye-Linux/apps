@@ -9,1428 +9,1666 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/AdminToolsPage.qml:25 controlpanel/src/Main.qml:86
 #, kde-format
 msgctxt "@title"
 msgid "System Tools"
-msgstr ""
+msgstr "Rendszereszközök"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/AdminToolsPage.qml:80
 #, kde-format
 msgid "None of these tools are installed."
-msgstr ""
+msgstr "Ezek az eszközök egyike sincs telepítve."
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:19
 #, kde-format
 msgctxt "@title Control Panel category"
 msgid "System and Security"
-msgstr ""
+msgstr "Rendszer és biztonság"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:21 controlpanel/src/Catalogue.qml:328
 #, kde-format
 msgctxt "@action:button"
 msgid "Review your computer's status"
-msgstr ""
+msgstr "A számítógép állapotának áttekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:22 controlpanel/src/Catalogue.qml:96
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore your PC to an earlier state"
-msgstr ""
+msgstr "A számítógép visszaállítása egy korábbi állapotra"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:23 controlpanel/src/Catalogue.qml:319
 #, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
-msgstr ""
+msgstr "Frissítések keresése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:26
 #, kde-format
 msgctxt "@title Control Panel category"
 msgid "Network and Internet"
-msgstr ""
+msgstr "Hálózat és internet"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:28 controlpanel/src/Catalogue.qml:255
 #, kde-format
 msgctxt "@action:button"
 msgid "View network status and tasks"
-msgstr ""
+msgstr "Hálózati állapot és feladatok megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:29 controlpanel/src/Catalogue.qml:256
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect to a Wi-Fi network"
-msgstr ""
+msgstr "Csatlakozás Wi-Fi-hálózathoz"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:30 controlpanel/src/Catalogue.qml:257
 #, kde-format
 msgctxt "@action:button"
 msgid "Set up a VPN"
-msgstr ""
+msgstr "VPN beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:33
 #, kde-format
 msgctxt "@title Control Panel category"
 msgid "Hardware and Sound"
-msgstr ""
+msgstr "Hardver és hang"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "View devices and printers"
-msgstr ""
+msgstr "Eszközök és nyomtatók megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:36 controlpanel/src/Catalogue.qml:153
 #, kde-format
 msgctxt "@action:button"
 msgid "Add a device"
-msgstr ""
+msgstr "Eszköz hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:37
 #, kde-format
 msgctxt "@action:button"
 msgid "Change sound settings"
-msgstr ""
+msgstr "Hangbeállítások módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:40
 #, kde-format
 msgctxt "@title Control Panel category"
 msgid "Programs"
-msgstr ""
+msgstr "Programok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:42 controlpanel/src/Catalogue.qml:290
 #, kde-format
 msgctxt "@action:button"
 msgid "Uninstall a program"
-msgstr ""
+msgstr "Program eltávolítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:43
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose default apps"
-msgstr ""
+msgstr "Alapértelmezett alkalmazások kiválasztása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:46
 #, kde-format
 msgctxt "@title Control Panel category"
 msgid "User Accounts"
-msgstr ""
+msgstr "Felhasználói fiókok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:48 controlpanel/src/Catalogue.qml:387
 #, kde-format
 msgctxt "@action:button"
 msgid "Change account type"
-msgstr ""
+msgstr "Fióktípus módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:49 controlpanel/src/Catalogue.qml:389
 #, kde-format
 msgctxt "@action:button"
 msgid "Change your picture or name"
-msgstr ""
+msgstr "Kép vagy név módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:52
 #, kde-format
 msgctxt "@title Control Panel category"
 msgid "Appearance and Personalization"
-msgstr ""
+msgstr "Megjelenés és személyre szabás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:54 controlpanel/src/Catalogue.qml:265
 #, kde-format
 msgctxt "@action:button"
 msgid "Change the theme"
-msgstr ""
+msgstr "Téma módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:55 controlpanel/src/Catalogue.qml:266
 #, kde-format
 msgctxt "@action:button"
 msgid "Change the background"
-msgstr ""
+msgstr "Háttér módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:56 controlpanel/src/Catalogue.qml:146
 #, kde-format
 msgctxt "@action:button"
 msgid "Adjust screen resolution"
-msgstr ""
+msgstr "Képernyőfelbontás beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:59
 #, kde-format
 msgctxt "@title Control Panel category"
 msgid "Clock and Region"
-msgstr ""
+msgstr "Óra és területi beállítások"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:61 controlpanel/src/Catalogue.qml:123
 #, kde-format
 msgctxt "@action:button"
 msgid "Set the time and date"
-msgstr ""
+msgstr "Idő és dátum beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:62 controlpanel/src/Catalogue.qml:305
 #, kde-format
 msgctxt "@action:button"
 msgid "Change date, time or number formats"
-msgstr ""
+msgstr "Dátum-, idő- és számformátum módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:65
 #, kde-format
 msgctxt "@title Control Panel category"
 msgid "Ease of Access"
-msgstr ""
+msgstr "Könnyű kezelés"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:67 controlpanel/src/Catalogue.qml:162
 #, kde-format
 msgctxt "@action:button"
 msgid "Make text bigger"
-msgstr ""
+msgstr "Szöveg nagyítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:68 controlpanel/src/Catalogue.qml:163
 #, kde-format
 msgctxt "@action:button"
 msgid "Turn on the magnifier"
-msgstr ""
+msgstr "Nagyító bekapcsolása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:69 controlpanel/src/Catalogue.qml:167
 #, kde-format
 msgctxt "@action:button"
 msgid "Optimize visual display"
-msgstr ""
+msgstr "A vizuális megjelenítés optimalizálása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:77
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "System Tools"
-msgstr ""
+msgstr "Rendszereszközök"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:78
 #, kde-format
 msgctxt "@info"
 msgid "Task Manager, Event Viewer, Disk Management and more"
-msgstr ""
+msgstr "Feladatkezelő, Eseménynapló, Lemezkezelés és egyebek"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:79
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "windows tools, system tools, services, resource monitor, character map"
-msgstr ""
+msgstr "windows-eszközök, rendszereszközök, szolgáltatások, erőforrás-figyelő, karaktertábla"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:81 controlpanel/src/Catalogue.qml:359
 #, kde-format
 msgctxt "@action:button"
 msgid "Free up disk space"
-msgstr ""
+msgstr "Lemezterület felszabadítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:82
 #, kde-format
 msgctxt "@action:button"
 msgid "Create and format hard disk partitions"
-msgstr ""
+msgstr "Merevlemez-partíciók létrehozása és formázása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:83
 #, kde-format
 msgctxt "@action:button"
 msgid "View event logs"
-msgstr ""
+msgstr "Eseménynaplók megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:86
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "AutoPlay"
-msgstr ""
+msgstr "Automatikus lejátszás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:87
 #, kde-format
 msgctxt "@info"
 msgid "What happens when you plug in a drive or a phone"
-msgstr ""
+msgstr "Mi történjen, amikor meghajtót vagy telefont csatlakoztat"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:89 controlpanel/src/Catalogue.qml:131
 #, kde-format
 msgctxt "@action:button"
 msgid "Change default settings for media or devices"
-msgstr ""
+msgstr "Adathordozók és eszközök alapbeállításainak módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:92
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Backup and Restore"
-msgstr ""
+msgstr "Biztonsági mentés és visszaállítás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:93
 #, kde-format
 msgctxt "@info"
 msgid "Take the system back to an earlier state. Your files stay."
-msgstr ""
+msgstr "A rendszer visszaállítása egy korábbi állapotra. A fájljai megmaradnak."
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:94
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "restore point, system restore, snapshot, undo"
-msgstr ""
+msgstr "visszaállítási pont, rendszer-visszaállítás, pillanatkép, visszavonás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:97 controlpanel/src/Catalogue.qml:402
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose what follows you to your other PCs"
-msgstr ""
+msgstr "Kiválaszthatja, mi kövesse Önt a többi számítógépére"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:100
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Bluetooth Devices"
-msgstr ""
+msgstr "Bluetooth-eszközök"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:101
 #, kde-format
 msgctxt "@info"
 msgid "Pair headphones, mice and phones"
-msgstr ""
+msgstr "Fejhallgatók, egerek és telefonok párosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:103
 #, kde-format
 msgctxt "@action:button"
 msgid "Add a Bluetooth device"
-msgstr ""
+msgstr "Bluetooth-eszköz hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:106
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Game Controllers"
-msgstr ""
+msgstr "Játékvezérlők"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:107
 #, kde-format
 msgctxt "@info"
 msgid "Gamepads and joysticks plugged into this PC"
-msgstr ""
+msgstr "A számítógéphez csatlakoztatott gamepadek és botkormányok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:109
 #, kde-format
 msgctxt "@action:button"
 msgid "Set up a game controller"
-msgstr ""
+msgstr "Játékvezérlő beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:113
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Credential Manager"
-msgstr ""
+msgstr "Hitelesítőadat-kezelő"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:114
 #, kde-format
 msgctxt "@info"
 msgid "Passwords that apps saved on this PC"
-msgstr ""
+msgstr "Az alkalmazások által ezen a számítógépen mentett jelszavak"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:115
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "password, wallet, keyring"
-msgstr ""
+msgstr "jelszó, pénztárca, kulcstartó"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:117
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage saved passwords"
-msgstr ""
+msgstr "Mentett jelszavak kezelése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:120
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Date and Time"
-msgstr ""
+msgstr "Dátum és idő"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:121
 #, kde-format
 msgctxt "@info"
 msgid "Set the date, the time and the time zone"
-msgstr ""
+msgstr "A dátum, az idő és az időzóna beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:124
 #, kde-format
 msgctxt "@action:button"
 msgid "Change the time zone"
-msgstr ""
+msgstr "Időzóna módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:127
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Default Programs"
-msgstr ""
+msgstr "Alapértelmezett programok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:128
 #, kde-format
 msgctxt "@info"
 msgid "Which app opens your files and links"
-msgstr ""
+msgstr "Melyik alkalmazás nyissa meg a fájlokat és hivatkozásokat"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:130
 #, kde-format
 msgctxt "@action:button"
 msgid "Make a file type always open in a specific app"
-msgstr ""
+msgstr "Egy fájltípus mindig adott alkalmazásban nyíljon meg"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:134
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Device Manager"
-msgstr ""
+msgstr "Eszközkezelő"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:135
 #, kde-format
 msgctxt "@info"
 msgid "The hardware inside this PC and its drivers"
-msgstr ""
+msgstr "A számítógép hardvere és az illesztőprogramok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:136
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "driver, hardware, graphics card, processor"
-msgstr ""
+msgstr "illesztőprogram, hardver, grafikus kártya, processzor"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:138
 #, kde-format
 msgctxt "@action:button"
 msgid "View the hardware in this PC"
-msgstr ""
+msgstr "A számítógép hardverének megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:139
 #, kde-format
 msgctxt "@action:button"
 msgid "Update drivers"
-msgstr ""
+msgstr "Illesztőprogramok frissítése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:142
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Display"
-msgstr ""
+msgstr "Kijelző"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:143
 #, kde-format
 msgctxt "@info"
 msgid "Resolution, scale, brightness and night light"
-msgstr ""
+msgstr "Felbontás, méretezés, fényerő és éjszakai fény"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:144
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "screen, monitor, resolution, refresh rate"
-msgstr ""
+msgstr "képernyő, monitor, felbontás, frissítési gyakoriság"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:147
 #, kde-format
 msgctxt "@action:button"
 msgid "Turn on night light"
-msgstr ""
+msgstr "Éjszakai fény bekapcsolása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:150
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Devices and Printers"
-msgstr ""
+msgstr "Eszközök és nyomtatók"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:151
 #, kde-format
 msgctxt "@info"
 msgid "Printers, scanners and other devices"
-msgstr ""
+msgstr "Nyomtatók, szkennerek és egyéb eszközök"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:154
 #, kde-format
 msgctxt "@action:button"
 msgid "Add a printer or scanner"
-msgstr ""
+msgstr "Nyomtató vagy szkenner hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:155
 #, kde-format
 msgctxt "@action:button"
 msgid "Mouse settings"
-msgstr ""
+msgstr "Egérbeállítások"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:158
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Ease of Access Center"
-msgstr ""
+msgstr "Könnyű kezelési központ"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:159
 #, kde-format
 msgctxt "@info"
 msgid "Make your PC easier to see, hear and use"
-msgstr ""
+msgstr "A számítógép látásának, hallásának és használatának megkönnyítése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:160
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "accessibility, contrast, zoom"
-msgstr ""
+msgstr "akadálymentesítés, kontraszt, nagyítás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:164
 #, kde-format
 msgctxt "@action:button"
 msgid "Use color filters"
-msgstr ""
+msgstr "Színszűrők használata"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:165
 #, kde-format
 msgctxt "@action:button"
 msgid "Change how the keyboard works"
-msgstr ""
+msgstr "A billentyűzet működésének módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:166
 #, kde-format
 msgctxt "@action:button"
 msgid "Change how the mouse works"
-msgstr ""
+msgstr "Az egér működésének módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:170
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Screen Reader"
-msgstr ""
+msgstr "Képernyőolvasó"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:171
 #, kde-format
 msgctxt "@info"
 msgid "Hear what is on the screen read aloud"
-msgstr ""
+msgstr "A képernyő tartalmának felolvasása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:172
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "narrator, speech, voice, blind"
-msgstr ""
+msgstr "narrátor, beszéd, hang, vak"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:174
 #, kde-format
 msgctxt "@action:button"
 msgid "Turn on the screen reader"
-msgstr ""
+msgstr "Képernyőolvasó bekapcsolása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:175
 #, kde-format
 msgctxt "@action:button"
 msgid "Show captions and audio alerts"
-msgstr ""
+msgstr "Feliratok és hangjelzések megjelenítése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:178
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Email Accounts"
-msgstr ""
+msgstr "E-mail-fiókok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:179
 #, kde-format
 msgctxt "@info"
 msgid "The accounts your apps use for mail and calendars"
-msgstr ""
+msgstr "A levelező- és naptáralkalmazások fiókjai"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:181
 #, kde-format
 msgctxt "@action:button"
 msgid "Add an email account"
-msgstr ""
+msgstr "E-mail-fiók hozzáadása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:184
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Disk Encryption"
-msgstr ""
+msgstr "Lemeztitkosítás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:185
 #, kde-format
 msgctxt "@info"
 msgid "Whether your disk is encrypted, and its recovery key"
-msgstr ""
+msgstr "Titkosítva van-e a lemez, és a helyreállítási kulcsa"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:186
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "bitlocker, encrypt, recovery key, security chip, tpm"
-msgstr ""
+msgstr "bitlocker, titkosítás, helyreállítási kulcs, biztonsági chip, tpm"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "Check disk encryption"
-msgstr ""
+msgstr "Lemeztitkosítás ellenőrzése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:189
 #, kde-format
 msgctxt "@action:button"
 msgid "Back up your recovery key"
-msgstr ""
+msgstr "Helyreállítási kulcs biztonsági mentése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:192
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "File Explorer Options"
-msgstr ""
+msgstr "Fájlkezelő beállításai"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:193
 #, kde-format
 msgctxt "@info"
 msgid "Hidden files and file name extensions"
-msgstr ""
+msgstr "Rejtett fájlok és fájlnévkiterjesztések"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:194
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "folder options, files, extension, hidden"
-msgstr ""
+msgstr "mappabeállítások, fájlok, kiterjesztés, rejtett"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:196
 #, kde-format
 msgctxt "@action:button"
 msgid "Show hidden files and folders"
-msgstr ""
+msgstr "Rejtett fájlok és mappák megjelenítése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:197
 #, kde-format
 msgctxt "@action:button"
 msgid "Show file name extensions"
-msgstr ""
+msgstr "Fájlnévkiterjesztések megjelenítése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:201
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Firewall"
-msgstr ""
+msgstr "Tűzfal"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:202
 #, kde-format
 msgctxt "@info"
 msgid "Keep other computers from reaching this one"
-msgstr ""
+msgstr "Megakadályozza, hogy más számítógépek elérjék ezt"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Check firewall status"
-msgstr ""
+msgstr "Tűzfal állapotának ellenőrzése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:205
 #, kde-format
 msgctxt "@action:button"
 msgid "Turn the firewall on or off"
-msgstr ""
+msgstr "Tűzfal be- és kikapcsolása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:208
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Fonts"
-msgstr ""
+msgstr "Betűtípusok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:209
 #, kde-format
 msgctxt "@info"
 msgid "See, add and remove fonts"
-msgstr ""
+msgstr "Betűtípusok megtekintése, hozzáadása és eltávolítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:211
 #, kde-format
 msgctxt "@action:button"
 msgid "Preview, delete or show and hide fonts"
-msgstr ""
+msgstr "Betűtípusok megtekintése, törlése, megjelenítése vagy elrejtése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:214
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Indexing Options"
-msgstr ""
+msgstr "Indexelési beállítások"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:215
 #, kde-format
 msgctxt "@info"
 msgid "Where search looks for your files"
-msgstr ""
+msgstr "Hol keresse a kereső a fájlokat"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:217
 #, kde-format
 msgctxt "@action:button"
 msgid "Change where search looks"
-msgstr ""
+msgstr "A keresési helyek módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:220
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Internet Options"
-msgstr ""
+msgstr "Internetbeállítások"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:221
 #, kde-format
 msgctxt "@info"
 msgid "Proxy server for your connection"
-msgstr ""
+msgstr "Proxykiszolgáló a kapcsolathoz"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:223
 #, kde-format
 msgctxt "@action:button"
 msgid "Change proxy settings"
-msgstr ""
+msgstr "Proxybeállítások módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:226
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Keyboard"
-msgstr ""
+msgstr "Billentyűzet"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:227
 #, kde-format
 msgctxt "@info"
 msgid "Layouts, repeat speed and typing help"
-msgstr ""
+msgstr "Kiosztások, ismétlési sebesség és gépelési segítség"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:229
 #, kde-format
 msgctxt "@action:button"
 msgid "Change keyboards or other input methods"
-msgstr ""
+msgstr "Billentyűzet vagy más beviteli mód módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:232
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Mouse"
-msgstr ""
+msgstr "Egér"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:233
 #, kde-format
 msgctxt "@info"
 msgid "Buttons, pointer speed and scrolling"
-msgstr ""
+msgstr "Gombok, mutatósebesség és görgetés"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:235
 #, kde-format
 msgctxt "@action:button"
 msgid "Change mouse settings"
-msgstr ""
+msgstr "Egérbeállítások módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:236
 #, kde-format
 msgctxt "@action:button"
 msgid "Change the mouse pointer"
-msgstr ""
+msgstr "Egérmutató módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:239
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Touchpad"
-msgstr ""
+msgstr "Érintőpad"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:240
 #, kde-format
 msgctxt "@info"
 msgid "Taps, gestures and scrolling"
-msgstr ""
+msgstr "Koppintások, kézmozdulatok és görgetés"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:242
 #, kde-format
 msgctxt "@action:button"
 msgid "Change touchpad settings"
-msgstr ""
+msgstr "Érintőpad beállításainak módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:245
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Pen and Touch"
-msgstr ""
+msgstr "Toll és érintés"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:246
 #, kde-format
 msgctxt "@info"
 msgid "Pen buttons and the tablet area"
-msgstr ""
+msgstr "Tollgombok és a rajzterület"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:248
 #, kde-format
 msgctxt "@action:button"
 msgid "Change pen settings"
-msgstr ""
+msgstr "Tollbeállítások módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:251
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Network and Sharing Center"
-msgstr ""
+msgstr "Hálózati és megosztási központ"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:252
 #, kde-format
 msgctxt "@info"
 msgid "Your connections and how they are set up"
-msgstr ""
+msgstr "A kapcsolatok és azok beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:253
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "ethernet, wifi, internet, adapter, ip address, dns"
-msgstr ""
+msgstr "ethernet, wifi, internet, adapter, ip-cím, dns"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:258
 #, kde-format
 msgctxt "@action:button"
 msgid "Change adapter settings"
-msgstr ""
+msgstr "Adapterbeállítások módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:259
 #, kde-format
 msgctxt "@action:button"
 msgid "Set up a mobile hotspot"
-msgstr ""
+msgstr "Mobilhotspot beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:262
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Personalization"
-msgstr ""
+msgstr "Személyre szabás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:263
 #, kde-format
 msgctxt "@info"
 msgid "Background, colors, themes and lock screen"
-msgstr ""
+msgstr "Háttér, színek, témák és zárolási képernyő"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:267
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose colors"
-msgstr ""
+msgstr "Színek kiválasztása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:268
 #, kde-format
 msgctxt "@action:button"
 msgid "Change the lock screen"
-msgstr ""
+msgstr "Zárolási képernyő módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:269 controlpanel/src/Catalogue.qml:346
 #, kde-format
 msgctxt "@action:button"
 msgid "Change system sounds"
-msgstr ""
+msgstr "Rendszerhangok módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:272
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Phone"
-msgstr ""
+msgstr "Telefon"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:273
 #, kde-format
 msgctxt "@info"
 msgid "Link your phone to this PC"
-msgstr ""
+msgstr "Telefon összekapcsolása ezzel a számítógéppel"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:275
 #, kde-format
 msgctxt "@action:button"
 msgid "Link your phone"
-msgstr ""
+msgstr "Telefon összekapcsolása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:278
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Power Options"
-msgstr ""
+msgstr "Energiagazdálkodási lehetőségek"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:279
 #, kde-format
 msgctxt "@info"
 msgid "Sleep, screen off and energy saver"
-msgstr ""
+msgstr "Alvó állapot, kijelző kikapcsolása és energiatakarékosság"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:280
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "battery, sleep, hibernate, power plan"
-msgstr ""
+msgstr "akkumulátor, alvó állapot, hibernálás, energiaséma"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:282
 #, kde-format
 msgctxt "@action:button"
 msgid "Change when the PC sleeps"
-msgstr ""
+msgstr "A számítógép alvó állapotba lépésének módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:283
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose a power mode"
-msgstr ""
+msgstr "Energiagazdálkodási mód választása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:286
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Programs and Features"
-msgstr ""
+msgstr "Programok és szolgáltatások"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:287
 #, kde-format
 msgctxt "@info"
 msgid "Uninstall or change a program"
-msgstr ""
+msgstr "Program eltávolítása vagy módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:288
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "remove, uninstall, apps, software"
-msgstr ""
+msgstr "eltávolítás, törlés, alkalmazások, szoftver"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:291
 #, kde-format
 msgctxt "@action:button"
 msgid "Turn Raye features on or off"
-msgstr ""
+msgstr "Raye-szolgáltatások be- és kikapcsolása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:292
 #, kde-format
 msgctxt "@action:button"
 msgid "View installed updates"
-msgstr ""
+msgstr "Telepített frissítések megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:295
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Recovery"
-msgstr ""
+msgstr "Helyreállítás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:296
 #, kde-format
 msgctxt "@info"
 msgid "Repair Raye, reset it or make a recovery drive"
-msgstr ""
+msgstr "A Raye javítása, alaphelyzetbe állítása vagy helyreállítási meghajtó készítése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:298
 #, kde-format
 msgctxt "@action:button"
 msgid "Repair Raye"
-msgstr ""
+msgstr "A Raye javítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:299
 #, kde-format
 msgctxt "@action:button"
 msgid "Create a recovery drive"
-msgstr ""
+msgstr "Helyreállítási meghajtó készítése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:302
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Region"
-msgstr ""
+msgstr "Régió"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:303
 #, kde-format
 msgctxt "@info"
 msgid "Language, formats and region"
-msgstr ""
+msgstr "Nyelv, formátumok és régió"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:306
 #, kde-format
 msgctxt "@action:button"
 msgid "Change the display language"
-msgstr ""
+msgstr "Megjelenítési nyelv módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:309
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Távoli asztal"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:310
 #, kde-format
 msgctxt "@info"
 msgid "Let another PC show and use this one"
-msgstr ""
+msgstr "Másik számítógép is láthassa és használhassa ezt"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:312
 #, kde-format
 msgctxt "@action:button"
 msgid "Allow remote connections to this PC"
-msgstr ""
+msgstr "Távoli kapcsolatok engedélyezése ehhez a számítógéphez"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:313
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect to another PC"
-msgstr ""
+msgstr "Csatlakozás másik számítógéphez"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:316
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Raye Update"
-msgstr ""
+msgstr "Raye Update"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:317
 #, kde-format
 msgctxt "@info"
 msgid "Updates for Raye and your apps"
-msgstr ""
+msgstr "A Raye és az alkalmazások frissítései"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:320
 #, kde-format
 msgctxt "@action:button"
 msgid "View update history"
-msgstr ""
+msgstr "Frissítési előzmények megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:321
 #, kde-format
 msgctxt "@action:button"
 msgid "Optional updates and drivers"
-msgstr ""
+msgstr "Választható frissítések és illesztőprogramok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:324
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Security and Maintenance"
-msgstr ""
+msgstr "Biztonság és karbantartás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:325
 #, kde-format
 msgctxt "@info"
 msgid "Secure Boot, encryption and protection status"
-msgstr ""
+msgstr "Biztonságos rendszerindítás, titkosítás és védelmi állapot"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:326
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "secure boot, uefi, security chip, tpm"
-msgstr ""
+msgstr "biztonságos rendszerindítás, uefi, biztonsági chip, tpm"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:329
 #, kde-format
 msgctxt "@action:button"
 msgid "Check Secure Boot"
-msgstr ""
+msgstr "Biztonságos rendszerindítás ellenőrzése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:330
 #, kde-format
 msgctxt "@action:button"
 msgid "Fix common problems"
-msgstr ""
+msgstr "Gyakori problémák javítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:333
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Virus and Threat Protection"
-msgstr ""
+msgstr "Vírus- és veszélyforrás-védelem"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:334
 #, kde-format
 msgctxt "@info"
 msgid "How Raye keeps your PC safe"
-msgstr ""
+msgstr "Hogyan védi a Raye a számítógépet"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:335
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "antivirus, malware, defender"
-msgstr ""
+msgstr "víruskereső, kártevő, defender"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:337
 #, kde-format
 msgctxt "@action:button"
 msgid "See how this PC is protected"
-msgstr ""
+msgstr "A számítógép védelmének megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:340
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Sound"
-msgstr ""
+msgstr "Hang"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:341
 #, kde-format
 msgctxt "@info"
 msgid "Speakers, microphones and volume"
-msgstr ""
+msgstr "Hangszórók, mikrofonok és hangerő"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:342
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "audio, volume, speakers, headphones, microphone"
-msgstr ""
+msgstr "hang, hangerő, hangszórók, fejhallgató, mikrofon"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:344
 #, kde-format
 msgctxt "@action:button"
 msgid "Adjust system volume"
-msgstr ""
+msgstr "Rendszerhangerő beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:345
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage audio devices"
-msgstr ""
+msgstr "Hangeszközök kezelése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:349
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Startup Apps"
-msgstr ""
+msgstr "Induló alkalmazások"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:350
 #, kde-format
 msgctxt "@info"
 msgid "Apps that start when you sign in"
-msgstr ""
+msgstr "Bejelentkezéskor induló alkalmazások"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:352
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose which apps start when you sign in"
-msgstr ""
+msgstr "A bejelentkezéskor induló alkalmazások kiválasztása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:355
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Storage"
-msgstr ""
+msgstr "Tárhely"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:356
 #, kde-format
 msgctxt "@info"
 msgid "Free up space and see what uses it"
-msgstr ""
+msgstr "Hely felszabadítása és a foglaltság megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:357
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "disk cleanup, disk space, drive"
-msgstr ""
+msgstr "lemezkarbantartó, lemezterület, meghajtó"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:362
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "System"
-msgstr ""
+msgstr "Rendszer"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:363
 #, kde-format
 msgctxt "@info"
 msgid "The name of this PC, its processor and memory"
-msgstr ""
+msgstr "A számítógép neve, processzora és memóriája"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:364
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "about, computer name, ram, version"
-msgstr ""
+msgstr "névjegy, számítógépnév, ram, verzió"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:366
 #, kde-format
 msgctxt "@action:button"
 msgid "View amount of RAM and processor speed"
-msgstr ""
+msgstr "A RAM mérete és a processzor sebessége"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:367
 #, kde-format
 msgctxt "@action:button"
 msgid "See the name of this computer"
-msgstr ""
+msgstr "A számítógép nevének megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:368
 #, kde-format
 msgctxt "@action:button"
 msgid "Allow remote access"
-msgstr ""
+msgstr "Távoli hozzáférés engedélyezése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:371
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Taskbar and Navigation"
-msgstr ""
+msgstr "Tálca és navigáció"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:372
 #, kde-format
 msgctxt "@info"
 msgid "Pinned apps, alignment and the system tray"
-msgstr ""
+msgstr "Rögzített alkalmazások, igazítás és tálca ikonjai"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:374
 #, kde-format
 msgctxt "@action:button"
 msgid "Change taskbar settings"
-msgstr ""
+msgstr "Tálca beállításainak módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:375
 #, kde-format
 msgctxt "@action:button"
 msgid "Change Start settings"
-msgstr ""
+msgstr "Start menü beállításainak módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:378
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Troubleshooting"
-msgstr ""
+msgstr "Hibaelhárítás"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:379
 #, kde-format
 msgctxt "@info"
 msgid "Find and fix common problems"
-msgstr ""
+msgstr "Gyakori problémák keresése és javítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:381
 #, kde-format
 msgctxt "@action:button"
 msgid "Find and fix problems"
-msgstr ""
+msgstr "Problémák keresése és javítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:384
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "User Accounts"
-msgstr ""
+msgstr "Felhasználói fiókok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:385
 #, kde-format
 msgctxt "@info"
 msgid "Add people and change their account type"
-msgstr ""
+msgstr "Személyek hozzáadása és fióktípusuk módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:388
 #, kde-format
 msgctxt "@action:button"
 msgid "Add or remove user accounts"
-msgstr ""
+msgstr "Felhasználói fiókok hozzáadása vagy eltávolítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:392
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Sign-in Options"
-msgstr ""
+msgstr "Bejelentkezési lehetőségek"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:393
 #, kde-format
 msgctxt "@info"
 msgid "Password, fingerprint and automatic sign-in"
-msgstr ""
+msgstr "Jelszó, ujjlenyomat és automatikus bejelentkezés"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:395
 #, kde-format
 msgctxt "@action:button"
 msgid "Change your password"
-msgstr ""
+msgstr "Jelszó módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:396
 #, kde-format
 msgctxt "@action:button"
 msgid "Set up fingerprint sign-in"
-msgstr ""
+msgstr "Ujjlenyomatos bejelentkezés beállítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:399
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Sync Center"
-msgstr ""
+msgstr "Szinkronizálási központ"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:400
 #, kde-format
 msgctxt "@info"
 msgid "What follows you to your other PCs"
-msgstr ""
+msgstr "Ami követi Önt a többi számítógépére"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:405
 #, kde-format
 msgctxt "@title Control Panel item"
 msgid "Windows Programs"
-msgstr ""
+msgstr "Windows-programok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:406
 #, kde-format
 msgctxt "@info"
 msgid "The Windows programs you have run on this PC"
-msgstr ""
+msgstr "A számítógépen futtatott Windows-programok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:407
 #, kde-format
 msgctxt "@info:search words, comma separated"
 msgid "exe, setup, installer"
-msgstr ""
+msgstr "exe, setup, telepítő"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:409
 #, kde-format
 msgctxt "@action:button"
 msgid "See the Windows programs on this PC"
-msgstr ""
+msgstr "A számítógépen lévő Windows-programok megtekintése"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:416
 #, kde-format
 msgctxt "@title tool"
 msgid "Task Manager"
-msgstr ""
+msgstr "Feladatkezelő"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:417
 #, kde-format
 msgctxt "@info"
 msgid "Running apps, performance, startup apps and services"
-msgstr ""
+msgstr "Futó alkalmazások, teljesítmény, induló alkalmazások és szolgáltatások"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:419
 #, kde-format
 msgctxt "@title tool"
 msgid "Registry Editor"
-msgstr ""
+msgstr "Beállításszerkesztő"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:420
 #, kde-format
 msgctxt "@info"
 msgid "See and change the settings files of apps and of the system"
-msgstr ""
+msgstr "Az alkalmazások és a rendszer beállításfájljainak megtekintése és módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:422
 #, kde-format
 msgctxt "@title tool"
 msgid "System Information"
-msgstr ""
+msgstr "Rendszerinformáció"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:423
 #, kde-format
 msgctxt "@info"
 msgid "Processor, memory, graphics and drives of this PC"
-msgstr ""
+msgstr "A számítógép processzora, memóriája, grafikus vezérlője és meghajtói"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:425
 #, kde-format
 msgctxt "@title tool"
 msgid "Disk Management"
-msgstr ""
+msgstr "Lemezkezelés"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:426
 #, kde-format
 msgctxt "@info"
 msgid "Drives and partitions"
-msgstr ""
+msgstr "Meghajtók és partíciók"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:428
 #, kde-format
 msgctxt "@title tool"
 msgid "Disk Cleanup"
-msgstr ""
+msgstr "Lemezkarbantartó"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:429
 #, kde-format
 msgctxt "@info"
 msgid "Free up space on your drives"
-msgstr ""
+msgstr "Hely felszabadítása a meghajtókon"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:431
 #, kde-format
 msgctxt "@title tool"
 msgid "Event Viewer"
-msgstr ""
+msgstr "Eseménynapló"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:432
 #, kde-format
 msgctxt "@info"
 msgid "What the system has written in its logs"
-msgstr ""
+msgstr "Amit a rendszer a naplóiba írt"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:434
 #, kde-format
 msgctxt "@title tool"
 msgid "Character Map"
-msgstr ""
+msgstr "Karaktertábla"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:435
 #, kde-format
 msgctxt "@info"
 msgid "Find a symbol or a letter and copy it"
-msgstr ""
+msgstr "Szimbólum vagy betű keresése és másolása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:437
 #, kde-format
 msgctxt "@title tool"
 msgid "Remote Desktop Connection"
-msgstr ""
+msgstr "Távoli asztali kapcsolat"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:438
 #, kde-format
 msgctxt "@info"
 msgid "Show and use another PC from this one"
-msgstr ""
+msgstr "Másik számítógép megjelenítése és használata erről"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:440 controlpanel/src/Catalogue.qml:443
 #, kde-format
 msgctxt "@title tool"
 msgid "Terminal"
-msgstr ""
+msgstr "Terminál"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Catalogue.qml:441 controlpanel/src/Catalogue.qml:444
 #, kde-format
 msgctxt "@info"
 msgid "Type commands"
-msgstr ""
+msgstr "Parancsok beírása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:25 controlpanel/src/Main.qml:83
 #: controlpanel/src/main.cpp:29
 #, kde-format
 msgid "Control Panel"
-msgstr ""
+msgstr "Vezérlőpult"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:90 controlpanel/src/Main.qml:361
 #, kde-format
 msgctxt "@title"
 msgid "All Control Panel Items"
-msgstr ""
+msgstr "Az összes vezérlőpultelem"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:139
 #, kde-format
 msgctxt "@action:button"
 msgid "Back"
-msgstr ""
+msgstr "Vissza"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:140
 #, kde-format
 msgctxt "@action:button"
 msgid "Up one level"
-msgstr ""
+msgstr "Egy szinttel feljebb"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:209
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search Control Panel"
-msgstr ""
+msgstr "Keresés a Vezérlőpulton"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:232
 #, kde-format
 msgctxt "@title"
 msgid "Adjust your computer's settings"
-msgstr ""
+msgstr "A számítógép beállításainak módosítása"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:270
 #, kde-format
 msgctxt "@action:button"
 msgid "Control Panel Home"
-msgstr ""
+msgstr "Vezérlőpult kezdőlapja"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:393
 #, kde-format
 msgctxt "@title"
 msgid "Search results"
-msgstr ""
+msgstr "Keresési eredmények"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:430
 #, kde-format
 msgid "No items match your search."
-msgstr ""
+msgstr "Nincs a keresésnek megfelelő elem."
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:459
 #, kde-format
 msgctxt "@label followed by Category, Large icons, Small icons"
 msgid "View by:"
-msgstr ""
+msgstr "Megjelenítés:"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:475
 #, kde-format
 msgctxt "@option:radio view by"
 msgid "Category"
-msgstr ""
+msgstr "Kategória"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:476
 #, kde-format
 msgctxt "@option:radio view by"
 msgid "Large icons"
-msgstr ""
+msgstr "Nagy ikonok"
 
+# Machine translation (2026-12), please review.
 #: controlpanel/src/Main.qml:477
 #, kde-format
 msgctxt "@option:radio view by"
 msgid "Small icons"
-msgstr ""
+msgstr "Kis ikonok"

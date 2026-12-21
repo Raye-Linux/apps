@@ -9,1347 +9,1553 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/AppHistoryPage.qml:47
 #, kde-format
 msgctxt "@info"
-msgid ""
-"CPU time used by the apps open now, since each one started. Linux keeps no "
-"history for apps that are closed."
-msgstr ""
+msgid "CPU time used by the apps open now, since each one started. Linux keeps no history for apps that are closed."
+msgstr "A jelenleg nyitott alkalmazások által az indításuk óta felhasznált CPU-idő. A Linux nem őriz előzményeket a bezárt alkalmazásokról."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/AppHistoryPage.qml:63 taskmanager/src/DetailsPage.qml:33
 #: taskmanager/src/ServicesPage.qml:109 taskmanager/src/StartupPage.qml:87
 #, kde-format
 msgctxt "@title:column"
 msgid "Name"
-msgstr ""
+msgstr "Név"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/AppHistoryPage.qml:64
 #, kde-format
 msgctxt "@title:column processor time used"
 msgid "CPU time"
-msgstr ""
+msgstr "CPU-idő"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ConfirmSheet.qml:75
 #, kde-format
 msgctxt "@action:button refuse what the sheet asks"
 msgid "Cancel"
-msgstr ""
+msgstr "Mégse"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:34 taskmanager/src/ServicesPage.qml:110
 #, kde-format
 msgctxt "@title:column process number"
 msgid "PID"
-msgstr ""
+msgstr "PID"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:35 taskmanager/src/ServicesPage.qml:112
 #: taskmanager/src/StartupPage.qml:88
 #, kde-format
 msgctxt "@title:column"
 msgid "Status"
-msgstr ""
+msgstr "Állapot"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:36
 #, kde-format
 msgctxt "@title:column"
 msgid "User name"
-msgstr ""
+msgstr "Felhasználónév"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:37 taskmanager/src/ProcessesPage.qml:127
 #: taskmanager/src/UsersPage.qml:46
 #, kde-format
 msgctxt "@title:column share of the processor"
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:38 taskmanager/src/ProcessesPage.qml:137
 #: taskmanager/src/UsersPage.qml:47
 #, kde-format
 msgctxt "@title:column memory in use"
 msgid "Memory"
-msgstr ""
+msgstr "Memória"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:39
 #, kde-format
 msgctxt "@title:column"
 msgid "Threads"
-msgstr ""
+msgstr "Szálak"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:40
 #, kde-format
 msgctxt "@title:column"
 msgid "Priority"
-msgstr ""
+msgstr "Prioritás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:45
 #, kde-format
 msgctxt "@item process priority"
 msgid "Low"
-msgstr ""
+msgstr "Alacsony"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:46
 #, kde-format
 msgctxt "@item process priority"
 msgid "Below normal"
-msgstr ""
+msgstr "Normál alatti"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:47
 #, kde-format
 msgctxt "@item process priority"
 msgid "Above normal"
-msgstr ""
+msgstr "Normál feletti"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:48
 #, kde-format
 msgctxt "@item process priority"
 msgid "High"
-msgstr ""
+msgstr "Magas"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:50
 #, kde-format
 msgctxt "@item process priority"
 msgid "Normal"
-msgstr ""
+msgstr "Normál"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:55
 #, kde-format
 msgctxt "@info:status a process using the processor"
 msgid "Running"
-msgstr ""
+msgstr "Fut"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:56
 #, kde-format
 msgctxt "@info:status a process waiting for something"
 msgid "Waiting"
-msgstr ""
+msgstr "Várakozik"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:57
 #, kde-format
 msgctxt "@info:status a process waiting on the disk"
 msgid "On the disk"
-msgstr ""
+msgstr "Lemezre vár"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:58 taskmanager/src/GroupRow.qml:133
 #, kde-format
 msgctxt "@info:status a process stopped by a signal"
 msgid "Suspended"
-msgstr ""
+msgstr "Felfüggesztve"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:59
 #, kde-format
 msgctxt "@info:status a process held by a debugger"
 msgid "Held"
-msgstr ""
+msgstr "Visszatartva"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:60
 #, kde-format
 msgctxt "@info:status a process that has ended and not been collected"
 msgid "Ended"
-msgstr ""
+msgstr "Befejeződött"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:61
 #, kde-format
 msgctxt "@info:status an idle kernel thread"
 msgid "Idle"
-msgstr ""
+msgstr "Tétlen"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:81
 #, kde-format
 msgctxt "@title"
 msgid "Details"
-msgstr ""
+msgstr "Részletek"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:87 taskmanager/src/PerformancePage.qml:82
 #: taskmanager/src/ProcessesPage.qml:75
 #, kde-format
 msgctxt "@action:button start a program by its command"
 msgid "Run new task"
-msgstr ""
+msgstr "Új feladat futtatása"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:93 taskmanager/src/ProcessesPage.qml:81
 #, kde-format
 msgctxt "@action:button ask a process to close"
 msgid "End task"
-msgstr ""
+msgstr "Feladat befejezése"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:219
 #, kde-format
 msgctxt "@info the command line of the selected process"
 msgid "Command line: %1"
-msgstr ""
+msgstr "Parancssor: %1"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:228
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "End task"
-msgstr ""
+msgstr "Feladat befejezése"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:229
 #, kde-format
 msgctxt "@action:inmenu end a process and every process it started"
 msgid "End process tree"
-msgstr ""
+msgstr "Folyamatfa befejezése"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:231 taskmanager/src/ProcessesPage.qml:213
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Efficiency mode"
-msgstr ""
+msgstr "Hatékonysági mód"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:233
 #, kde-format
 msgctxt "@action:inmenu set the priority to"
 msgid "Priority: High"
-msgstr ""
+msgstr "Prioritás: Magas"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:234
 #, kde-format
 msgctxt "@action:inmenu set the priority to"
 msgid "Priority: Above normal"
-msgstr ""
+msgstr "Prioritás: Normál feletti"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:235
 #, kde-format
 msgctxt "@action:inmenu set the priority to"
 msgid "Priority: Normal"
-msgstr ""
+msgstr "Prioritás: Normál"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:236
 #, kde-format
 msgctxt "@action:inmenu set the priority to"
 msgid "Priority: Below normal"
-msgstr ""
+msgstr "Prioritás: Normál alatti"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:237
 #, kde-format
 msgctxt "@action:inmenu set the priority to"
 msgid "Priority: Low"
-msgstr ""
+msgstr "Prioritás: Alacsony"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:244 taskmanager/src/ProcessesPage.qml:257
 #, kde-format
 msgctxt "@info"
 msgid "That process is no longer there."
-msgstr ""
+msgstr "Ez a folyamat már nincs meg."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:246
 #, kde-format
 msgctxt "@info"
 msgid "Raising a priority needs root privileges."
-msgstr ""
+msgstr "A prioritás emeléséhez root jogosultság szükséges."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:254
 #, kde-format
 msgctxt "@title"
 msgid "End the process tree of “%1”?"
-msgstr ""
+msgstr "Befejezi a(z) „%1” folyamatfáját?"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:255
 #, kde-format
 msgctxt "@info"
-msgid ""
-"Every program it started is asked to close too. Anything they have not saved "
-"may be lost."
-msgstr ""
+msgid "Every program it started is asked to close too. Anything they have not saved may be lost."
+msgstr "Az általa indított összes program bezárását is kérjük. A nem mentett adatok elveszhetnek."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:256
 #, kde-format
 msgctxt "@action:button"
 msgid "End process tree"
-msgstr ""
+msgstr "Folyamatfa befejezése"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:260
 #, kde-format
 msgctxt "@info"
 msgid "%1 process was asked to close."
 msgid_plural "%1 processes were asked to close."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 folyamat bezárását kértük."
+msgstr[1] "%1 folyamat bezárását kértük."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:261 taskmanager/src/DetailsPage.qml:295
 #: taskmanager/src/ProcessesPage.qml:299
 #, kde-format
 msgctxt "@info"
 msgid "That process has already ended."
-msgstr ""
+msgstr "Ez a folyamat már befejeződött."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:268 taskmanager/src/ProcessesPage.qml:242
 #, kde-format
 msgctxt "@title"
 msgid "Turn on efficiency mode for “%1”?"
-msgstr ""
+msgstr "Bekapcsolja a hatékonysági módot ennél: „%1”?"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:270 taskmanager/src/ProcessesPage.qml:246
 #, kde-format
 msgctxt "@info"
-msgid ""
-"It will only run when nothing else needs the processor. You can turn it off "
-"later."
-msgstr ""
+msgid "It will only run when nothing else needs the processor. You can turn it off later."
+msgstr "Csak akkor fog futni, amikor semmi másnak nincs szüksége a processzorra. Később kikapcsolhatja."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:271 taskmanager/src/ProcessesPage.qml:247
 #, kde-format
 msgctxt "@info"
-msgid ""
-"It will only run when nothing else needs the processor. You can't turn this "
-"off until it restarts."
-msgstr ""
+msgid "It will only run when nothing else needs the processor. You can't turn this off until it restarts."
+msgstr "Csak akkor fog futni, amikor semmi másnak nincs szüksége a processzorra. Az újraindításáig nem kapcsolható ki."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:272 taskmanager/src/ProcessesPage.qml:248
 #, kde-format
 msgctxt "@action:button"
 msgid "Turn on"
-msgstr ""
+msgstr "Bekapcsolás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:279 taskmanager/src/ProcessesPage.qml:266
 #, kde-format
 msgctxt "@title"
 msgid "Force “%1” to close?"
-msgstr ""
+msgstr "Kényszeríti a(z) „%1” bezárását?"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:280 taskmanager/src/ProcessesPage.qml:267
 #, kde-format
 msgctxt "@info"
-msgid ""
-"It was asked to close and has not. Forcing it loses anything it has not "
-"saved."
-msgstr ""
+msgid "It was asked to close and has not. Forcing it loses anything it has not saved."
+msgstr "Bezárását kértük, de nem zárult be. A kényszerítéssel elvész minden, amit nem mentett."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:281 taskmanager/src/ProcessesPage.qml:268
 #, kde-format
 msgctxt "@action:button"
 msgid "Force to close"
-msgstr ""
+msgstr "Bezárás kényszerítése"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:289 taskmanager/src/ProcessesPage.qml:293
 #, kde-format
 msgctxt "@info"
 msgid "“%1” was asked to close."
-msgstr ""
+msgstr "A(z) „%1” bezárását kértük."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/DetailsPage.qml:293 taskmanager/src/ProcessesPage.qml:297
 #, kde-format
 msgctxt "@info"
 msgid "“%1” was already asked to close; giving it a moment."
-msgstr ""
+msgstr "A(z) „%1” bezárását már kértük; várunk egy kicsit."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:20
 #, kde-format
 msgctxt "@info memory size in gibibytes"
 msgid "%1 GB"
-msgstr ""
+msgstr "%1 GB"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:23
 #, kde-format
 msgctxt "@info memory size in mebibytes"
 msgid "%1 MB"
-msgstr ""
+msgstr "%1 MB"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:25
 #, kde-format
 msgctxt "@info memory size in kibibytes"
 msgid "%1 KB"
-msgstr ""
+msgstr "%1 KB"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:26
 #, kde-format
 msgctxt "@info a size in bytes"
 msgid "%1 B"
-msgstr ""
+msgstr "%1 B"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:32
 #, kde-format
 msgctxt "@info disk size in terabytes"
 msgid "%1 TB"
-msgstr ""
+msgstr "%1 TB"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:33
 #, kde-format
 msgctxt "@info disk size in gigabytes"
 msgid "%1 GB"
-msgstr ""
+msgstr "%1 GB"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:39
 #, kde-format
 msgctxt "@info a transfer rate"
 msgid "%1 MB/s"
-msgstr ""
+msgstr "%1 MB/s"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:40
 #, kde-format
 msgctxt "@info a transfer rate"
 msgid "%1 KB/s"
-msgstr ""
+msgstr "%1 KB/s"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:46
 #, kde-format
 msgctxt "@info a network speed"
 msgid "%1 Gbps"
-msgstr ""
+msgstr "%1 Gbps"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:48
 #, kde-format
 msgctxt "@info a network speed"
 msgid "%1 Mbps"
-msgstr ""
+msgstr "%1 Mbps"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:49
 #, kde-format
 msgctxt "@info a network speed"
 msgid "%1 Kbps"
-msgstr ""
+msgstr "%1 Kbps"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:53
 #, kde-format
 msgctxt "@info a share, as a percentage"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Fmt.qml:57
 #, kde-format
 msgctxt "@info a clock speed"
 msgid "%1 GHz"
-msgstr ""
+msgstr "%1 GHz"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/GroupRow.qml:74
 #, kde-format
 msgctxt "@title the apps section of the process list, with how many"
 msgid "Apps (%1)"
-msgstr ""
+msgstr "Alkalmazások (%1)"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/GroupRow.qml:75
 #, kde-format
 msgctxt "@title the background section of the process list, with how many"
 msgid "Background processes (%1)"
-msgstr ""
+msgstr "Háttérfolyamatok (%1)"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/GroupRow.qml:114
 #, kde-format
 msgctxt "@info an app and how many processes it has"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/GroupRow.qml:134
 #, kde-format
 msgctxt "@info:status marks a process in the efficiency mode"
 msgid "Efficiency mode"
-msgstr ""
+msgstr "Hatékonysági mód"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:32 taskmanager/src/main.cpp:29
 #, kde-format
 msgid "Task Manager"
-msgstr ""
+msgstr "Feladatkezelő"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:41
 #, kde-format
 msgctxt "@title:tab"
 msgid "Processes"
-msgstr ""
+msgstr "Folyamatok"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:42
 #, kde-format
 msgctxt "@title:tab"
 msgid "Performance"
-msgstr ""
+msgstr "Teljesítmény"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:43
 #, kde-format
 msgctxt "@title:tab"
 msgid "Startup apps"
-msgstr ""
+msgstr "Indítási alkalmazások"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:44
 #, kde-format
 msgctxt "@title:tab"
 msgid "Users"
-msgstr ""
+msgstr "Felhasználók"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:45
 #, kde-format
 msgctxt "@title:tab"
 msgid "Details"
-msgstr ""
+msgstr "Részletek"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:46
 #, kde-format
 msgctxt "@title:tab"
 msgid "Services"
-msgstr ""
+msgstr "Szolgáltatások"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:59
 #, kde-format
 msgctxt "@title:tab"
 msgid "App history"
-msgstr ""
+msgstr "Alkalmazáselőzmények"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:106
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type a name or a process number to search"
-msgstr ""
+msgstr "Írjon be egy nevet vagy folyamatazonosítót a kereséshez"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:134 taskmanager/src/Main.qml:189
 #, kde-format
 msgctxt "@title:tab"
 msgid "Settings"
-msgstr ""
+msgstr "Beállítások"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:164
 #, kde-format
 msgctxt "@action:button"
 msgid "Close navigation"
-msgstr ""
+msgstr "Navigáció bezárása"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/Main.qml:164
 #, kde-format
 msgctxt "@action:button"
 msgid "Open navigation"
-msgstr ""
+msgstr "Navigáció megnyitása"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:58
 #, kde-format
 msgctxt "@title a wireless network adapter"
 msgid "Wi-Fi"
-msgstr ""
+msgstr "Wi-Fi"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:58
 #, kde-format
 msgctxt "@title a wired network adapter"
 msgid "Ethernet"
-msgstr ""
+msgstr "Ethernet"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:61
 #, kde-format
 msgctxt "@title a disk, its number and its name in the system"
 msgid "Disk %1 (%2)"
-msgstr ""
+msgstr "%1. lemez (%2)"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:64
 #, kde-format
 msgctxt "@info a removable disk"
 msgid "Removable"
-msgstr ""
+msgstr "Cserélhető"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:65
 #, kde-format
 msgctxt "@info a solid-state disk"
 msgid "SSD"
-msgstr ""
+msgstr "SSD"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:65
 #, kde-format
 msgctxt "@info a spinning disk"
 msgid "HDD"
-msgstr ""
+msgstr "HDD"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:76
 #, kde-format
 msgctxt "@title the page of graphs"
 msgid "Performance"
-msgstr ""
+msgstr "Teljesítmény"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:105
 #: taskmanager/src/PerformancePage.qml:172
 #, kde-format
 msgctxt "@title the processor"
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:112
 #: taskmanager/src/PerformancePage.qml:173
 #, kde-format
 msgctxt "@title"
 msgid "Memory"
-msgstr ""
+msgstr "Memória"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:113
 #, kde-format
 msgctxt "@info used of total, and the share"
 msgid "%1/%2 (%3)"
-msgstr ""
+msgstr "%1/%2 (%3)"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:136
 #, kde-format
 msgctxt "@info sent and received"
 msgid "S: %1  R: %2"
-msgstr ""
+msgstr "K: %1  F: %2"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:137
 #, kde-format
 msgctxt "@info:status a network adapter"
 msgid "Not connected"
-msgstr ""
+msgstr "Nincs csatlakoztatva"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:149
 #, kde-format
 msgctxt "@title a graphics card and its number"
 msgid "GPU %1"
-msgstr ""
+msgstr "%1. GPU"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:176
 #, kde-format
 msgctxt "@title a graphics card"
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:198
 #, kde-format
 msgctxt "@label above the processor graph"
 msgid "% Utilization"
-msgstr ""
+msgstr "Kihasználtság (%)"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:199
 #, kde-format
 msgctxt "@label above the memory graph"
 msgid "Memory usage"
-msgstr ""
+msgstr "Memóriahasználat"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:200
 #, kde-format
 msgctxt "@label above the disk graph"
 msgid "Active time"
-msgstr ""
+msgstr "Aktív idő"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:201
 #, kde-format
 msgctxt "@label above the network graph"
 msgid "Throughput"
-msgstr ""
+msgstr "Átviteli sebesség"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:202
 #, kde-format
 msgctxt "@label above the graphics card graph"
 msgid "Utilization"
-msgstr ""
+msgstr "Kihasználtság"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:208
 #, kde-format
 msgctxt "@label the top of a graph"
 msgid "100%"
-msgstr ""
+msgstr "100%"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:216
 #, kde-format
 msgctxt "@option:check show a graph for each logical processor"
 msgid "One graph per logical processor"
-msgstr ""
+msgstr "Egy grafikon logikai processzoronként"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:236
 #, kde-format
 msgctxt "@info:tooltip the graph of one logical processor, its number"
 msgid "Logical processor %1"
-msgstr ""
+msgstr "%1. logikai processzor"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:260
 #, kde-format
 msgctxt "@info"
 msgid "The driver of this graphics card does not say how busy it is."
-msgstr ""
+msgstr "A grafikus kártya illesztőprogramja nem adja meg, mennyire leterhelt."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:270
 #, kde-format
 msgctxt "@label under a graph: how far back it goes"
 msgid "60 seconds"
-msgstr ""
+msgstr "60 másodperc"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:344
 #: taskmanager/src/PerformancePage.qml:363
 #, kde-format
 msgctxt "@label"
 msgid "Utilization"
-msgstr ""
+msgstr "Kihasználtság"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:345
 #, kde-format
 msgctxt "@label the processor's clock now"
 msgid "Speed"
-msgstr ""
+msgstr "Sebesség"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:346
 #, kde-format
 msgctxt "@label"
 msgid "Processes"
-msgstr ""
+msgstr "Folyamatok"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:347
 #, kde-format
 msgctxt "@label"
 msgid "Threads"
-msgstr ""
+msgstr "Szálak"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:348
 #, kde-format
 msgctxt "@label time since the machine started"
 msgid "Up time"
-msgstr ""
+msgstr "Üzemidő"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:350
 #, kde-format
 msgctxt "@label memory"
 msgid "In use"
-msgstr ""
+msgstr "Használatban"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:351
 #, kde-format
 msgctxt "@label memory"
 msgid "Available"
-msgstr ""
+msgstr "Elérhető"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:352
 #, kde-format
 msgctxt "@label memory promised to programs, and the most that can be"
 msgid "Committed"
-msgstr ""
+msgstr "Lefoglalt"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:353
 #, kde-format
 msgctxt "@info committed of the limit"
 msgid "%1/%2"
-msgstr ""
+msgstr "%1/%2"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:354
 #, kde-format
 msgctxt "@label memory holding files"
 msgid "Cached"
-msgstr ""
+msgstr "Gyorsítótárazott"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:356
 #, kde-format
 msgctxt "@label"
 msgid "Active time"
-msgstr ""
+msgstr "Aktív idő"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:357
 #, kde-format
 msgctxt "@label disk"
 msgid "Read speed"
-msgstr ""
+msgstr "Olvasási sebesség"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:358
 #, kde-format
 msgctxt "@label disk"
 msgid "Write speed"
-msgstr ""
+msgstr "Írási sebesség"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:360
 #, kde-format
 msgctxt "@label network"
 msgid "Send"
-msgstr ""
+msgstr "Küldés"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:361
 #, kde-format
 msgctxt "@label network"
 msgid "Receive"
-msgstr ""
+msgstr "Fogadás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:368
 #, kde-format
 msgctxt "@info"
 msgid "Yes"
-msgstr ""
+msgstr "Igen"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:368
 #, kde-format
 msgctxt "@info"
 msgid "No"
-msgstr ""
+msgstr "Nem"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:370
 #, kde-format
 msgctxt "@label the processor's highest clock"
 msgid "Base speed:"
-msgstr ""
+msgstr "Alapsebesség:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:371
 #, kde-format
 msgctxt "@label"
 msgid "Sockets:"
-msgstr ""
+msgstr "Foglalatok:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:372
 #, kde-format
 msgctxt "@label"
 msgid "Cores:"
-msgstr ""
+msgstr "Magok:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:373
 #, kde-format
 msgctxt "@label"
 msgid "Logical processors:"
-msgstr ""
+msgstr "Logikai processzorok:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:374
 #, kde-format
 msgctxt "@label running inside a virtual machine"
 msgid "Virtual machine:"
-msgstr ""
+msgstr "Virtuális gép:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:375
 #, kde-format
 msgctxt "@label"
 msgid "L1 cache:"
-msgstr ""
+msgstr "L1-gyorsítótár:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:376
 #, kde-format
 msgctxt "@label"
 msgid "L2 cache:"
-msgstr ""
+msgstr "L2-gyorsítótár:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:377
 #, kde-format
 msgctxt "@label"
 msgid "L3 cache:"
-msgstr ""
+msgstr "L3-gyorsítótár:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:379
 #, kde-format
 msgctxt "@label memory"
 msgid "Total:"
-msgstr ""
+msgstr "Összes:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:380
 #, kde-format
 msgctxt "@label the swap space"
 msgid "Swap:"
-msgstr ""
+msgstr "Lapozóterület:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:381
 #: taskmanager/src/PerformancePage.qml:395
 #, kde-format
 msgctxt "@info used of total"
 msgid "%1 of %2"
-msgstr ""
+msgstr "%1 / %2"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:381
 #, kde-format
 msgctxt "@info no swap"
 msgid "None"
-msgstr ""
+msgstr "Nincs"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:383
 #, kde-format
 msgctxt "@label"
 msgid "Capacity:"
-msgstr ""
+msgstr "Kapacitás:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:384
 #, kde-format
 msgctxt "@label"
 msgid "Type:"
-msgstr ""
+msgstr "Típus:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:385
 #, kde-format
 msgctxt "@label the disk's name in the system"
 msgid "Device:"
-msgstr ""
+msgstr "Eszköz:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:387
 #, kde-format
 msgctxt "@label"
 msgid "Adapter name:"
-msgstr ""
+msgstr "Adapter neve:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:388
 #, kde-format
 msgctxt "@label"
 msgid "Connection type:"
-msgstr ""
+msgstr "Kapcsolat típusa:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:389
 #, kde-format
 msgctxt "@label"
 msgid "Link speed:"
-msgstr ""
+msgstr "Kapcsolat sebessége:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:390
 #, kde-format
 msgctxt "@label"
 msgid "IPv4 address:"
-msgstr ""
+msgstr "IPv4-cím:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:391
 #, kde-format
 msgctxt "@label"
 msgid "IPv6 address:"
-msgstr ""
+msgstr "IPv6-cím:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:393
 #, kde-format
 msgctxt "@label"
 msgid "Driver:"
-msgstr ""
+msgstr "Illesztőprogram:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/PerformancePage.qml:394
 #, kde-format
 msgctxt "@label"
 msgid "Dedicated memory:"
-msgstr ""
+msgstr "Dedikált memória:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:69
 #, kde-format
 msgctxt "@title the page of running programs"
 msgid "Processes"
-msgstr ""
+msgstr "Folyamatok"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:87
 #, kde-format
 msgctxt "@action:button put a process in the efficiency mode"
 msgid "Efficiency mode"
-msgstr ""
+msgstr "Hatékonysági mód"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:111
 #, kde-format
 msgctxt "@title:column the process's name"
 msgid "Name"
-msgstr ""
+msgstr "Név"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:121
 #, kde-format
 msgctxt "@title:column what the process is doing"
 msgid "Status"
-msgstr ""
+msgstr "Állapot"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:148
 #, kde-format
 msgctxt "@title:column disk reads and writes"
 msgid "Disk"
-msgstr ""
+msgstr "Lemez"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:158
 #, kde-format
 msgctxt "@title:column share of the graphics card"
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:202 taskmanager/src/ServicesPage.qml:214
 #, kde-format
 msgctxt "@info a search found nothing"
 msgid "No results"
-msgstr ""
+msgstr "Nincs találat"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:212
 #, kde-format
 msgctxt "@action:inmenu ask a process to close"
 msgid "End task"
-msgstr ""
+msgstr "Feladat befejezése"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:216
 #, kde-format
 msgctxt "@action:inmenu open the Details page on this process"
 msgid "Go to details"
-msgstr ""
+msgstr "Ugrás a részletekre"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ProcessesPage.qml:259
 #, kde-format
 msgctxt "@info"
 msgid "Only its disk priority could be lowered."
-msgstr ""
+msgstr "Csak a lemezprioritását sikerült csökkenteni."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:54
 #, kde-format
 msgctxt "@info"
-msgid ""
-"Programs with a window can't run as root. Open it the usual way: it asks for "
-"the password when it needs it."
-msgstr ""
+msgid "Programs with a window can't run as root. Open it the usual way: it asks for the password when it needs it."
+msgstr "Ablakos programok nem futtathatók rootként. Nyissa meg a szokásos módon: szükség esetén kéri a jelszót."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:56
 #, kde-format
 msgctxt "@info"
 msgid "That program could not be found."
-msgstr ""
+msgstr "Ez a program nem található."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:74
 #, kde-format
 msgctxt "@info"
 msgid "The password wasn't given, so nothing ran."
-msgstr ""
+msgstr "Nem adta meg a jelszót, ezért semmi nem futott le."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:76
 #, kde-format
 msgctxt "@info"
 msgid "Running it as root wasn't allowed."
-msgstr ""
+msgstr "A rootként való futtatás nem volt engedélyezve."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:78
 #, kde-format
 msgctxt "@info"
 msgid "It stopped with error code %1."
-msgstr ""
+msgstr "A program a következő hibakóddal állt le: %1."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:88
 #, kde-format
 msgctxt "@title"
 msgid "Run new task"
-msgstr ""
+msgstr "Új feladat futtatása"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:96
 #, kde-format
 msgctxt "@info"
 msgid "Type the name of a program and Raye will open it for you."
-msgstr ""
+msgstr "Írja be egy program nevét, és a Raye megnyitja Önnek."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:104
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "For example: notepad"
-msgstr ""
+msgstr "Például: notepad"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:113
 #, kde-format
 msgctxt "@info"
 msgid "Waiting for the root password…"
-msgstr ""
+msgstr "Várakozás a root jelszóra…"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:114
 #, kde-format
 msgctxt "@info"
 msgid "Done. It wrote:"
-msgstr ""
+msgstr "Kész. A kimenet:"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:135
 #, kde-format
 msgctxt "@option:check"
 msgid "Run this task as root"
-msgstr ""
+msgstr "Feladat futtatása rootként"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:142
 #, kde-format
 msgctxt "@info"
-msgid ""
-"For commands without a window. What they write shows up here when they "
-"finish."
-msgstr ""
+msgid "For commands without a window. What they write shows up here when they finish."
+msgstr "Ablak nélküli parancsokhoz. A kimenetük itt jelenik meg, amikor befejeződnek."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:153
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
-msgstr ""
+msgstr "Bezárás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:153
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr ""
+msgstr "Mégse"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/RunTaskSheet.qml:158
 #, kde-format
 msgctxt "@action:button start the program"
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:39
 #, kde-format
 msgctxt "@info"
 msgid "You need root privileges to change “%1”."
-msgstr ""
+msgstr "A(z) „%1” módosításához root jogosultság szükséges."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:40
 #, kde-format
 msgctxt "@info"
 msgid "“%1” could not be changed."
-msgstr ""
+msgstr "A(z) „%1” módosítása nem sikerült."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:46
 #, kde-format
 msgctxt "@info:status a service"
 msgid "Running"
-msgstr ""
+msgstr "Fut"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:47
 #, kde-format
 msgctxt "@info:status a service that ran once and is done"
 msgid "Done"
-msgstr ""
+msgstr "Kész"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:48
 #, kde-format
 msgctxt "@info:status a service"
 msgid "Failed"
-msgstr ""
+msgstr "Sikertelen"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:49
 #, kde-format
 msgctxt "@info:status a service"
 msgid "Starting"
-msgstr ""
+msgstr "Indul"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:50
 #, kde-format
 msgctxt "@info:status a service"
 msgid "Stopping"
-msgstr ""
+msgstr "Leállás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:52
 #, kde-format
 msgctxt "@info:status a service"
 msgid "Stopped"
-msgstr ""
+msgstr "Leállítva"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:57
 #, kde-format
 msgctxt "@info a service that starts with the computer"
 msgid "Automatic"
-msgstr ""
+msgstr "Automatikus"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:58
 #, kde-format
 msgctxt "@info a service started only when asked"
 msgid "Manual"
-msgstr ""
+msgstr "Kézi"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:59
 #, kde-format
 msgctxt "@info a service that cannot be started"
 msgid "Disabled"
-msgstr ""
+msgstr "Letiltva"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:60
 #, kde-format
 msgctxt "@info a service started by another one"
 msgid "By another service"
-msgstr ""
+msgstr "Másik szolgáltatás indítja"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:76
 #, kde-format
 msgctxt "@title"
 msgid "Services"
-msgstr ""
+msgstr "Szolgáltatások"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:82
 #, kde-format
 msgctxt "@action:button a service"
 msgid "Start"
-msgstr ""
+msgstr "Indítás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:87
 #, kde-format
 msgctxt "@action:button a service"
 msgid "Stop"
-msgstr ""
+msgstr "Leállítás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:92
 #, kde-format
 msgctxt "@action:button a service"
 msgid "Restart"
-msgstr ""
+msgstr "Újraindítás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:111
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
-msgstr ""
+msgstr "Leírás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:113
 #, kde-format
 msgctxt "@title:column how a service starts"
 msgid "Startup"
-msgstr ""
+msgstr "Indítás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:193
 #, kde-format
 msgctxt "@info:status waiting for an answer"
 msgid "Working…"
-msgstr ""
+msgstr "Feldolgozás…"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:213
 #, kde-format
 msgctxt "@info"
 msgid "The list of services could not be read."
-msgstr ""
+msgstr "A szolgáltatások listáját nem sikerült beolvasni."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:224
 #, kde-format
 msgctxt "@action:inmenu a service"
 msgid "Start"
-msgstr ""
+msgstr "Indítás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:225
 #, kde-format
 msgctxt "@action:inmenu a service"
 msgid "Stop"
-msgstr ""
+msgstr "Leállítás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/ServicesPage.qml:226
 #, kde-format
 msgctxt "@action:inmenu a service"
 msgid "Restart"
-msgstr ""
+msgstr "Újraindítás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:24
 #, kde-format
 msgctxt "@item update speed"
 msgid "High"
-msgstr ""
+msgstr "Magas"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:25
 #, kde-format
 msgctxt "@item update speed"
 msgid "Normal"
-msgstr ""
+msgstr "Normál"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:26
 #, kde-format
 msgctxt "@item update speed"
 msgid "Low"
-msgstr ""
+msgstr "Alacsony"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:27
 #, kde-format
 msgctxt "@item update speed"
 msgid "Paused"
-msgstr ""
+msgstr "Szüneteltetve"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:40
 #, kde-format
 msgctxt "@title"
 msgid "Settings"
-msgstr ""
+msgstr "Beállítások"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:47
 #, kde-format
 msgctxt "@label"
 msgid "Default start page"
-msgstr ""
+msgstr "Alapértelmezett kezdőlap"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:48
 #, kde-format
 msgctxt "@info"
 msgid "The page the Task Manager opens on."
-msgstr ""
+msgstr "Az a lap, amelyen a Feladatkezelő megnyílik."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:58
 #, kde-format
 msgctxt "@label"
 msgid "Real time update speed"
-msgstr ""
+msgstr "Valós idejű frissítési sebesség"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/SettingsPage.qml:59
 #, kde-format
 msgctxt "@info"
 msgid "How often the figures are read. Slower uses less of the processor."
-msgstr ""
+msgstr "Milyen gyakran olvassa be az értékeket. A lassabb kevésbé terheli a processzort."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:40
 #, kde-format
 msgctxt "@info startup impact"
 msgid "None"
-msgstr ""
+msgstr "Nincs"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:41
 #, kde-format
 msgctxt "@info startup impact"
 msgid "Low"
-msgstr ""
+msgstr "Alacsony"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:42
 #, kde-format
 msgctxt "@info startup impact"
 msgid "Medium"
-msgstr ""
+msgstr "Közepes"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:43
 #, kde-format
 msgctxt "@info startup impact"
 msgid "High"
-msgstr ""
+msgstr "Magas"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:45
 #, kde-format
 msgctxt "@info startup impact of an entry that is not running"
 msgid "Not measured"
-msgstr ""
+msgstr "Nincs mérve"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:50
 #, kde-format
 msgctxt "@info"
 msgid "The change could not be saved."
-msgstr ""
+msgstr "A módosítást nem sikerült menteni."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:63
 #, kde-format
 msgctxt "@title"
 msgid "Startup apps"
-msgstr ""
+msgstr "Indítási alkalmazások"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:69
 #, kde-format
 msgctxt "@action:button stop an app starting at sign-in"
 msgid "Disable"
-msgstr ""
+msgstr "Letiltás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:70
 #, kde-format
 msgctxt "@action:button let an app start at sign-in"
 msgid "Enable"
-msgstr ""
+msgstr "Engedélyezés"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:89
 #, kde-format
 msgctxt "@title:column"
 msgid "Startup impact"
-msgstr ""
+msgstr "Indításra gyakorolt hatás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:157
 #, kde-format
 msgctxt "@info:status starts at sign-in"
 msgid "Enabled"
-msgstr ""
+msgstr "Engedélyezve"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:157
 #, kde-format
 msgctxt "@info:status does not start at sign-in"
 msgid "Disabled"
-msgstr ""
+msgstr "Letiltva"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:176
 #, kde-format
 msgctxt "@info"
 msgid "Nothing starts at sign-in."
-msgstr ""
+msgstr "Semmi nem indul el bejelentkezéskor."
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:186
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Disable"
-msgstr ""
+msgstr "Letiltás"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/StartupPage.qml:186
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Enable"
-msgstr ""
+msgstr "Engedélyezés"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/UsersPage.qml:28
 #, kde-format
 msgctxt "@title"
 msgid "Users"
-msgstr ""
+msgstr "Felhasználók"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/UsersPage.qml:44
 #, kde-format
 msgctxt "@title:column"
 msgid "User"
-msgstr ""
+msgstr "Felhasználó"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/UsersPage.qml:45
 #, kde-format
 msgctxt "@title:column"
 msgid "Processes"
-msgstr ""
+msgstr "Folyamatok"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/UsersPage.qml:92
 #, kde-format
 msgctxt "@info the account in use, and its login"
 msgid "%1 (you)"
-msgstr ""
+msgstr "%1 (Ön)"
 
+# Machine translation (2026-12), please review.
 #: taskmanager/src/processmodel.cpp:445
 #, kde-format
 msgctxt "@item what runs Windows programs, shown in place of its own processes"
 msgid "Windows programs support"
-msgstr ""
+msgstr "Windows-programok támogatása"

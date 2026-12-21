@@ -9,658 +9,757 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:23 regedit/src/main.cpp:29
 #, kde-format
 msgid "Registry Editor"
-msgstr ""
+msgstr "Beállításszerkesztő"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:112
 #, kde-format
 msgctxt "@item the name a new value starts with"
 msgid "New value"
-msgstr ""
+msgstr "Új érték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:120
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import…"
-msgstr ""
+msgstr "Importálás…"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:121 regedit/src/Main.qml:438
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export…"
-msgstr ""
+msgstr "Exportálás…"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:123
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Exit"
-msgstr ""
+msgstr "Kilépés"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:126
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Text value"
-msgstr ""
+msgstr "Szöveges érték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:127
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Number value"
-msgstr ""
+msgstr "Számérték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:128
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Yes/No value"
-msgstr ""
+msgstr "Igen/Nem érték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:129
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "List value"
-msgstr ""
+msgstr "Listaérték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:132 regedit/src/Main.qml:424
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Modify…"
-msgstr ""
+msgstr "Módosítás…"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:132
 #, kde-format
 msgctxt "@item shortcut"
 msgid "Enter"
-msgstr ""
+msgstr "Enter"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:136 regedit/src/Main.qml:426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete"
-msgstr ""
+msgstr "Törlés"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:136
 #, kde-format
 msgctxt "@item shortcut"
 msgid "Del"
-msgstr ""
+msgstr "Del"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:137
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo"
-msgstr ""
+msgstr "Visszavonás"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:137
 #, kde-format
 msgctxt "@item shortcut"
 msgid "Ctrl+Z"
-msgstr ""
+msgstr "Ctrl+Z"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:139 regedit/src/Main.qml:440
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy key name"
-msgstr ""
+msgstr "Kulcsnév másolása"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Find…"
-msgstr ""
+msgstr "Keresés…"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:141
 #, kde-format
 msgctxt "@item shortcut"
 msgid "Ctrl+F"
-msgstr ""
+msgstr "Ctrl+F"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:142
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Find next"
-msgstr ""
+msgstr "Következő keresése"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:142
 #, kde-format
 msgctxt "@item shortcut"
 msgid "F3"
-msgstr ""
+msgstr "F3"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:145
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Address bar"
-msgstr ""
+msgstr "Címsor"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:146
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Refresh"
-msgstr ""
+msgstr "Frissítés"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:146
 #, kde-format
 msgctxt "@item shortcut"
 msgid "F5"
-msgstr ""
+msgstr "F5"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:159 regedit/src/Main.qml:439
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add to Favorites…"
-msgstr ""
+msgstr "Hozzáadás a Kedvencekhez…"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:160
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Favorite…"
-msgstr ""
+msgstr "Kedvenc eltávolítása…"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:169
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "About Registry Editor"
-msgstr ""
+msgstr "A Beállításszerkesztő névjegye"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:179
 #, kde-format
 msgid "Finished searching through the registry."
-msgstr ""
+msgstr "A beállításjegyzék átkeresése befejeződött."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:197
 #, kde-format
 msgctxt "@title:menu"
 msgid "File"
-msgstr ""
+msgstr "Fájl"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:198
 #, kde-format
 msgctxt "@title:menu"
 msgid "Edit"
-msgstr ""
+msgstr "Szerkesztés"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:199
 #, kde-format
 msgctxt "@title:menu"
 msgid "View"
-msgstr ""
+msgstr "Nézet"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:200
 #, kde-format
 msgctxt "@title:menu"
 msgid "Favorites"
-msgstr ""
+msgstr "Kedvencek"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:201
 #, kde-format
 msgctxt "@title:menu"
 msgid "Help"
-msgstr ""
+msgstr "Súgó"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:215
 #, kde-format
 msgctxt "@label"
 msgid "Address"
-msgstr ""
+msgstr "Cím"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:222
 #, kde-format
 msgid "There is no key named %1."
-msgstr ""
+msgstr "Nincs %1 nevű kulcs."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:303
 #, kde-format
 msgctxt "@title:column"
 msgid "Name"
-msgstr ""
+msgstr "Név"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:304
 #, kde-format
 msgctxt "@title:column"
 msgid "Type"
-msgstr ""
+msgstr "Típus"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:305
 #, kde-format
 msgctxt "@title:column"
 msgid "Data"
-msgstr ""
+msgstr "Adat"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:383
 #, kde-format
 msgid "This key has no values. Right-click to add one."
-msgstr ""
+msgstr "Ennek a kulcsnak nincsenek értékei. Kattintson a jobb gombbal a hozzáadáshoz."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:384
 #, kde-format
 msgid "This key has no values of its own. Open it to see what is inside."
-msgstr ""
+msgstr "Ennek a kulcsnak nincsenek saját értékei. Nyissa meg, hogy lássa, mi van benne."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:410
 #, kde-format
 msgid "Waiting for the password…"
-msgstr ""
+msgstr "Várakozás a jelszóra…"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:412
 #, kde-format
 msgid "Changes here apply to everyone on this PC and need root access."
-msgstr ""
+msgstr "Az itteni módosítások a számítógép minden felhasználójára érvényesek, és root hozzáférést igényelnek."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:413
 #, kde-format
 msgid "These values are read only."
-msgstr ""
+msgstr "Ezek az értékek csak olvashatók."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:414
 #, kde-format
-msgid ""
-"A copy of each file is kept before it is changed. Ctrl+Z takes a change back."
-msgstr ""
+msgid "A copy of each file is kept before it is changed. Ctrl+Z takes a change back."
+msgstr "Módosítás előtt minden fájlról másolat készül. A Ctrl+Z visszavonja a módosítást."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:427
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy data"
-msgstr ""
+msgstr "Adat másolása"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:451
 #, kde-format
 msgctxt "@title:window"
 msgid "Value"
-msgstr ""
+msgstr "Érték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:451
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit value"
-msgstr ""
+msgstr "Érték szerkesztése"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:454
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
-msgstr ""
+msgstr "Bezárás"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:454 regedit/src/Sheet.qml:16
 #, kde-format
 msgctxt "@action:button"
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:457 regedit/src/Main.qml:488
 #, kde-format
 msgctxt "@label"
 msgid "Value name"
-msgstr ""
+msgstr "Érték neve"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:459 regedit/src/Main.qml:490
 #, kde-format
 msgctxt "@label"
 msgid "Value data"
-msgstr ""
+msgstr "Érték adata"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:470
 #, kde-format
-msgid ""
-"This value is locked for everyone on this PC, or the file cannot be changed "
-"here."
-msgstr ""
+msgid "This value is locked for everyone on this PC, or the file cannot be changed here."
+msgstr "Ez az érték a számítógép minden felhasználója számára zárolva van, vagy a fájl itt nem módosítható."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:479
 #, kde-format
 msgctxt "@title:window"
 msgid "New number value"
-msgstr ""
+msgstr "Új számérték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:480
 #, kde-format
 msgctxt "@title:window"
 msgid "New Yes/No value"
-msgstr ""
+msgstr "Új Igen/Nem érték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:481
 #, kde-format
 msgctxt "@title:window"
 msgid "New list value"
-msgstr ""
+msgstr "Új listaérték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:482
 #, kde-format
 msgctxt "@title:window"
 msgid "New text value"
-msgstr ""
+msgstr "Új szöveges érték"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:496 regedit/src/registry.cpp:616
 #, kde-format
 msgid "Type true or false."
-msgstr ""
+msgstr "Írja be: true vagy false."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:496
 #, kde-format
 msgid "Write the list as ['one', 'two']."
-msgstr ""
+msgstr "A listát így írja: ['egy', 'kettő']."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:504
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete this value?"
-msgstr ""
+msgstr "Törli ezt az értéket?"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:505
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
-msgstr ""
+msgstr "Törlés"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:513
 #, kde-format
-msgid ""
-"%1 goes back to its default value in the apps that read it. Ctrl+Z puts it "
-"back."
-msgstr ""
+msgid "%1 goes back to its default value in the apps that read it. Ctrl+Z puts it back."
+msgstr "%1 visszaáll az alapértelmezett értékére az azt olvasó alkalmazásokban. A Ctrl+Z visszahozza."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:521
 #, kde-format
 msgctxt "@title:window"
 msgid "Find"
-msgstr ""
+msgstr "Keresés"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:522
 #, kde-format
 msgctxt "@action:button"
 msgid "Find next"
-msgstr ""
+msgstr "Következő keresése"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:526
 #, kde-format
 msgctxt "@label"
 msgid "Find what"
-msgstr ""
+msgstr "Keresett szöveg"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:528
 #, kde-format
 msgctxt "@label"
 msgid "Look at"
-msgstr ""
+msgstr "Keresés helye"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:529
 #, kde-format
 msgctxt "@option:check"
 msgid "Keys"
-msgstr ""
+msgstr "Kulcsok"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:530
 #, kde-format
 msgctxt "@option:check"
 msgid "Values"
-msgstr ""
+msgstr "Értékek"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:531
 #, kde-format
 msgctxt "@option:check"
 msgid "Data"
-msgstr ""
+msgstr "Adatok"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:532
 #, kde-format
 msgctxt "@option:check"
 msgid "Match whole string only"
-msgstr ""
+msgstr "Csak teljes karakterlánc egyezése"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:537
 #, kde-format
 msgctxt "@title:window"
 msgid "Add to Favorites"
-msgstr ""
+msgstr "Hozzáadás a Kedvencekhez"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:540
 #, kde-format
 msgctxt "@label"
 msgid "Favorite name"
-msgstr ""
+msgstr "Kedvenc neve"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:546
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Favorite"
-msgstr ""
+msgstr "Kedvenc eltávolítása"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:547
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr ""
+msgstr "Eltávolítás"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:566
 #, kde-format
 msgctxt "@title:window"
 msgid "Import into the registry?"
-msgstr ""
+msgstr "Importálja a beállításjegyzékbe?"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:567
 #, kde-format
 msgctxt "@action:button"
 msgid "Import"
-msgstr ""
+msgstr "Importálás"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:573
 #, kde-format
 msgid "Nothing in this file can be imported here."
-msgstr ""
+msgstr "Ebből a fájlból itt semmi nem importálható."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:574
 #, kde-format
 msgid "One value will be changed. A copy of each file is kept first."
 msgid_plural "%1 values will be changed. A copy of each file is kept first."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Egy érték módosul. Előtte minden fájlról másolat készül."
+msgstr[1] "%1 érték módosul. Előtte minden fájlról másolat készül."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:583
 #, kde-format
 msgid "One value is skipped: its key is not here, or cannot be changed."
-msgid_plural ""
-"%1 values are skipped: their key is not here, or cannot be changed."
-msgstr[0] ""
-msgstr[1] ""
+msgid_plural "%1 values are skipped: their key is not here, or cannot be changed."
+msgstr[0] "Egy érték kimarad: a kulcsa nincs itt, vagy nem módosítható."
+msgstr[1] "%1 érték kimarad: a kulcsuk nincs itt, vagy nem módosítható."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:592
 #, kde-format
 msgctxt "@title:window"
 msgid "Registry Editor"
-msgstr ""
+msgstr "Beállításszerkesztő"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:597
 #, kde-format
 msgid "Version %1"
-msgstr ""
+msgstr "%1 verzió"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:604
 #, kde-format
-msgid ""
-"Shows the settings of your apps and of the system as one tree, and changes "
-"them the careful way: only the value's line changes, a copy of the file is "
-"kept first, and Ctrl+Z takes a change back."
-msgstr ""
+msgid "Shows the settings of your apps and of the system as one tree, and changes them the careful way: only the value's line changes, a copy of the file is kept first, and Ctrl+Z takes a change back."
+msgstr "Az alkalmazások és a rendszer beállításait egyetlen faként jeleníti meg, és körültekintően módosítja őket: csak az érték sora változik, előtte másolat készül a fájlról, a Ctrl+Z pedig visszavonja a módosítást."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:612
 #, kde-format
 msgctxt "@title:window"
 msgid "Export registry file"
-msgstr ""
+msgstr "Beállításjegyzék-fájl exportálása"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:615 regedit/src/Main.qml:624
 #, kde-format
 msgctxt "@item file type"
 msgid "Registry files (*.rayereg)"
-msgstr ""
+msgstr "Beállításjegyzék-fájlok (*.rayereg)"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Main.qml:622
 #, kde-format
 msgctxt "@title:window"
 msgid "Import registry file"
-msgstr ""
+msgstr "Beállításjegyzék-fájl importálása"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/Sheet.qml:80
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr ""
+msgstr "Mégse"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/ValueRow.qml:31 regedit/src/ValueRow.qml:40
 #, kde-format
 msgctxt "@item value type"
 msgid "Number"
-msgstr ""
+msgstr "Szám"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/ValueRow.qml:32 regedit/src/ValueRow.qml:38
 #, kde-format
 msgctxt "@item value type"
 msgid "Yes/No"
-msgstr ""
+msgstr "Igen/Nem"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/ValueRow.qml:33
 #, kde-format
 msgctxt "@item value type"
 msgid "List"
-msgstr ""
+msgstr "Lista"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/ValueRow.qml:34 regedit/src/ValueRow.qml:37
 #: regedit/src/ValueRow.qml:46
 #, kde-format
 msgctxt "@item value type"
 msgid "Text"
-msgstr ""
+msgstr "Szöveg"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/ValueRow.qml:41
 #, kde-format
 msgctxt "@item value type"
 msgid "Decimal number"
-msgstr ""
+msgstr "Tizedes tört"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/ValueRow.qml:42
 #, kde-format
 msgctxt "@item value type"
 msgid "List of text"
-msgstr ""
+msgstr "Szöveglista"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/ValueRow.qml:44
 #, kde-format
 msgctxt "@item value type, %1 is a GVariant type such as (ii)"
 msgid "Value (%1)"
-msgstr ""
+msgstr "Érték (%1)"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:148
 #, kde-format
 msgctxt "@item the top of the registry tree"
 msgid "Computer"
-msgstr ""
+msgstr "Számítógép"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:550
 #, kde-format
-msgid ""
-"Read only: this file comes with the %1 package, and an edit here would stop "
-"updates from changing it."
-msgstr ""
+msgid "Read only: this file comes with the %1 package, and an edit here would stop updates from changing it."
+msgstr "Csak olvasható: ez a fájl a(z) %1 csomaggal érkezik, és az itteni módosítás megakadályozná, hogy a frissítések megváltoztassák."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:610
 #, kde-format
 msgid "This value must be of the type %1."
-msgstr ""
+msgstr "Az értéknek %1 típusúnak kell lennie."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:613
 #, kde-format
 msgid "Type a whole number."
-msgstr ""
+msgstr "Írjon be egy egész számot."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:616
 #, kde-format
 msgid "Type yes or no."
-msgstr ""
+msgstr "Írja be: yes vagy no."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:620
 #, kde-format
 msgid "This value must stay on one line."
-msgstr ""
+msgstr "Az értéknek egy sorban kell maradnia."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:657
 #, kde-format
 msgid "There is already a value named %1."
-msgstr ""
+msgstr "Már van %1 nevű érték."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:665
 #, kde-format
 msgid "Open a folder first, then add the value there."
-msgstr ""
+msgstr "Először nyisson meg egy mappát, és ott adja hozzá az értéket."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:671
 #, kde-format
 msgid "This is not a valid value: %1"
-msgstr ""
+msgstr "Ez nem érvényes érték: %1"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:701 regedit/src/registry.cpp:1061
 #, kde-format
 msgid "The key %1 is no longer there."
-msgstr ""
+msgstr "A(z) %1 kulcs már nincs meg."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:763
 #, kde-format
 msgid "%1 could not be changed."
-msgstr ""
+msgstr "A(z) %1 módosítása nem sikerült."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:784
 #, kde-format
 msgid "The change was not allowed."
-msgstr ""
+msgstr "A módosítás nem volt engedélyezve."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:786
 #, kde-format
-msgid ""
-"%1 can't be changed in Registry Editor: a program running as root would load "
-"what it names."
-msgstr ""
+msgid "%1 can't be changed in Registry Editor: a program running as root would load what it names."
+msgstr "A(z) %1 nem módosítható a Beállításszerkesztőben: egy rootként futó program betöltené, amit megnevez."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:788
 #, kde-format
 msgid "This file comes with a package and is read only here."
-msgstr ""
+msgstr "Ez a fájl egy csomag része, és itt csak olvasható."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:790
 #, kde-format
 msgid "This file can't be changed in Registry Editor."
-msgstr ""
+msgstr "Ez a fájl nem módosítható a Beállításszerkesztőben."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:815
 #, kde-format
 msgid "The value could not be changed."
-msgstr ""
+msgstr "Az értéket nem sikerült módosítani."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:918
 #, kde-format
 msgid "The file could not be saved: %1"
-msgstr ""
+msgstr "A fájlt nem sikerült menteni: %1"
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:922
 #, kde-format
 msgid "Exported one key."
 msgid_plural "Exported %1 keys."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Egy kulcs exportálva."
+msgstr[1] "%1 kulcs exportálva."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:932
 #, kde-format
 msgid "The file could not be opened."
-msgstr ""
+msgstr "A fájlt nem sikerült megnyitni."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:939
 #, kde-format
 msgid "This is not a file the Registry Editor made (line %1)."
-msgstr ""
+msgstr "Ezt a fájlt nem a Beállításszerkesztő készítette (%1. sor)."
 
+# Machine translation (2026-12), please review.
 #: regedit/src/registry.cpp:1003
 #, kde-format
 msgid "Imported one value."
 msgid_plural "Imported %1 values."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Egy érték importálva."
+msgstr[1] "%1 érték importálva."

@@ -1,0 +1,133 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: picker\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Machine translation (2026-12), please review.
+msgctxt "@title:window"
+msgid "Share your screen"
+msgstr "Képernyő megosztása"
+
+# Machine translation (2026-12), please review.
+msgctxt "@title %1 is the name of an app"
+msgid "%1 wants to share your screen"
+msgstr "A(z) %1 meg szeretné osztani a képernyőjét"
+
+# Machine translation (2026-12), please review.
+msgctxt "@title %1 is the name of an app"
+msgid "%1 wants to share a window"
+msgstr "A(z) %1 meg szeretne osztani egy ablakot"
+
+# Machine translation (2026-12), please review.
+msgctxt "@title %1 is the name of an app"
+msgid "%1 wants to share a new virtual screen"
+msgstr "A(z) %1 meg szeretne osztani egy új virtuális képernyőt"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info"
+msgid "Choose what you want to share."
+msgstr "Válassza ki, mit szeretne megosztani."
+
+# Machine translation (2026-12), please review.
+msgctxt "@info"
+msgid "You can choose more than one."
+msgstr "Többet is választhat."
+
+# Machine translation (2026-12), please review.
+msgctxt "@title:tab share a whole screen"
+msgid "Entire screen"
+msgstr "Teljes képernyő"
+
+# Machine translation (2026-12), please review.
+msgctxt "@title:tab share one window"
+msgid "Window"
+msgstr "Ablak"
+
+# Machine translation (2026-12), please review.
+msgctxt "@title:tab share a part of the screen"
+msgid "Area"
+msgstr "Terület"
+
+# Machine translation (2026-12), please review.
+msgctxt "@label %1 is the screen number, %2 × %3 its size in pixels"
+msgid "Screen %1 · %2 × %3"
+msgstr "%1. képernyő · %2 × %3"
+
+# Machine translation (2026-12), please review.
+msgctxt "@label %1 is the screen number"
+msgid "Screen %1"
+msgstr "%1. képernyő"
+
+# Machine translation (2026-12), please review.
+msgctxt "@label a window without a title"
+msgid "Untitled window"
+msgstr "Névtelen ablak"
+
+# Machine translation (2026-12), please review.
+msgctxt "@label share every screen at once"
+msgid "All screens"
+msgstr "Az összes képernyő"
+
+# Machine translation (2026-12), please review.
+msgctxt "@label"
+msgid "New virtual screen"
+msgstr "Új virtuális képernyő"
+
+# Machine translation (2026-12), please review.
+msgctxt "@label share a part of the screen"
+msgid "Select an area"
+msgstr "Terület kijelölése"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info"
+msgid "Everything on all your screens"
+msgstr "Minden, ami az összes képernyőn látható"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info"
+msgid "An extra screen, just for sharing"
+msgstr "Egy külön képernyő csak a megosztáshoz"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info"
+msgid "After Share, drag over the part of your screens to share."
+msgstr "A Megosztás után húzással jelölje ki a megosztandó képernyőrészt."
+
+# Machine translation (2026-12), please review.
+msgctxt "@info"
+msgid "No windows to share"
+msgstr "Nincs megosztható ablak"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info"
+msgid "Nothing to share here"
+msgstr "Itt nincs mit megosztani"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info"
+msgid "Open the window you want to share and it shows up here."
+msgstr "Nyissa meg a megosztani kívánt ablakot, és megjelenik itt."
+
+# Machine translation (2026-12), please review.
+msgctxt "@option:check"
+msgid "Share the pointer"
+msgstr "Mutató megosztása"
+
+# Machine translation (2026-12), please review.
+msgctxt "@option:check %1 is the name of an app"
+msgid "Remember this choice for %1"
+msgstr "A választás megjegyzése ennél: %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@action:button"
+msgid "Share"
+msgstr "Megosztás"
+
+# Machine translation (2026-12), please review.
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Mégse"

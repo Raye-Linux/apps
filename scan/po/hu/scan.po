@@ -9,274 +9,320 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+# Machine translation (2026-12), please review.
 #: scan/src/main.cpp:29 scan/src/qml/Main.qml:22
 #, kde-format
 msgid "Scan"
-msgstr ""
+msgstr "Beolvasás"
 
+# Machine translation (2026-12), please review.
 #: scan/src/main.cpp:35
 #, kde-format
 msgid "Scan with this scanner"
-msgstr ""
+msgstr "Beolvasás ezzel a szkennerrel"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:41
 #, kde-format
 msgid "Save the scan"
-msgstr ""
+msgstr "Beolvasott kép mentése"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:43
 #, kde-format
 msgid "PDF document (*.pdf)"
-msgstr ""
+msgstr "PDF-dokumentum (*.pdf)"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:43
 #, kde-format
 msgid "JPEG picture (*.jpg)"
-msgstr ""
+msgstr "JPEG-kép (*.jpg)"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:43
 #, kde-format
 msgid "PNG picture (*.png)"
-msgstr ""
+msgstr "PNG-kép (*.png)"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:63 scan/src/qml/Main.qml:83
 #, kde-format
 msgctxt "@label"
 msgid "Scanner"
-msgstr ""
+msgstr "Szkenner"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:74
 #, kde-format
 msgid "Looking for scanners…"
-msgstr ""
+msgstr "Szkennerek keresése…"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:75 scan/src/qml/Main.qml:197
 #, kde-format
 msgid "No scanner found"
-msgstr ""
+msgstr "Nem található szkenner"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:88
 #, kde-format
 msgctxt "@action:button"
 msgid "Look for scanners"
-msgstr ""
+msgstr "Szkennerek keresése"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:95 scan/src/qml/Main.qml:104
 #, kde-format
 msgctxt "@label"
 msgid "Color"
-msgstr ""
+msgstr "Szín"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:101
 #, kde-format
 msgid "Color"
-msgstr ""
+msgstr "Színes"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:101
 #, kde-format
 msgid "Grayscale"
-msgstr ""
+msgstr "Szürkeárnyalatos"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:109 scan/src/qml/Main.qml:118
 #, kde-format
 msgctxt "@label"
 msgid "Resolution"
-msgstr ""
+msgstr "Felbontás"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:115
 #, kde-format
 msgid "%1 dpi"
-msgstr ""
+msgstr "%1 dpi"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:123 scan/src/qml/Main.qml:132
 #, kde-format
 msgctxt "@label"
 msgid "Save as"
-msgstr ""
+msgstr "Mentés másként"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:129
 #, kde-format
 msgid "PDF"
-msgstr ""
+msgstr "PDF"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:129
 #, kde-format
 msgid "JPEG"
-msgstr ""
+msgstr "JPEG"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:129
 #, kde-format
 msgid "PNG"
-msgstr ""
+msgstr "PNG"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:140
 #, kde-format
 msgctxt "@action:button"
 msgid "Preview"
-msgstr ""
+msgstr "Előnézet"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:146
 #, kde-format
 msgctxt "@action:button"
 msgid "Scan another page"
-msgstr ""
+msgstr "Másik lap beolvasása"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:147
 #, kde-format
 msgctxt "@action:button"
 msgid "Scan"
-msgstr ""
+msgstr "Beolvasás"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:155
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr ""
+msgstr "Mégse"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:189
 #, kde-format
 msgid "The scanned picture"
-msgstr ""
+msgstr "A beolvasott kép"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:197
 #, kde-format
 msgid "Ready to scan"
-msgstr ""
+msgstr "Készen áll a beolvasásra"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:207
 #, kde-format
-msgid ""
-"Turn your scanner on and connect it to your network or to a USB port, then "
-"look again."
-msgstr ""
+msgid "Turn your scanner on and connect it to your network or to a USB port, then look again."
+msgstr "Kapcsolja be a szkennert, csatlakoztassa a hálózathoz vagy egy USB-porthoz, majd keressen újra."
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:208
 #, kde-format
 msgid "Put your page in the scanner, then press Preview or Scan."
-msgstr ""
+msgstr "Tegye a lapot a szkennerbe, majd nyomja meg az Előnézet vagy a Beolvasás gombot."
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:280
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove this page"
-msgstr ""
+msgstr "Lap eltávolítása"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:287
 #, kde-format
 msgctxt "@action:button"
 msgid "Save…"
-msgstr ""
+msgstr "Mentés…"
 
+# Machine translation (2026-12), please review.
 #: scan/src/qml/Main.qml:296
 #, kde-format
 msgctxt "@action:button"
 msgid "Start over"
-msgstr ""
+msgstr "Újrakezdés"
 
+# Machine translation (2026-12), please review.
 #: scan/src/scancontroller.cpp:187
 #, kde-format
 msgctxt "@info"
 msgid "No scanner found. Turn it on, then look again."
-msgstr ""
+msgstr "Nem található szkenner. Kapcsolja be, majd keressen újra."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scancontroller.cpp:193
 #, kde-format
 msgctxt "@info"
 msgid "Previewing…"
-msgstr ""
+msgstr "Előnézet készítése…"
 
+# Machine translation (2026-12), please review.
 #: scan/src/scancontroller.cpp:193
 #, kde-format
 msgctxt "@info"
 msgid "Scanning…"
-msgstr ""
+msgstr "Beolvasás…"
 
+# Machine translation (2026-12), please review.
 #: scan/src/scancontroller.cpp:199 scan/src/scanlogic.cpp:109
 #, kde-format
 msgctxt "@info"
 msgid "The scan was canceled."
-msgstr ""
+msgstr "A beolvasás megszakítva."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scancontroller.cpp:206
 #, kde-format
 msgctxt "@info"
 msgid "The scanner sent nothing readable. Try again."
-msgstr ""
+msgstr "A szkenner nem küldött olvasható adatot. Próbálja újra."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scancontroller.cpp:222
 #, kde-format
 msgctxt "@info"
 msgid "The page could not be kept. Is the disk full?"
-msgstr ""
+msgstr "A lapot nem sikerült megtartani. Megtelt a lemez?"
 
+# Machine translation (2026-12), please review.
 #: scan/src/scancontroller.cpp:253
 #, kde-format
 msgctxt "@info"
 msgid "Pick a folder on this computer."
-msgstr ""
+msgstr "Válasszon egy mappát ezen a számítógépen."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scancontroller.cpp:268
 #, kde-format
 msgctxt "@info %1 is a file name"
 msgid "Saved as %1."
-msgstr ""
+msgstr "Mentve: %1."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scandocument.cpp:95
 #, kde-format
 msgctxt "@info"
 msgid "A scanned page could not be read back."
-msgstr ""
+msgstr "Egy beolvasott lapot nem sikerült visszaolvasni."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scandocument.cpp:104 scan/src/scandocument.cpp:132
 #, kde-format
 msgctxt "@info"
 msgid "The PDF could not be written."
-msgstr ""
+msgstr "A PDF-fájlt nem sikerült megírni."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scandocument.cpp:121
 #, kde-format
 msgctxt "@info"
 msgid "There is nothing to save yet. Scan a page first."
-msgstr ""
+msgstr "Még nincs mit menteni. Először olvasson be egy lapot."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scandocument.cpp:138 scan/src/scandocument.cpp:152
 #, kde-format
 msgctxt "@info"
 msgid "The file could not be saved there."
-msgstr ""
+msgstr "A fájlt oda nem sikerült menteni."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scanlogic.cpp:105
 #, kde-format
 msgctxt "@info"
 msgid "The scanner is busy. Try again in a moment."
-msgstr ""
+msgstr "A szkenner foglalt. Próbálja újra kis idő múlva."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scanlogic.cpp:107
 #, kde-format
 msgctxt "@info"
 msgid "Put a page in the scanner, then try again."
-msgstr ""
+msgstr "Tegyen egy lapot a szkennerbe, majd próbálja újra."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scanlogic.cpp:111
 #, kde-format
 msgctxt "@info"
 msgid "The scanner didn't accept those settings. Try another resolution."
-msgstr ""
+msgstr "A szkenner nem fogadta el ezeket a beállításokat. Próbáljon másik felbontást."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scanlogic.cpp:114
 #, kde-format
 msgctxt "@info"
 msgid "The scanner stopped answering. Check that it is on and connected."
-msgstr ""
+msgstr "A szkenner nem válaszol. Ellenőrizze, hogy be van-e kapcsolva és csatlakoztatva van-e."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scanlogic.cpp:116
 #, kde-format
 msgctxt "@info"
 msgid "No scanner found."
-msgstr ""
+msgstr "Nem található szkenner."
 
+# Machine translation (2026-12), please review.
 #: scan/src/scanlogic.cpp:117
 #, kde-format
 msgctxt "@info"
 msgid "The scan didn't work."
-msgstr ""
+msgstr "A beolvasás nem sikerült."
