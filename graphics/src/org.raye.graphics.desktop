@@ -2,24 +2,67 @@
 Type=Application
 Name=Graphics Card
 Name[fr]=Carte graphique
+# Machine translation (2026-12), please review.
+Name[de]=Grafikkarte
+Name[es]=Tarjeta gráfica
+Name[hu]=Grafikus kártya
+Name[it]=Scheda grafica
+Name[pt_BR]=Placa de vídeo
+Name[ru]=Видеокарта
+Name[uk]=Відеокарта
 GenericName=Graphics card settings
 GenericName[fr]=Paramètres de la carte graphique
+GenericName[de]=Grafikkarteneinstellungen
+GenericName[es]=Configuración de la tarjeta gráfica
+GenericName[hu]=A grafikus kártya beállításai
+GenericName[it]=Impostazioni della scheda grafica
+GenericName[pt_BR]=Configurações da placa de vídeo
+GenericName[ru]=Параметры видеокарты
+GenericName[uk]=Параметри відеокарти
 Comment=Watch your graphics card and set its performance, power limit and fan
 Comment[fr]=Surveiller la carte graphique et régler ses performances, sa puissance et son ventilateur
+Comment[de]=Grafikkarte überwachen und Leistung, Leistungsgrenze und Lüfter einstellen
+Comment[es]=Vigila tu tarjeta gráfica y ajusta su rendimiento, límite de potencia y ventilador
+Comment[hu]=Figyelje a grafikus kártyát, és állítsa be a teljesítményét, a teljesítménykorlátot és a ventilátort
+Comment[it]=Tieni d'occhio la scheda grafica e regola prestazioni, limite di potenza e ventola
+Comment[pt_BR]=Acompanhe sua placa de vídeo e ajuste o desempenho, o limite de energia e a ventoinha
+Comment[ru]=Следите за видеокартой и настраивайте её производительность, лимит мощности и вентилятор
+Comment[uk]=Стежте за відеокартою та налаштовуйте її швидкодію, ліміт потужності й вентилятор
 Exec=raye-graphics
 Icon=org.raye.graphics
 Categories=Settings;HardwareSettings;Qt;
 Keywords=gpu;graphics;video card;amd;radeon;adrenalin;nvidia;fan;fan curve;overclock;power limit;temperature;
 Keywords[fr]=gpu;carte graphique;carte vidéo;amd;radeon;adrenalin;nvidia;ventilateur;courbe;puissance;température;
+Keywords[de]=Grafik;Grafikkarte;Lüfter;Lüfterkurve;Übertakten;Leistungsgrenze;Temperatur;gpu;graphics;video card;amd;radeon;adrenalin;nvidia;fan;fan curve;overclock;power limit;temperature;
+Keywords[es]=gráficos;tarjeta gráfica;ventilador;curva del ventilador;límite de potencia;temperatura;gpu;graphics;video card;amd;radeon;adrenalin;nvidia;fan;fan curve;overclock;power limit;temperature;
+Keywords[hu]=grafika;grafikus kártya;videokártya;ventilátor;ventilátorgörbe;túlhajtás;teljesítménykorlát;hőmérséklet;gpu;graphics;video card;amd;radeon;adrenalin;nvidia;fan;fan curve;overclock;power limit;temperature;
+Keywords[it]=grafica;scheda grafica;scheda video;ventola;curva della ventola;limite di potenza;temperatura;gpu;graphics;video card;amd;radeon;adrenalin;nvidia;fan;fan curve;overclock;power limit;temperature;
+Keywords[pt_BR]=gráficos;placa de vídeo;ventoinha;curva da ventoinha;limite de energia;temperatura;gpu;graphics;video card;amd;radeon;adrenalin;nvidia;fan;fan curve;overclock;power limit;temperature;
+Keywords[ru]=графика;видеокарта;вентилятор;кривая вентилятора;разгон;лимит мощности;температура;gpu;graphics;video card;amd;radeon;adrenalin;nvidia;fan;fan curve;overclock;power limit;temperature;
+Keywords[uk]=графіка;відеокарта;вентилятор;крива вентилятора;розгін;ліміт потужності;температура;gpu;graphics;video card;amd;radeon;adrenalin;nvidia;fan;fan curve;overclock;power limit;temperature;
 StartupNotify=true
 Actions=performance;fan;
 
 [Desktop Action performance]
 Name=Performance
 Name[fr]=Performances
+Name[de]=Leistung
+Name[es]=Rendimiento
+Name[hu]=Teljesítmény
+Name[it]=Prestazioni
+Name[pt_BR]=Desempenho
+Name[ru]=Производительность
+Name[uk]=Швидкодія
 Exec=raye-graphics --performance
 
 [Desktop Action fan]
 Name=Fan
 Name[fr]=Ventilateur
+Name[de]=Lüfter
+Name[es]=Ventilador
+Name[hu]=Ventilátor
+Name[it]=Ventola
+Name[pt_BR]=Ventoinha
+Name[ru]=Вентилятор
+Name[uk]=Вентилятор
 Exec=raye-graphics --fan

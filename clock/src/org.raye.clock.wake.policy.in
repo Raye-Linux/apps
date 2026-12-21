@@ -2,6 +2,7 @@
 <!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
  "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
 <policyconfig>
+  <!-- Machine translation (2026-12), please review. -->
   <vendor>Raye Linux</vendor>
   <vendor_url>https://rayelinux.com</vendor_url>
   <!-- no password: setting when the PC wakes for an alarm is harmless, the
@@ -14,12 +15,18 @@
     <description xml:lang="de">Computer für einen Wecker aufwecken</description>
     <description xml:lang="pt_BR">Despertar o computador para um alarme</description>
     <description xml:lang="it">Riattiva il computer per una sveglia</description>
+    <description xml:lang="hu">A számítógép felébresztése ébresztőhöz</description>
+    <description xml:lang="ru">Пробуждать компьютер для будильника</description>
+    <description xml:lang="uk">Пробуджувати комп’ютер для будильника</description>
     <message>Clock wants to wake your PC from sleep for an alarm</message>
     <message xml:lang="fr">Horloge veut sortir votre PC de la veille pour une alarme</message>
     <message xml:lang="es">Reloj quiere activar el PC desde la suspensión para una alarma</message>
     <message xml:lang="de">Die Uhr möchte den PC für einen Wecker aus dem Energiesparmodus aufwecken</message>
     <message xml:lang="pt_BR">O Relógio quer despertar o PC da suspensão para um alarme</message>
     <message xml:lang="it">Orologio vuole riattivare il PC dalla sospensione per una sveglia</message>
+    <message xml:lang="hu">Az Óra fel szeretné ébreszteni a gépet alvó állapotból egy ébresztőhöz</message>
+    <message xml:lang="ru">Часы хотят выводить компьютер из спящего режима для будильника</message>
+    <message xml:lang="uk">Годинник хоче виводити комп’ютер зі сну для будильника</message>
     <icon_name>org.raye.clock</icon_name>
     <defaults>
       <allow_any>yes</allow_any>

@@ -2,24 +2,67 @@
 Type=Application
 Name=Clock
 Name[fr]=Horloge
+# Machine translation (2026-12), please review.
+Name[de]=Uhr
+Name[es]=Reloj
+Name[hu]=Óra
+Name[it]=Orologio
+Name[pt_BR]=Relógio
+Name[ru]=Часы
+Name[uk]=Годинник
 GenericName=Alarms and clock
 GenericName[fr]=Alarmes et horloge
+GenericName[de]=Wecker und Uhr
+GenericName[es]=Alarmas y reloj
+GenericName[hu]=Ébresztők és óra
+GenericName[it]=Sveglie e orologio
+GenericName[pt_BR]=Alarmes e relógio
+GenericName[ru]=Будильники и часы
+GenericName[uk]=Будильники й годинник
 Comment=Alarms, timers, a stopwatch and the time around the world
 Comment[fr]=Alarmes, minuteurs, chronomètre et l'heure dans le monde
+Comment[de]=Wecker, Timer, Stoppuhr und die Zeit rund um die Welt
+Comment[es]=Alarmas, temporizadores, cronómetro y la hora en todo el mundo
+Comment[hu]=Ébresztők, időzítők, stopper és a világ órái
+Comment[it]=Sveglie, timer, cronometro e l'ora nel mondo
+Comment[pt_BR]=Alarmes, temporizadores, cronômetro e a hora no mundo todo
+Comment[ru]=Будильники, таймеры, секундомер и время по всему миру
+Comment[uk]=Будильники, таймери, секундомір і час у всьому світі
 Exec=raye-clock
 Icon=org.raye.clock
 Categories=Utility;Clock;Qt;
 Keywords=clock;alarm;timer;stopwatch;world clock;time zone;snooze;wake up;
 Keywords[fr]=horloge;alarme;réveil;minuteur;chronomètre;fuseau horaire;heure;
+Keywords[de]=Uhr;Wecker;Alarm;Timer;Stoppuhr;Weltzeituhr;Zeitzone;Schlummern;aufwachen;clock;alarm;timer;stopwatch;world clock;time zone;snooze;wake up;
+Keywords[es]=reloj;alarma;despertador;temporizador;cronómetro;hora mundial;zona horaria;clock;alarm;timer;stopwatch;world clock;time zone;snooze;wake up;
+Keywords[hu]=óra;ébresztő;időzítő;stopper;világóra;időzóna;szundi;ébresztés;clock;alarm;timer;stopwatch;world clock;time zone;snooze;wake up;
+Keywords[it]=orologio;sveglia;allarme;timer;cronometro;ora mondiale;fuso orario;posticipa;clock;alarm;stopwatch;world clock;time zone;snooze;wake up;
+Keywords[pt_BR]=relógio;alarme;despertador;temporizador;cronômetro;relógio mundial;fuso horário;soneca;clock;alarm;timer;stopwatch;world clock;time zone;snooze;wake up;
+Keywords[ru]=часы;будильник;таймер;секундомер;мировое время;часовой пояс;clock;alarm;timer;stopwatch;world clock;time zone;snooze;wake up;
+Keywords[uk]=годинник;будильник;таймер;секундомір;світовий час;часовий пояс;clock;alarm;timer;stopwatch;world clock;time zone;snooze;wake up;
 StartupNotify=true
 Actions=alarms;timers;
 
 [Desktop Action alarms]
 Name=Alarms
 Name[fr]=Alarmes
+Name[de]=Wecker
+Name[es]=Alarmas
+Name[hu]=Ébresztők
+Name[it]=Sveglie
+Name[pt_BR]=Alarmes
+Name[ru]=Будильники
+Name[uk]=Будильники
 Exec=raye-clock --alarms
 
 [Desktop Action timers]
 Name=Timers
 Name[fr]=Minuteurs
+Name[de]=Timer
+Name[es]=Temporizadores
+Name[hu]=Időzítők
+Name[it]=Timer
+Name[pt_BR]=Temporizadores
+Name[ru]=Таймеры
+Name[uk]=Таймери
 Exec=raye-clock --timers
