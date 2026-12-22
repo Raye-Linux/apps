@@ -1,3 +1,11 @@
+raye-apps (1.1.0~dev1) resolute; urgency=medium
+
+  * First 4.0 build, for the Dev channel.
+  * App names and notices speak every language Raye offers.
+  * Text is no longer cut off in the smallest app windows.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Tue, 22 Dec 2026 13:00:00 +0000
+
 raye-apps (1.0.6) resolute; urgency=medium
 
   * Raye 2.5: Task Manager shows tabs along the top in the Windows 10 look,
