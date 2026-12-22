@@ -26,15 +26,25 @@ Item {
         // that is shut down never does
         InfoBar {
             objectName: "wakeNotice"
+            id: notice
             Layout.fillWidth: true
             Layout.rightMargin: Tokens.s8
             visible: !page.noticeClosed
-            title: page.clock && page.clock.canWake
+            readonly property string headline: page.clock && page.clock.canWake
                    ? i18nc("@info", "Alarms wake your PC from sleep.")
                    : i18nc("@info", "This PC can't wake from sleep for alarms.")
-            message: page.clock && page.clock.canWake
+            readonly property string body: page.clock && page.clock.canWake
                      ? i18nc("@info", "They do not ring when it is shut down. An alarm missed then shows as a notification when you sign in.")
                      : i18nc("@info", "Alarms only ring while it is on. An alarm missed while it slept shows as a notification when it wakes.")
+            // the sign, the close button and the margins
+            readonly property bool headlineFits: headlineSize.advanceWidth + Tokens.s5 * 2 + 72 <= width
+            TextMetrics {
+                id: headlineSize
+                font: Tokens.bodyStrong
+                text: notice.headline
+            }
+            title: headlineFits ? headline : ""
+            message: headlineFits ? body : headline + " " + body
             onCloseClicked: page.noticeClosed = true
         }
 

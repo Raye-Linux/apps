@@ -45,6 +45,9 @@ MicaWindow {
         { glyph: "details", text: i18nc("@title:tab", "Details") },
         { glyph: "services", text: i18nc("@title:tab", "Services") },
     ]
+    // the pane folds to its icons in a narrow window, as in Windows
+    readonly property bool wide: width >= 900
+    readonly property bool paneOpen: wide && prefs.navOpen
     readonly property int processesPage: 0
     readonly property int performancePage: 1
     readonly property int startupPage: 2
@@ -148,7 +151,7 @@ MicaWindow {
                 visible: !Tokens.windows10
                 Layout.fillHeight: true
                 Layout.fillWidth: false
-                Layout.preferredWidth: prefs.navOpen ? 252 : 48 + Tokens.s2
+                Layout.preferredWidth: root.paneOpen ? 252 : 48 + Tokens.s2
                 Layout.leftMargin: Tokens.s1
                 Layout.bottomMargin: Tokens.s3
                 spacing: Tokens.s1
@@ -161,7 +164,8 @@ MicaWindow {
                     Layout.preferredWidth: 40
                     glyph: "menu"
                     expanded: false
-                    text: prefs.navOpen ? i18nc("@action:button", "Close navigation") : i18nc("@action:button", "Open navigation")
+                    enabled: root.wide
+                    text: root.paneOpen ? i18nc("@action:button", "Close navigation") : i18nc("@action:button", "Open navigation")
                     onClicked: prefs.navOpen = !prefs.navOpen
                 }
 
@@ -174,7 +178,7 @@ MicaWindow {
                         Layout.rightMargin: Tokens.s2
                         glyph: modelData.glyph
                         text: modelData.text
-                        expanded: prefs.navOpen
+                        expanded: root.paneOpen
                         selected: root.page === index
                         onClicked: root.page = index
                     }
@@ -187,7 +191,7 @@ MicaWindow {
                     Layout.rightMargin: Tokens.s2
                     glyph: "settings"
                     text: i18nc("@title:tab", "Settings")
-                    expanded: prefs.navOpen
+                    expanded: root.paneOpen
                     selected: root.page === root.settingsPage
                     onClicked: root.page = root.settingsPage
                 }

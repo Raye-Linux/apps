@@ -60,32 +60,49 @@ Item {
         anchors.fill: parent
         spacing: Tokens.s3
 
-        RowLayout {
+        GridLayout {
+            id: commands
+            columns: heading.implicitWidth + columnSpacing + buttons.oneLine <= width ? 2 : 1
             Layout.fillWidth: true
-            spacing: Tokens.s2
+            columnSpacing: Tokens.s2
+            rowSpacing: Tokens.s2
 
             QQC2.Label {
+                id: heading
                 Layout.fillWidth: true
                 text: i18nc("@title the page of running programs", "Processes")
                 color: Tokens.textPrimary
                 font: Tokens.subtitle
             }
-            CommandButton {
-                glyph: "run"
-                text: i18nc("@action:button start a program by its command", "Run new task")
-                onClicked: page.runTaskRequested()
-            }
-            CommandButton {
-                glyph: "end"
-                enabled: page.currentPid > 0
-                text: i18nc("@action:button ask a process to close", "End task")
-                onClicked: page.endTask(false)
-            }
-            CommandButton {
-                glyph: "leaf"
-                enabled: page.currentPid > 0 && !page.currentIsEfficient
-                text: i18nc("@action:button put a process in the efficiency mode", "Efficiency mode")
-                onClicked: efficiencySheet.open()
+            Flow {
+                id: buttons
+                readonly property real oneLine: {
+                    let total = -spacing
+                    for (const button of children)
+                        total += button.implicitWidth + spacing
+                    return total
+                }
+                Layout.fillWidth: commands.columns === 1
+                Layout.preferredWidth: oneLine
+                spacing: Tokens.s2
+
+                CommandButton {
+                    glyph: "run"
+                    text: i18nc("@action:button start a program by its command", "Run new task")
+                    onClicked: page.runTaskRequested()
+                }
+                CommandButton {
+                    glyph: "end"
+                    enabled: page.currentPid > 0
+                    text: i18nc("@action:button ask a process to close", "End task")
+                    onClicked: page.endTask(false)
+                }
+                CommandButton {
+                    glyph: "leaf"
+                    enabled: page.currentPid > 0 && !page.currentIsEfficient
+                    text: i18nc("@action:button put a process in the efficiency mode", "Efficiency mode")
+                    onClicked: efficiencySheet.open()
+                }
             }
         }
 

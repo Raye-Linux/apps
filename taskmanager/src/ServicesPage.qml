@@ -24,7 +24,9 @@ Item {
 
     readonly property int pidWidth: 80
     readonly property int stateWidth: 112
-    readonly property int startupWidth: 160
+    // a narrow window leaves the description room for its heading
+    readonly property int startupWidth: Math.max(112, Math.min(160, width * 0.2))
+    readonly property int nameWidth: Math.max(140, Math.min(220, width * 0.25))
 
     ServicesModel {
         id: services
@@ -106,7 +108,7 @@ Item {
                     Layout.fillWidth: true
                     Layout.rightMargin: Tokens.s3
                     spacing: 0
-                    HeaderCell { Layout.preferredWidth: 220; alignRight: false; enabled: false; text: i18nc("@title:column", "Name") }
+                    HeaderCell { Layout.preferredWidth: page.nameWidth; alignRight: false; enabled: false; text: i18nc("@title:column", "Name") }
                     HeaderCell { Layout.preferredWidth: page.pidWidth; enabled: false; text: i18nc("@title:column process number", "PID") }
                     HeaderCell { Layout.fillWidth: true; alignRight: false; enabled: false; text: i18nc("@title:column", "Description") }
                     HeaderCell { Layout.preferredWidth: page.stateWidth; alignRight: false; enabled: false; text: i18nc("@title:column", "Status") }
@@ -164,7 +166,7 @@ Item {
                             anchors.fill: parent
                             spacing: 0
                             QQC2.Label {
-                                Layout.preferredWidth: 220
+                                Layout.preferredWidth: page.nameWidth
                                 leftPadding: Tokens.s3
                                 elide: Text.ElideRight
                                 text: row.name

@@ -76,3 +76,16 @@ add_test(NAME build/style-depends
 # every app window fits the screen: its size on 1920x1080, maximized on a small screen
 add_test(NAME build/window-fit
     COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_window_fit.py)
+
+# German and Russian text fits each window at its smallest size: the apps
+# run without a display, a preloaded probe reads where every text is drawn.
+# Skipped where the org.raye.ui module or the two locales are missing.
+if(BUILD_TESTING)
+    find_package(Qt6 REQUIRED COMPONENTS Qml Quick)
+    add_library(raye-textfit-probe MODULE textfit_probe.cpp)
+    target_link_libraries(raye-textfit-probe PRIVATE Qt6::Quick Qt6::Qml)
+    add_test(NAME build/textfit
+        COMMAND ${Python3_EXECUTABLE} -B ${CMAKE_CURRENT_SOURCE_DIR}/test_textfit.py
+                ${CMAKE_BINARY_DIR} $<TARGET_FILE:raye-textfit-probe>)
+    set_tests_properties(build/textfit PROPERTIES TIMEOUT 600 SKIP_RETURN_CODE 77)
+endif()

@@ -210,35 +210,68 @@ MicaWindow {
             Layout.fillHeight: true
             spacing: 0
 
-            RowLayout {
+            GridLayout {
+                id: bar
+                // what each line can take: all of it, or the buttons and the date
+                readonly property real buttonsWidth: menuButton.implicitWidth + todayButton.implicitWidth
+                    + previousButton.implicitWidth + nextButton.implicitWidth + moreButton.implicitWidth
+                    + 6 * columnSpacing
+                readonly property bool dateFits: width >= buttonsWidth + headingLabel.implicitWidth + Tokens.s3
+                readonly property bool allFits: width >= buttonsWidth + headingLabel.implicitWidth + Tokens.s3
+                                                         + views.implicitWidth
+                columns: 7
+                rowSpacing: Tokens.s2
                 Layout.fillWidth: true
                 Layout.topMargin: Tokens.sizeTitlebar + Tokens.s2
                 Layout.leftMargin: Tokens.s4
                 Layout.rightMargin: Tokens.s5
                 Layout.bottomMargin: Tokens.s3
-                spacing: Tokens.s2
+                columnSpacing: Tokens.s2
 
                 FlatButton {
+                    id: menuButton
+                    Layout.row: 0
+                    Layout.column: 0
                     glyph: "menu"
                     tip: prefs.paneOpen ? i18nc("@info:tooltip", "Hide the side pane") : i18nc("@info:tooltip", "Show the side pane")
                     onClicked: prefs.paneOpen = !prefs.paneOpen
                 }
                 FlatButton {
+                    id: todayButton
+                    Layout.row: 0
+                    Layout.column: 1
                     glyph: "today"
                     text: i18nc("@action:button", "Today")
                     onClicked: root.focusDay = new Date()
                 }
                 FlatButton {
+                    id: previousButton
+                    Layout.row: 0
+                    Layout.column: 2
                     glyph: "back"
                     tip: i18nc("@info:tooltip", "Previous")
                     onClicked: root.move(-1)
                 }
                 FlatButton {
+                    id: nextButton
+                    Layout.row: 0
+                    Layout.column: 3
                     glyph: "forward"
                     tip: i18nc("@info:tooltip", "Next")
                     onClicked: root.move(1)
                 }
+                // keeps "More" at the end once the date has left this line
+                Item {
+                    Layout.row: 0
+                    Layout.column: 4
+                    Layout.fillWidth: true
+                    visible: !bar.dateFits
+                }
                 QQC2.Label {
+                    id: headingLabel
+                    Layout.row: bar.dateFits ? 0 : 1
+                    Layout.column: bar.dateFits ? 4 : 0
+                    Layout.columnSpan: bar.dateFits ? 1 : 7
                     Layout.fillWidth: true
                     Layout.leftMargin: Tokens.s3
                     text: root.heading
@@ -247,11 +280,18 @@ MicaWindow {
                     font: Tokens.subtitle
                 }
                 ViewSwitch {
+                    id: views
+                    Layout.row: bar.allFits ? 0 : 2
+                    Layout.column: bar.allFits ? 5 : 0
+                    Layout.columnSpan: bar.allFits ? 1 : 7
                     names: root.viewNames
                     current: root.view
                     onChosen: index => prefs.view = index
                 }
                 FlatButton {
+                    id: moreButton
+                    Layout.row: 0
+                    Layout.column: 6
                     glyph: "more"
                     tip: i18nc("@info:tooltip", "More")
                     onClicked: moreMenu.open()

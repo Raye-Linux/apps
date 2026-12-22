@@ -128,11 +128,15 @@ MicaWindow {
         anchors.fill: parent
         spacing: 0
 
-        // back, up, where we are, and the search box
-        RowLayout {
+        // back, up, where we are, and the search box (under them in a narrow
+        // window, so the address is read whole)
+        GridLayout {
+            id: toolbar
+            columns: root.width >= 820 ? 4 : 3
             Layout.fillWidth: true
             Layout.margins: Tokens.s3
-            spacing: Tokens.s2
+            columnSpacing: Tokens.s2
+            rowSpacing: Tokens.s2
 
             Repeater {
                 model: [
@@ -182,6 +186,8 @@ MicaWindow {
                             required property var modelData
                             required property int index
                             readonly property bool last: index === root.crumbs.length - 1
+                            Layout.fillWidth: true
+                            Layout.maximumWidth: Math.ceil(implicitWidth)
                             spacing: Tokens.s2
                             Glyph {
                                 visible: index > 0
@@ -191,7 +197,11 @@ MicaWindow {
                                 height: 12
                             }
                             LinkText {
-                                Layout.maximumWidth: 320
+                                Layout.fillWidth: true
+                                Layout.maximumWidth: Math.min(320, Math.ceil(implicitWidth))
+                                Layout.preferredWidth: Math.ceil(implicitWidth)
+                                QQC2.ToolTip.visible: hovered && truncated
+                                QQC2.ToolTip.text: text
                                 text: modelData.text
                                 plain: true
                                 enabled: !last
@@ -205,6 +215,8 @@ MicaWindow {
 
             TextBox {
                 id: search
+                Layout.columnSpan: toolbar.columns === 4 ? 1 : 3
+                Layout.fillWidth: toolbar.columns === 3
                 Layout.preferredWidth: Math.min(300, root.width / 3)
                 placeholderText: i18nc("@info:placeholder", "Search Control Panel")
                 Keys.onEscapePressed: text = ""

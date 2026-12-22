@@ -14,6 +14,7 @@ QQC2.AbstractButton {
     property font textFont: Tokens.body
     property bool strong: false
     property bool plain: false
+    readonly property alias truncated: label.truncated
 
     hoverEnabled: true
     focusPolicy: Qt.StrongFocus

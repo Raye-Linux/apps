@@ -24,9 +24,10 @@ QQC2.AbstractButton {
     implicitHeight: large ? 56 : Tokens.sizeTreeItem
     Accessible.name: text
     Accessible.description: summary
-    QQC2.ToolTip.visible: hovered && summary !== ""
+    // a name too long for its column is told in full here
+    QQC2.ToolTip.visible: hovered && (summary !== "" || name.truncated)
     QQC2.ToolTip.delay: 700
-    QQC2.ToolTip.text: summary
+    QQC2.ToolTip.text: !name.truncated ? summary : summary === "" ? text : text + "\n" + summary
 
     background: Rectangle {
         radius: Tokens.radiusControl
@@ -47,6 +48,7 @@ QQC2.AbstractButton {
             fallback: "preferences-other"
         }
         QQC2.Label {
+            id: name
             Layout.fillWidth: true
             text: tile.text
             elide: Text.ElideRight

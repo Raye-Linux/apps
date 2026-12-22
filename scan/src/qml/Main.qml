@@ -190,6 +190,7 @@ MicaWindow {
                 }
                 ColumnLayout {
                     anchors.centerIn: parent
+                    width: Math.min(360, parent.width - 2 * Tokens.s5)
                     visible: scan.shown.toString() === "" && !scan.busy
                     spacing: Tokens.s3
                     QQC2.Label {
@@ -199,9 +200,8 @@ MicaWindow {
                         color: Tokens.textPrimary
                     }
                     QQC2.Label {
-                        Layout.alignment: Qt.AlignHCenter
+                        Layout.fillWidth: true
                         horizontalAlignment: Text.AlignHCenter
-                        Layout.maximumWidth: 360
                         wrapMode: Text.Wrap
                         text: scan.devices.length === 0 && !scan.searching
                               ? i18n("Turn your scanner on and connect it to your network or to a USB port, then look again.")

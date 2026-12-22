@@ -278,13 +278,18 @@ Item {
                         }
                     }
 
-                    // the figures: the big ones on the left, the facts on the right
-                    RowLayout {
+                    // the figures: the big ones on the left, the facts on the right,
+                    // or under them when both do not fit
+                    GridLayout {
+                        id: numbers
                         Layout.fillWidth: true
                         Layout.topMargin: Tokens.s3
-                        spacing: Tokens.s8
+                        columns: width >= bigNumbers.implicitWidth + columnSpacing + factList.implicitWidth ? 2 : 1
+                        columnSpacing: Tokens.s8
+                        rowSpacing: Tokens.s5
 
                         GridLayout {
+                            id: bigNumbers
                             Layout.alignment: Qt.AlignTop
                             columns: 3
                             columnSpacing: Tokens.s7
@@ -316,6 +321,7 @@ Item {
                         }
 
                         GridLayout {
+                            id: factList
                             Layout.alignment: Qt.AlignTop
                             Layout.fillWidth: true
                             columns: 2
