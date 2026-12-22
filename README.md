@@ -21,6 +21,16 @@ Needs Qt 6, KDE Frameworks 6 and the Plasma 6 development packages.
 
 To build the packages: `dpkg-buildpackage -b -us -uc`.
 
+## Packages and help
+
+Packages: `raye-taskmanager`, `raye-calendar`, `raye-clock`, `raye-scan`, `raye-graphics`, `xdg-desktop-portal-raye`, `raye-app-identity`, `raye-controlpanel`, `raye-regedit`. The tag `raye-apps/<version>` marks the commit a version was built from; older versions may have none.
+Every published file is also in [package-files](https://github.com/Raye-Linux/package-files/releases).
+
+- Where everything is: [the map of Raye's repositories](https://github.com/Raye-Linux)
+- Send a change: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Ask a question: `#development` on [Discord](https://discord.gg/rayelinux)
+- Report a bug: [an issue here](https://github.com/Raye-Linux/apps/issues)
+
 ## License
 
 GPL-3.0-or-later (`LICENSE`). Some files carry LGPL-2.1-or-later or CC0,
