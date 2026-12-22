@@ -153,6 +153,8 @@ static void step()
             printf("EVALERR %s: %s\n", qPrintable(arg), qPrintable(e.error().toString()));
         delay = 200;
     } else if (cmd == u"check") {
+        // a list that just changed places its rows when the next frame is drawn
+        win->grabWindow();
         check(arg);
     }
     QTimer::singleShot(delay, qApp, step);
