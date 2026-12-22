@@ -172,6 +172,8 @@ function(raye_add_qtest name)
     endif()
     add_executable(${prefix}-test-${name} ${ARG_SOURCES})
     target_link_libraries(${prefix}-test-${name} PRIVATE Qt6::Test ${ARG_LIBRARIES})
+    # never shipped: no second whole-program optimisation for each test
+    target_link_options(${prefix}-test-${name} PRIVATE -fno-lto)
     add_test(NAME ${prefix}/${name} COMMAND ${prefix}-test-${name})
     set_tests_properties(${prefix}/${name} PROPERTIES
         ENVIRONMENT "QT_QPA_PLATFORM=offscreen;LC_ALL=C.UTF-8")
