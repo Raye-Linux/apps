@@ -889,3 +889,18 @@ msgstr "CPU-Zeit, die die geöffneten Apps seit ihrem Start verbraucht haben. Li
 msgctxt "@title:column processor time used"
 msgid "CPU time"
 msgstr "CPU-Zeit"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a count"
+msgid "Processes: %1"
+msgstr "Prozesse: %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a share of the processor"
+msgid "CPU usage: %1"
+msgstr "CPU-Auslastung: %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a share of the memory"
+msgid "Memory in use: %1"
+msgstr "Belegter Arbeitsspeicher: %1"

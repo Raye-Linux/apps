@@ -892,3 +892,18 @@ msgstr "Temps processeur utilisé par les applications ouvertes, depuis le lance
 msgctxt "@title:column processor time used"
 msgid "CPU time"
 msgstr "Temps processeur"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a count"
+msgid "Processes: %1"
+msgstr "Processus : %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a share of the processor"
+msgid "CPU usage: %1"
+msgstr "Utilisation du processeur : %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a share of the memory"
+msgid "Memory in use: %1"
+msgstr "Mémoire utilisée : %1"

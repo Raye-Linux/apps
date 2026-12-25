@@ -889,3 +889,18 @@ msgstr "Время ЦП, использованное открытыми при�
 msgctxt "@title:column processor time used"
 msgid "CPU time"
 msgstr "Время ЦП"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a count"
+msgid "Processes: %1"
+msgstr "Процессы: %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a share of the processor"
+msgid "CPU usage: %1"
+msgstr "Загрузка ЦП: %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@info:status a share of the memory"
+msgid "Memory in use: %1"
+msgstr "Используется памяти: %1"
