@@ -40,6 +40,7 @@ qt_add_qml_module(raye-taskmanager
         NavButton.qml
         CommandButton.qml
         HeaderCell.qml
+        HeadingRow.qml
         SearchField.qml
         Graph.qml
         ContextMenu.qml

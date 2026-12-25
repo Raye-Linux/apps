@@ -99,15 +99,14 @@ Item {
         Card {
             Layout.fillWidth: true
             Layout.fillHeight: true
-            padding: 0
+            padding: Tokens.columnFace ? 1 : 0
 
             ColumnLayout {
                 anchors.fill: parent
                 spacing: 0
-                RowLayout {
+                HeadingRow {
                     Layout.fillWidth: true
-                    Layout.rightMargin: Tokens.s3
-                    spacing: 0
+                    endGap: Tokens.s3
                     HeaderCell { Layout.preferredWidth: page.nameWidth; alignRight: false; enabled: false; text: i18nc("@title:column", "Name") }
                     HeaderCell { Layout.preferredWidth: page.pidWidth; enabled: false; text: i18nc("@title:column process number", "PID") }
                     HeaderCell { Layout.fillWidth: true; alignRight: false; enabled: false; text: i18nc("@title:column", "Description") }

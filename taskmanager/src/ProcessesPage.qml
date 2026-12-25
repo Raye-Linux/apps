@@ -109,17 +109,16 @@ Item {
         Card {
             Layout.fillWidth: true
             Layout.fillHeight: true
-            padding: 0
+            padding: Tokens.columnFace ? 1 : 0
 
             ColumnLayout {
                 anchors.fill: parent
                 spacing: 0
 
-                RowLayout {
+                HeadingRow {
                     id: headings
                     Layout.fillWidth: true
-                    Layout.rightMargin: Tokens.s3
-                    spacing: 0
+                    endGap: Tokens.s3
 
                     HeaderCell {
                         Layout.fillWidth: true

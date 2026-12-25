@@ -33,14 +33,13 @@ Item {
         Card {
             Layout.fillWidth: true
             Layout.fillHeight: true
-            padding: 0
+            padding: Tokens.columnFace ? 1 : 0
 
             ColumnLayout {
                 anchors.fill: parent
                 spacing: 0
-                RowLayout {
+                HeadingRow {
                     Layout.fillWidth: true
-                    spacing: 0
                     HeaderCell { Layout.fillWidth: true; alignRight: false; enabled: false; text: i18nc("@title:column", "User") }
                     HeaderCell { Layout.preferredWidth: page.figureWidth; enabled: false; text: i18nc("@title:column", "Processes") }
                     HeaderCell { Layout.preferredWidth: page.figureWidth; enabled: false; text: i18nc("@title:column share of the processor", "CPU") }
