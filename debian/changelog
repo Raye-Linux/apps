@@ -1,3 +1,14 @@
+raye-apps (1.1.0~dev2) resolute; urgency=medium
+
+  * Task Manager, Registry Editor, Control Panel, Clock, Calendar and Graphics
+    Card follow the look chosen in Settings.
+  * Task Manager: the lists have arrow keys and say their names to a screen
+    reader. In the Tiles look, "Fewer details" shows a small window with the
+    open apps only.
+  * Registry Editor: arrow keys work in the tree, the values and the menus.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Fri, 25 Dec 2026 12:38:33 +0000
+
 raye-apps (1.1.0~dev1) resolute; urgency=medium
 
   * First 4.0 build, for the Dev channel.

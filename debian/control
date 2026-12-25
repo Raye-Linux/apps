@@ -25,7 +25,7 @@ Vcs-Git: https://github.com/Raye-Linux/apps.git
 
 Package: raye-taskmanager
 Architecture: any
-Depends: raye-style, qml6-module-qtquick, qml6-module-qtquick-controls,
+Depends: raye-style (>= 1.1.0~dev14), qml6-module-qtquick, qml6-module-qtquick-controls,
          qml6-module-qtquick-layouts, qml6-module-qtquick-window,
          qml6-module-qtcore, qml6-module-org-kde-kirigami,
          ${shlibs:Depends}, ${misc:Depends}
@@ -40,7 +40,7 @@ Description: Raye Linux Task Manager
 
 Package: raye-calendar
 Architecture: any
-Depends: raye-style, qml6-module-qtquick, qml6-module-qtquick-controls,
+Depends: raye-style (>= 1.1.0~dev14), qml6-module-qtquick, qml6-module-qtquick-controls,
          qml6-module-qtquick-layouts, qml6-module-qtquick-window,
          qml6-module-qtquick-templates, qml6-module-qtquick-dialogs,
          qml6-module-qtcore, systemd, ${shlibs:Depends}, ${misc:Depends}
@@ -53,7 +53,7 @@ Description: Raye Linux Calendar
 
 Package: raye-clock
 Architecture: any
-Depends: raye-style, qml6-module-qtquick, qml6-module-qtquick-controls,
+Depends: raye-style (>= 1.1.0~dev14), qml6-module-qtquick, qml6-module-qtquick-controls,
          qml6-module-qtquick-layouts, qml6-module-qtquick-window,
          qml6-module-qtquick-templates, qml6-module-qtquick-shapes,
          qml6-module-qtmultimedia, qml6-module-qtcore, systemd, pkexec, polkitd,
@@ -68,7 +68,7 @@ Description: Raye Linux Clock
 
 Package: raye-scan
 Architecture: any
-Depends: raye-style, qml6-module-qtquick, qml6-module-qtquick-controls,
+Depends: raye-style (>= 1.1.0~dev14), qml6-module-qtquick, qml6-module-qtquick-controls,
          qml6-module-qtquick-layouts, qml6-module-qtquick-window,
          qml6-module-qtquick-templates, qml6-module-qtquick-dialogs,
          qml6-module-qtcore, qml6-module-org-kde-kirigami,
@@ -83,7 +83,7 @@ Description: Raye Linux Scan
 
 Package: raye-graphics
 Architecture: any
-Depends: raye-style, pkexec, polkitd, systemd,
+Depends: raye-style (>= 1.1.0~dev14), pkexec, polkitd, systemd,
          qml6-module-qtquick, qml6-module-qtquick-controls,
          qml6-module-qtquick-layouts, qml6-module-qtquick-window,
          qml6-module-qtquick-templates, qml6-module-qtcore,
@@ -100,7 +100,7 @@ Description: Raye Linux graphics card panel
 
 Package: xdg-desktop-portal-raye
 Architecture: any
-Depends: raye-style, xdg-desktop-portal, xdg-desktop-portal-kde,
+Depends: raye-style (>= 1.1.0~dev14), xdg-desktop-portal, xdg-desktop-portal-kde,
          qml6-module-qtquick, qml6-module-qtquick-controls,
          qml6-module-qtquick-layouts, qml6-module-qtquick-window,
          ${shlibs:Depends}, ${misc:Depends}
@@ -121,7 +121,7 @@ Description: Raye Linux names and icons for the stock apps
 
 Package: raye-controlpanel
 Architecture: any
-Depends: raye-settings, raye-style,
+Depends: raye-settings, raye-style (>= 1.1.0~dev14),
          qml6-module-qtquick, qml6-module-qtquick-controls,
          qml6-module-qtquick-layouts, qml6-module-qtquick-window,
          qml6-module-qtcore, qml6-module-org-kde-kirigami,
@@ -137,7 +137,7 @@ Description: Raye Linux Control Panel
 
 Package: raye-regedit
 Architecture: any
-Depends: raye-style, dconf-service, pkexec,
+Depends: raye-style (>= 1.1.0~dev14), dconf-service, pkexec,
          qml6-module-qtquick, qml6-module-qtquick-controls,
          qml6-module-qtquick-layouts, qml6-module-qtquick-window,
          qml6-module-qtquick-dialogs, qml6-module-qtqml-models,
