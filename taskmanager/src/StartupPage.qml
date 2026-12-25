@@ -59,6 +59,7 @@ Item {
         RowLayout {
             Layout.fillWidth: true
             QQC2.Label {
+                id: heading
                 Layout.fillWidth: true
                 text: i18nc("@title", "Startup apps")
                 color: Tokens.textPrimary
@@ -94,6 +95,7 @@ Item {
                     WheelScroll { target: list; keyNavigationEnabled: false }
                     activeFocusOnTab: true
                     Accessible.role: Accessible.List
+                    Accessible.name: heading.text
                     Keys.onPressed: event => rowKeys.press(event)
                     RowKeys {
                         id: rowKeys

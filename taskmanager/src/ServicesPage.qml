@@ -74,6 +74,7 @@ Item {
             Layout.fillWidth: true
             spacing: Tokens.s2
             QQC2.Label {
+                id: heading
                 Layout.fillWidth: true
                 text: i18nc("@title", "Services")
                 color: Tokens.textPrimary
@@ -120,6 +121,7 @@ Item {
                     WheelScroll { target: serviceList; keyNavigationEnabled: false }
                     activeFocusOnTab: true
                     Accessible.role: Accessible.List
+                    Accessible.name: heading.text
                     Keys.onPressed: event => rowKeys.press(event)
                     RowKeys {
                         id: rowKeys
