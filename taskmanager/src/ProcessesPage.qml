@@ -240,7 +240,7 @@ Item {
 
             QQC2.Label {
                 anchors.centerIn: parent
-                visible: list.count === 0 && page.model.firstSampleTaken
+                visible: list.count === 0 && !page.compact && page.model.firstSampleTaken
                 text: i18nc("@info a search found nothing", "No results")
                 color: Tokens.textSecondary
                 font: Tokens.body

@@ -89,8 +89,12 @@ MicaWindow {
         } else if (wasMaximized) {
             showMaximized()
         } else {
+            // shown anew: the window manager finds it a place on the screen,
+            // where growing from the small one would run off the edge
+            hide()
             width = fullSize.width
             height = fullSize.height
+            Qt.callLater(show)
         }
     }
     property bool ready: false

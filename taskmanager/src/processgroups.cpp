@@ -226,7 +226,7 @@ void ProcessGroupsModel::rebuild()
     QList<DisplayRow> rows = m_source ? buildDisplayRows(m_source->entries(), m_expanded, key, m_sortDescending, m_filter)
                                             : QList<DisplayRow>();
     if (m_appsOnly) {
-        rows.removeIf([](const DisplayRow &row) { return row.kind != DisplayRow::App; });
+        rows.removeIf([](const DisplayRow &row) { return row.kind != DisplayRow::App || row.section != 0; });
     }
     replaceRows(m_rows, rows, [](const DisplayRow &r) { return r.key; }, [](const DisplayRow &a, const DisplayRow &b) {
         return a.cpu == b.cpu && a.memory == b.memory && a.disk == b.disk && a.gpu == b.gpu && a.cpuSeconds == b.cpuSeconds && a.count == b.count && a.state == b.state
