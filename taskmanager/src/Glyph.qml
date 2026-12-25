@@ -91,6 +91,9 @@ Canvas {
         case "chevronDown":
             line(4, 6, 8, 10); line(8, 10, 12, 6)
             break
+        case "chevronUp":
+            line(4, 10, 8, 6); line(8, 6, 12, 10)
+            break
         case "sortUp":
             line(5, 9, 8, 6); line(8, 6, 11, 9)
             break

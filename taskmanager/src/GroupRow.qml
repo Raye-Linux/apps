@@ -43,6 +43,8 @@ Item {
     // a look with real column headings has a plain list: no tint in the figures
     readonly property bool plain: Tokens.columnFace !== null
     property bool focused: false
+    // the small window: the icon and the name, nothing else
+    property bool compact: false
 
     Accessible.role: heading ? Accessible.Heading : Accessible.ListItem
     Accessible.name: heading ? headingText.text : nameText.text
@@ -95,6 +97,7 @@ Item {
 
         // the arrow of a group, or the room it would take
         Item {
+            visible: !row.compact
             Layout.preferredWidth: 20 + (row.kind === "child" ? 24 : 0)
             Layout.fillHeight: true
             Glyph {
@@ -122,7 +125,7 @@ Item {
             Layout.fillWidth: true
             Layout.leftMargin: Tokens.s3
             elide: Text.ElideRight
-            text: row.kind === "app" && row.count > 1 ? i18nc("@info an app and how many processes it has", "%1 (%2)", row.name, row.count) : row.name
+            text: row.kind === "app" && row.count > 1 && !row.compact ? i18nc("@info an app and how many processes it has", "%1 (%2)", row.name, row.count) : row.name
             color: Tokens.textPrimary
             font: Tokens.body
         }
@@ -130,6 +133,7 @@ Item {
         // what Windows puts in Status: a leaf for the efficiency mode,
         // and "Suspended" for a stopped process
         RowLayout {
+            visible: !row.compact
             Layout.preferredWidth: row.statusWidth
             Layout.maximumWidth: row.statusWidth
             spacing: Tokens.s2
@@ -176,6 +180,7 @@ Item {
     component Figure: Rectangle {
         property alias text: label.text
         property real heat: 0
+        visible: !row.compact
         Layout.preferredWidth: width
         Layout.fillHeight: true
         Layout.topMargin: 1

@@ -48,6 +48,16 @@ class Windows10Tabs(unittest.TestCase):
         cmake = (SRC / "CMakeLists.txt").read_text()
         self.assertIn("AppHistoryPage.qml", cmake)
 
+    def test_fewer_details_is_in_that_look_alone(self):
+        self.assertIn("readonly property bool compact: Tokens.windows10 && prefs.fewerDetails", self.main)
+        bar = re.search(r"Loader \{\n\s+active: Tokens\.windows10\n(.*?)\n        \}", self.main, re.S)
+        self.assertIsNotNone(bar)
+        self.assertIn("DetailsBar {", bar.group(1))
+        # it starts with the full window
+        self.assertIn("property bool fewerDetails: false", self.main)
+        # the small list has the apps alone, from the model and not hidden rows
+        self.assertIn("appsOnly: page.compact", (SRC / "ProcessesPage.qml").read_text())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -36,6 +36,7 @@ qt_add_qml_module(raye-taskmanager
     QML_FILES
         Main.qml
         Fmt.qml
+        DetailsBar.qml
         Glyph.qml
         NavButton.qml
         CommandButton.qml

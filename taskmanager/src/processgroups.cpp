@@ -162,6 +162,21 @@ void ProcessGroupsModel::setSortDescending(bool descending)
     rebuild();
 }
 
+bool ProcessGroupsModel::appsOnly() const
+{
+    return m_appsOnly;
+}
+
+void ProcessGroupsModel::setAppsOnly(bool only)
+{
+    if (only == m_appsOnly) {
+        return;
+    }
+    m_appsOnly = only;
+    Q_EMIT appsOnlyChanged();
+    rebuild();
+}
+
 int ProcessGroupsModel::appCount() const
 {
     for (const DisplayRow &row : m_rows) {
@@ -208,8 +223,11 @@ void ProcessGroupsModel::rebuild()
     } else if (m_sortColumn == QLatin1String("cputime")) {
         key = SortKey::CpuTime;
     }
-    const QList<DisplayRow> rows = m_source ? buildDisplayRows(m_source->entries(), m_expanded, key, m_sortDescending, m_filter)
+    QList<DisplayRow> rows = m_source ? buildDisplayRows(m_source->entries(), m_expanded, key, m_sortDescending, m_filter)
                                             : QList<DisplayRow>();
+    if (m_appsOnly) {
+        rows.removeIf([](const DisplayRow &row) { return row.kind != DisplayRow::App; });
+    }
     replaceRows(m_rows, rows, [](const DisplayRow &r) { return r.key; }, [](const DisplayRow &a, const DisplayRow &b) {
         return a.cpu == b.cpu && a.memory == b.memory && a.disk == b.disk && a.gpu == b.gpu && a.cpuSeconds == b.cpuSeconds && a.count == b.count && a.state == b.state
             && a.efficiency == b.efficiency && a.name == b.name && a.icon == b.icon && a.expanded == b.expanded && a.pids == b.pids;

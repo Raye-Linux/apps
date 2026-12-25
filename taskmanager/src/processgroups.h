@@ -30,6 +30,8 @@ class ProcessGroupsModel : public DiffableListModel
     // "name", "cpu", "memory", "disk", "gpu", "pid"
     Q_PROPERTY(QString sortColumn READ sortColumn WRITE setSortColumn NOTIFY sortChanged)
     Q_PROPERTY(bool sortDescending READ sortDescending WRITE setSortDescending NOTIFY sortChanged)
+    // the apps alone, without headings, processes or background ones
+    Q_PROPERTY(bool appsOnly READ appsOnly WRITE setAppsOnly NOTIFY appsOnlyChanged)
     // machine totals of what is listed, for the column headings
     Q_PROPERTY(int appCount READ appCount NOTIFY rowsRebuilt)
     Q_PROPERTY(int backgroundCount READ backgroundCount NOTIFY rowsRebuilt)
@@ -68,6 +70,8 @@ public:
     void setSortColumn(const QString &column);
     bool sortDescending() const;
     void setSortDescending(bool descending);
+    bool appsOnly() const;
+    void setAppsOnly(bool only);
     int appCount() const;
     int backgroundCount() const;
 
@@ -77,6 +81,7 @@ Q_SIGNALS:
     void sourceChanged();
     void filterChanged();
     void sortChanged();
+    void appsOnlyChanged();
     void rowsRebuilt();
 
 private:
@@ -88,6 +93,7 @@ private:
     QString m_filter;
     QString m_sortColumn = QStringLiteral("name");
     bool m_sortDescending = false;
+    bool m_appsOnly = false;
 };
 
 } // namespace Raye::TaskManager

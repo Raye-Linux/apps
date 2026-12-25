@@ -25,6 +25,8 @@ Item {
     required property ProcessModel model
     required property PerformanceModel performance
     property alias search: groups.filter
+    // "Fewer details": the open apps by name, and nothing around them
+    property bool compact: false
 
     // Kept here, and NOT read back out of the delegate: the list
     // reuses its delegates, so the item under currentIndex may already
@@ -54,6 +56,7 @@ Item {
         id: groups
         // rebuilt after every reading only while the page is shown
         source: page.visible ? page.model : null
+        appsOnly: page.compact
     }
 
     ColumnLayout {
@@ -62,6 +65,7 @@ Item {
 
         GridLayout {
             id: commands
+            visible: !page.compact
             columns: heading.implicitWidth + columnSpacing + buttons.oneLine <= width ? 2 : 1
             Layout.fillWidth: true
             columnSpacing: Tokens.s2
@@ -117,6 +121,7 @@ Item {
 
                 HeadingRow {
                     id: headings
+                    visible: !page.compact
                     Layout.fillWidth: true
                     endGap: Tokens.s3
 
@@ -182,6 +187,7 @@ Item {
                 }
 
                 Rectangle {
+                    visible: !page.compact
                     Layout.fillWidth: true
                     implicitHeight: 1
                     color: Tokens.strokeDivider
@@ -215,6 +221,7 @@ Item {
                     rightMargin: Tokens.s3
                     delegate: GroupRow {
                         id: groupRow
+                        compact: page.compact
                         width: ListView.view.width - Tokens.s3
                         statusWidth: page.statusWidth
                         figureWidth: page.figureWidth

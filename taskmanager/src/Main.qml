@@ -5,7 +5,8 @@
 // navigation pane on the left, and one page at a time. In a look with
 // Tokens.tabsOnTop (rayeshellrc [Appearance] Look) the pages are tabs
 // along the top instead, with App history in the Windows 10 one, and one
-// with Tokens.statusHeight has a line of totals at the bottom.
+// with Tokens.statusHeight has a line of totals at the bottom. The Windows 10
+// one also has "Fewer details": a small window with the open apps by name.
 //
 // App history shows the CPU time of the apps open now, since each one
 // started: Linux keeps no per-app total across sessions, so the page says
@@ -28,13 +29,16 @@ MicaWindow {
 
     width: 1100
     height: 720
-    minimumWidth: 720
-    minimumHeight: 480
+    minimumWidth: compact ? 360 : 720
+    minimumHeight: compact ? 320 : 480
     title: i18n("Task Manager")
     visible: true
     // a screen too small for the page: the window opens maximized
     Component.onCompleted: {
-        if (width > Screen.desktopAvailableWidth * 0.9 || height > Screen.desktopAvailableHeight * 0.9)
+        ready = true
+        if (compact)
+            resize()
+        else if (width > Screen.desktopAvailableWidth * 0.9 || height > Screen.desktopAvailableHeight * 0.9)
             showMaximized()
     }
 
@@ -68,6 +72,29 @@ MicaWindow {
     }
     readonly property string appHistoryTitle: i18nc("@title:tab", "App history")
     property int page: Math.max(0, Math.min(prefs.startPage, pages.length))
+    // the small window with the open apps alone
+    readonly property bool compact: Tokens.windows10 && prefs.fewerDetails
+    property size fullSize: Qt.size(1100, 720)
+    property bool wasMaximized: false
+    function resize() {
+        if (compact) {
+            wasMaximized = visibility === Window.Maximized
+            if (wasMaximized)
+                showNormal()
+            else
+                fullSize = Qt.size(width, height)
+            root.page = root.processesPage
+            width = 400
+            height = 460
+        } else if (wasMaximized) {
+            showMaximized()
+        } else {
+            width = fullSize.width
+            height = fullSize.height
+        }
+    }
+    property bool ready: false
+    onCompactChanged: if (ready) resize()
     readonly property bool shown: root.visibility !== Window.Minimized && root.visibility !== Window.Hidden
     // the window's update speed: 1, 2 or 4 seconds, or none
     readonly property int interval: prefs.speed === "high" ? 500 : prefs.speed === "low" ? 4000 : 1000
@@ -79,6 +106,7 @@ MicaWindow {
         property string speed: "normal"
         property bool navOpen: true
         property bool perCore: false
+        property bool fewerDetails: false
     }
 
     ProcessModel {
@@ -109,6 +137,7 @@ MicaWindow {
 
         // the search box, centred as in Windows 11
         Item {
+            visible: !root.compact
             Layout.fillWidth: true
             Layout.preferredHeight: Tokens.sizeTitlebar + Tokens.s4
 
@@ -125,7 +154,7 @@ MicaWindow {
         // the pages as tabs, in the looks that have them
         TabStrip {
             id: tabBar
-            visible: Tokens.tabsOnTop
+            visible: Tokens.tabsOnTop && !root.compact
             Layout.fillWidth: true
             Layout.leftMargin: Tokens.s3
             Layout.rightMargin: Tokens.s3
@@ -204,16 +233,18 @@ MicaWindow {
                 // and let go when left; what they show lives in the models.
                 StackLayout {
                     anchors.fill: parent
-                    anchors.margins: Tokens.s6
-                    anchors.rightMargin: Tokens.s5
+                    anchors.margins: root.compact ? 0 : Tokens.s6
+                    anchors.rightMargin: root.compact ? 0 : Tokens.s5
                     currentIndex: root.page
 
                     ProcessesPage {
+                        id: processesView
+                        compact: root.compact
                         model: processes
                         performance: performanceModel
                         search: root.page === 0 ? searchBox.text : ""
                         onRunTaskRequested: runSheet.open()
-                        onDetailsRequested: (pid) => { root.page = 4; detailsPage.item.reveal(pid) }
+                        onDetailsRequested: (pid) => { prefs.fewerDetails = false; root.page = 4; detailsPage.item.reveal(pid) }
                     }
                     Loader {
                         active: root.page === 1
@@ -272,6 +303,19 @@ MicaWindow {
                         }
                     }
                 }
+            }
+        }
+
+        // the switch between the two sizes, in the Windows 10 look
+        Loader {
+            active: Tokens.windows10
+            visible: active
+            Layout.fillWidth: true
+            sourceComponent: DetailsBar {
+                compact: root.compact
+                canEnd: processesView.currentPid > 0
+                onToggled: prefs.fewerDetails = !prefs.fewerDetails
+                onEndRequested: processesView.endTask(false)
             }
         }
 
