@@ -78,7 +78,7 @@ msgstr "Ein zusätzlicher Bildschirm nur zum Teilen"
 
 msgctxt "@info"
 msgid "After Share, drag over the part of your screens to share."
-msgstr "Ziehen Sie nach „Teilen“ über den Teil Ihrer Bildschirme, den Sie teilen möchten."
+msgstr "Klicken Sie auf „Teilen“ und ziehen Sie dann über den Bildschirmbereich, den Sie teilen möchten."
 
 msgctxt "@info"
 msgid "No windows to share"

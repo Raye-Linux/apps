@@ -104,7 +104,7 @@ msgstr "Dieser PC kann für Wecker nicht aus dem Energiesparmodus aufwachen."
 
 msgctxt "@info"
 msgid "Alarms only ring while it is on. An alarm missed while it slept shows as a notification when it wakes."
-msgstr "Wecker klingeln nur, solange er eingeschaltet ist. Ein im Energiesparmodus verpasster Wecker wird nach dem Aufwachen als Benachrichtigung angezeigt."
+msgstr "Wecker klingeln nur, solange der PC eingeschaltet ist. Ein im Energiesparmodus verpasster Wecker wird nach dem Aufwachen als Benachrichtigung angezeigt."
 
 msgctxt "@info"
 msgid "No alarms yet"

@@ -197,7 +197,7 @@ msgstr "Name des Werts"
 
 msgctxt "@label"
 msgid "Value data"
-msgstr "Wert"
+msgstr "Wertdaten"
 
 msgid "This value is locked for everyone on this PC, or the file cannot be changed here."
 msgstr "Dieser Wert ist für alle Benutzer dieses PCs gesperrt, oder die Datei kann hier nicht geändert werden."
@@ -222,7 +222,7 @@ msgid "Type true or false."
 msgstr "Geben Sie true oder false ein."
 
 msgid "Write the list as ['one', 'two']."
-msgstr "Schreiben Sie die Liste als ['eins', 'zwei']."
+msgstr "Schreiben Sie die Liste als ['one', 'two']."
 
 msgctxt "@title:window"
 msgid "Delete this value?"
