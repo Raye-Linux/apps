@@ -37,6 +37,9 @@ QQC2.AbstractButton {
         sortRequested(column, sorted ? !sortDescending : first)
     }
 
+    // inside the cell: the edge of the list is right beside it
+    FocusRing { anchors.margins: 0; radius: 0 }
+
     background: ColumnFace { hovered: cell.hovered && cell.enabled; pressed: cell.pressed }
 
     contentItem: ColumnLayout {
