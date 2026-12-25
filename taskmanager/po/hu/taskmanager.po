@@ -1574,3 +1574,13 @@ msgstr "CPU-használat: %1"
 msgctxt "@info:status a share of the memory"
 msgid "Memory in use: %1"
 msgstr "Használt memória: %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@action:button show the open apps alone, in a small window"
+msgid "Fewer details"
+msgstr "Kevesebb részlet"
+
+# Machine translation (2026-12), please review.
+msgctxt "@action:button show the full window"
+msgid "More details"
+msgstr "Több részlet"

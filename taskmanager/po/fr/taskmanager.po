@@ -907,3 +907,13 @@ msgstr "Utilisation du processeur : %1"
 msgctxt "@info:status a share of the memory"
 msgid "Memory in use: %1"
 msgstr "Mémoire utilisée : %1"
+
+# Machine translation (2026-12), please review.
+msgctxt "@action:button show the open apps alone, in a small window"
+msgid "Fewer details"
+msgstr "Moins de détails"
+
+# Machine translation (2026-12), please review.
+msgctxt "@action:button show the full window"
+msgid "More details"
+msgstr "Plus de détails"
