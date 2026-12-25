@@ -1,7 +1,6 @@
-"""The Windows 10 look of Task Manager: tabs along the top, in the order
-of the Windows 10 one, App history among them; the pane stays the
-Windows 11 layout. One switch decides: Tokens.windows10 (org.raye.ui),
-which follows rayeshellrc [Appearance] Look.
+"""Task Manager in the looks with tabs along the top (Tokens.tabsOnTop of
+org.raye.ui, from the look's own file): the order of the Windows 10 one,
+with App history in that look; the pane stays Raye's own layout.
 """
 import re
 import unittest
@@ -14,20 +13,27 @@ class Windows10Tabs(unittest.TestCase):
     def setUp(self):
         self.main = (SRC / "Main.qml").read_text()
 
-    def test_tab_bar_follows_the_one_switch(self):
-        bar = re.search(r"\n(\s+)Row \{\n\s+id: tabBar\n(.*?)\n\1\}", self.main, re.S)
-        self.assertIsNotNone(bar, "the tab bar of the Windows 10 look")
-        self.assertIn("visible: Tokens.windows10", bar.group(2))
-        # the pane is the Windows 11 layout only
+    def test_tabs_and_pane_follow_the_one_switch(self):
+        bar = re.search(r"\n(\s+)TabStrip \{\n(.*?)\n\1\}", self.main, re.S)
+        self.assertIsNotNone(bar, "the tabs along the top")
+        self.assertIn("visible: Tokens.tabsOnTop", bar.group(2))
+        # the pane is for the looks without tabs
         pane = re.search(r"// the navigation pane\n\s+ColumnLayout \{\n(.*?)\n", self.main, re.S)
-        self.assertIn("visible: !Tokens.windows10", pane.group(1))
+        self.assertIn("visible: !Tokens.tabsOnTop", pane.group(1))
 
     def test_tabs_in_the_windows10_order(self):
         order = re.search(r"readonly property var tabOrder: \[(.*?)\]", self.main, re.S)
         self.assertIsNotNone(order)
         names = re.findall(r"root\.(\w+)", order.group(1))
         self.assertEqual(names, ["processesPage", "performancePage", "appHistoryPage", "startupPage",
-                                 "usersPage", "detailsPage", "servicesPage"])
+                                 "usersPage", "detailsPage", "servicesPage", "settingsPage"])
+        # App history belongs to the Windows 10 look alone
+        self.assertIn(".filter(page => page !== root.appHistoryPage || Tokens.windows10)", self.main)
+
+    def test_the_totals_are_at_the_bottom_or_in_the_headings_never_both(self):
+        self.assertIn("StatusLine {", self.main)
+        heading = (SRC / "HeaderCell.qml").read_text()
+        self.assertIn('totalShown: total !== "" && Tokens.statusHeight === 0', heading)
 
     def test_app_history_is_a_page_made_when_shown(self):
         self.assertRegex(self.main, r"readonly property int appHistoryPage: settingsPage \+ 1")
