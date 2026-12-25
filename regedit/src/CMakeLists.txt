@@ -35,6 +35,7 @@ qt_add_qml_module(raye-regedit
         Main.qml
         Glyph.qml
         MenuButton.qml
+        MenuRow.qml
         ContextMenu.qml
         Sheet.qml
         TextBox.qml

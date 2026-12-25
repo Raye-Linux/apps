@@ -103,6 +103,11 @@ MicaWindow {
         return reg.values.lockedOf(name)
     }
 
+    // the menu key, or Shift+F10
+    function isMenuKey(event) {
+        return event.key === Qt.Key_Menu || (event.key === Qt.Key_F10 && (event.modifiers & Qt.ShiftModifier))
+    }
+
     function isNumber(text) {
         return text !== "" && !isNaN(Number(text))
     }
@@ -189,11 +194,10 @@ MicaWindow {
         spacing: 0
 
         // the menu bar
-        RowLayout {
+        MenuRow {
             Layout.fillWidth: true
             Layout.leftMargin: Tokens.s3
             Layout.topMargin: Tokens.s2
-            spacing: Tokens.s1
             MenuButton { text: i18nc("@title:menu", "File"); items: root.fileMenu }
             MenuButton { text: i18nc("@title:menu", "Edit"); items: root.editMenu }
             MenuButton { text: i18nc("@title:menu", "View"); items: root.viewMenu }
@@ -248,25 +252,51 @@ MicaWindow {
                     boundsBehavior: Flickable.StopAtBounds
                     columnWidthProvider: column => Math.max(tree.width, tree.implicitColumnWidth(column))
                     keyNavigationEnabled: true
+                    activeFocusOnTab: true
+                    // the row shows a line when the keys, not the mouse, chose it
+                    property bool mouseLast: true
+                    Accessible.role: Accessible.Tree
+                    Accessible.name: i18nc("@option:check", "Keys")
+                    onActiveFocusChanged: if (!activeFocus) mouseLast = false
+                    Keys.onPressed: event => {
+                        const row = itemAtIndex(index(currentRow, 0))
+                        mouseLast = false
+                        if (event.key === Qt.Key_Tab || event.key === Qt.Key_Backtab)
+                            nextItemInFocusChain(event.key === Qt.Key_Tab).forceActiveFocus(event.key === Qt.Key_Tab ? Qt.TabFocusReason : Qt.BacktabFocusReason)
+                        else if (root.isMenuKey(event) && row)
+                            keyMenu.openAt(row, Tokens.s8, row.height, true)
+                        else
+                            return
+                        event.accepted = true
+                    }
                     pointerNavigationEnabled: false
                     QQC2.ScrollBar.vertical: QQC2.ScrollBar {}
                     QQC2.ScrollBar.horizontal: QQC2.ScrollBar {}
 
                     delegate: TreeRow {
-                        onChosen: root.chooseKey(tree.index(row, 0))
+                        focused: current && tree.activeFocus && !tree.mouseLast
+                        onChosen: {
+                            tree.forceActiveFocus(Qt.MouseFocusReason)
+                            tree.mouseLast = true
+                            root.chooseKey(tree.index(row, 0))
+                        }
                         onMenuAsked: (x, y) => keyMenu.openAt(this, x, y)
                     }
 
                     Component.onCompleted: {
                         expand(0)
                         expand(1)
+                        forceActiveFocus()
                     }
 
                     selectionBehavior: TableView.SelectRows
                     onCurrentRowChanged: {
                         const index = tree.index(currentRow, 0)
-                        if (index.valid)
-                            reg.select(index)
+                        if (!index.valid)
+                            return
+                        reg.select(index)
+                        if (activeFocus && !mouseLast)
+                            Accessible.announce(itemAtIndex(index)?.name ?? "")
                     }
                 }
             }
@@ -357,6 +387,49 @@ MicaWindow {
                         Layout.fillHeight: true
                         clip: true
                         model: reg.values
+                        activeFocusOnTab: true
+                        property bool mouseLast: false
+                        Accessible.role: Accessible.List
+                        Accessible.name: i18nc("@option:check", "Values")
+                        onActiveFocusChanged: {
+                            if (!activeFocus)
+                                mouseLast = false
+                            else if (!mouseLast && root.selectedValue === "")
+                                choose(0)
+                        }
+
+                        // the value at a place in the list, or the nearest one
+                        function choose(to) {
+                            if (count === 0)
+                                return
+                            const i = Math.max(0, Math.min(count - 1, to))
+                            positionViewAtIndex(i, ListView.Contain)
+                            const row = itemAtIndex(i)
+                            root.selectedValue = row.name
+                            Accessible.announce(row.Accessible.name)
+                        }
+                        Keys.onPressed: event => {
+                            const at = reg.values.indexOfName(root.selectedValue)
+                            const page = Math.max(1, Math.floor(height / Tokens.listRowHeight) - 1)
+                            switch (event.key) {
+                            case Qt.Key_Down: choose(at + 1); break
+                            case Qt.Key_Up: choose(at - 1); break
+                            case Qt.Key_PageDown: choose(at + page); break
+                            case Qt.Key_PageUp: choose(at - page); break
+                            case Qt.Key_Home: choose(0); break
+                            case Qt.Key_End: choose(count - 1); break
+                            default:
+                                if (!root.isMenuKey(event))
+                                    return
+                                const row = at < 0 ? null : itemAtIndex(at)
+                                if (row)
+                                    valueMenu.openAt(row, Tokens.s8, row.height, true)
+                                else
+                                    emptyMenu.openAt(values, Tokens.s8, Tokens.s4, true)
+                            }
+                            mouseLast = false
+                            event.accepted = true
+                        }
                         boundsBehavior: Flickable.StopAtBounds
                         QQC2.ScrollBar.vertical: QQC2.ScrollBar {}
                         delegate: ValueRow {
@@ -364,7 +437,12 @@ MicaWindow {
                             nameWidth: prefs.nameWidth
                             typeWidth: prefs.typeWidth
                             selected: root.selectedValue === name
-                            onChosen: root.selectedValue = name
+                            focused: selected && values.activeFocus && !values.mouseLast
+                            onChosen: {
+                                values.mouseLast = true
+                                values.forceActiveFocus(Qt.MouseFocusReason)
+                                root.selectedValue = name
+                            }
                             onOpened: root.modify(name)
                             onMenuAsked: (x, y) => valueMenu.openAt(this, x, y)
                         }

@@ -488,6 +488,7 @@ MicaWindow {
                         { id: "small", text: i18nc("@option:radio view by", "Small icons") },
                     ]
                     delegate: QQC2.AbstractButton {
+                        id: choice
                         required property var modelData
                         readonly property bool on: prefs.viewBy === modelData.id
                         implicitWidth: label.implicitWidth + 2 * Tokens.s4
@@ -498,16 +499,23 @@ MicaWindow {
                         Accessible.role: Accessible.RadioButton
                         Accessible.name: modelData.text
                         onClicked: prefs.viewBy = modelData.id
+                        // the glossy key of a look that has one, or null
+                        readonly property var face: on && Tokens.glossy ? Tokens.face(true, true, hovered, down) : null
                         background: Rectangle {
                             radius: Tokens.radiusControl
                             color: parent.on ? Tokens.accent : parent.hovered ? Tokens.fillSubtleHover : "transparent"
+                            Loader {
+                                active: Tokens.glossy
+                                anchors.fill: parent
+                                sourceComponent: GlossFace { face: choice.face }
+                            }
                         }
                         contentItem: QQC2.Label {
                             id: label
                             horizontalAlignment: Text.AlignHCenter
                             verticalAlignment: Text.AlignVCenter
                             text: modelData.text
-                            color: parent.on ? Tokens.textOnAccent : Tokens.textPrimary
+                            color: choice.face ? choice.face.text : parent.on ? Tokens.textOnAccent : Tokens.textPrimary
                             font: Tokens.body
                         }
                     }

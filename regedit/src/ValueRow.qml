@@ -18,6 +18,8 @@ Item {
     required property string kind
 
     property bool selected: false
+    // the arrow keys are on this row
+    property bool focused: false
     property real nameWidth: 220
     property real typeWidth: 130
 
@@ -51,6 +53,8 @@ Item {
     implicitHeight: Tokens.listRowHeight
     Accessible.role: Accessible.Row
     Accessible.name: name + ", " + shownType + ", " + valueData
+    Accessible.selected: selected
+    Accessible.onPressAction: chosen()
 
     RowFace {
         anchors.fill: parent
@@ -58,6 +62,7 @@ Item {
         anchors.rightMargin: Tokens.s1
         selected: row.selected
         hovered: hover.hovered
+        focused: row.focused
     }
 
     HoverHandler { id: hover }

@@ -19,6 +19,8 @@ Item {
     required property bool current
     required property string name
     required property string kind
+    // the arrow keys are on this row
+    property bool focused: false
 
     signal chosen()
     signal menuAsked(real x, real y)
@@ -26,12 +28,18 @@ Item {
     implicitWidth: label.x + label.implicitWidth + Tokens.s4
     implicitHeight: Math.max(22, Tokens.listRowHeight - 4)
 
+    Accessible.role: Accessible.TreeItem
+    Accessible.name: name
+    Accessible.selected: current
+    Accessible.onPressAction: chosen()
+
     RowFace {
         anchors.fill: parent
         anchors.leftMargin: Tokens.s1
         anchors.rightMargin: Tokens.s1
         selected: delegateRoot.current
         hovered: hover.hovered
+        focused: delegateRoot.focused
 
         Rectangle {
             visible: delegateRoot.current

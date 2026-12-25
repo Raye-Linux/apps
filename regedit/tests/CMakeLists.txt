@@ -12,6 +12,8 @@ raye_add_qtest(locations SOURCES test_locations.cpp LIBRARIES raye-regedit-logic
 raye_add_qtest(regfile SOURCES test_regfile.cpp LIBRARIES raye-regedit-logic)
 raye_add_qtest(helperargs SOURCES test_helperargs.cpp LIBRARIES raye-regedit-logic)
 raye_add_qtest(registry SOURCES test_registry.cpp LIBRARIES raye-regedit-model)
+raye_add_qtest(windowkeys SOURCES test_windowkeys.cpp LIBRARIES raye-regedit-model Qt6::Quick)
+target_compile_definitions(raye-regedit-test-windowkeys PRIVATE SRC_DIR="${CMAKE_CURRENT_SOURCE_DIR}/../src")
 
 # dconf writes go through dconf-service, on a session bus: give it one,
 # and a config folder of its own so nobody's settings are touched
