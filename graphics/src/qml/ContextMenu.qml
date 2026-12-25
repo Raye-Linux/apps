@@ -27,9 +27,9 @@ QQC2.Popup {
     }
 
     background: Rectangle {
-        radius: Tokens.radiusOverlay
-        color: Tokens.bgTertiary
-        border.color: Tokens.strokeSurface
+        radius: Tokens.menuRadius
+        color: Tokens.menuFill.a > 0 ? Tokens.menuFill : Tokens.bgTertiary
+        border.color: Tokens.menuBorder
         border.width: 1
     }
 
@@ -67,16 +67,18 @@ QQC2.Popup {
                             menu.close()
                             entry.modelData.action()
                         }
-                        background: Rectangle {
-                            radius: Tokens.radiusControl
-                            color: parent.pressed ? Tokens.fillSubtlePressed : parent.hovered ? Tokens.fillSubtleHover : "transparent"
+                        background: RowFace {
+                            radius: Tokens.menuItemRadius
+                            hovered: parent.hovered && parent.enabled
+                            pressed: parent.pressed
+                            hoverFace: Tokens.menuFace
                         }
                         contentItem: QQC2.Label {
                             leftPadding: Tokens.s4
                             rightPadding: Tokens.s4
                             verticalAlignment: Text.AlignVCenter
                             text: parent.text
-                            color: parent.enabled ? Tokens.textPrimary : Tokens.textDisabled
+                            color: !parent.enabled ? Tokens.textDisabled : parent.hovered && Tokens.menuFace ? Tokens.menuFace.text : Tokens.textPrimary
                             font: Tokens.body
                         }
                     }

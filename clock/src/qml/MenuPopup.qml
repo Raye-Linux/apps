@@ -23,9 +23,9 @@ QQC2.Popup {
     }
 
     background: Rectangle {
-        radius: Tokens.radiusOverlay
-        color: Tokens.bgTertiary
-        border.color: Tokens.strokeSurface
+        radius: Tokens.menuRadius
+        color: Tokens.menuFill.a > 0 ? Tokens.menuFill : Tokens.bgTertiary
+        border.color: Tokens.menuBorder
         border.width: 1
     }
 
@@ -63,9 +63,11 @@ QQC2.Popup {
                             menu.close()
                             entry.modelData.action()
                         }
-                        background: Rectangle {
-                            radius: Tokens.radiusControl
-                            color: item.pressed ? Tokens.fillSubtlePressed : item.hovered ? Tokens.fillSubtleHover : "transparent"
+                        background: RowFace {
+                            radius: Tokens.menuItemRadius
+                            hovered: item.hovered && item.enabled
+                            pressed: item.pressed
+                            hoverFace: Tokens.menuFace
                         }
                         contentItem: RowLayout {
                             spacing: Tokens.s3
@@ -84,7 +86,7 @@ QQC2.Popup {
                                 Layout.fillWidth: true
                                 Layout.rightMargin: Tokens.s4
                                 text: item.text
-                                color: Tokens.textPrimary
+                                color: item.hovered && Tokens.menuFace ? Tokens.menuFace.text : Tokens.textPrimary
                                 font: Tokens.body
                                 elide: Text.ElideRight
                             }

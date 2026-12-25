@@ -72,12 +72,26 @@ MicaWindow {
     Shortcut { sequence: "Ctrl+3"; onActivated: prefs.page = 2 }
     Shortcut { sequence: "Ctrl+4"; onActivated: prefs.page = 3 }
 
+    // the pages as tabs, in the looks that have them
+    TabStrip {
+        visible: Tokens.tabsOnTop
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.margins: Tokens.s3
+        y: Tokens.sizeTitlebar - height
+        z: 1
+        titles: Tokens.tabsOnTop ? root.pages.map(page => page.text) : []
+        current: root.page
+        onChosen: index => prefs.page = index
+    }
+
     RowLayout {
         anchors.fill: parent
         spacing: 0
 
         // --- the navigation pane --------------------------------------------
         ColumnLayout {
+            visible: !Tokens.tabsOnTop
             Layout.fillHeight: true
             Layout.fillWidth: false
             Layout.preferredWidth: root.paneOpen ? 280 : 56

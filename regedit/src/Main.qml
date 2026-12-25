@@ -298,6 +298,12 @@ MicaWindow {
                     Item {
                         Layout.fillWidth: true
                         implicitHeight: Tokens.sizeControlHeight
+                        // one face under the three headings, their lines are the splitters
+                        Loader {
+                            active: Tokens.columnFace !== null
+                            anchors.fill: parent
+                            sourceComponent: ColumnFace { line: false }
+                        }
                         Repeater {
                             model: [
                                 { x: 0, w: prefs.nameWidth, text: i18nc("@title:column", "Name") },
@@ -310,7 +316,7 @@ MicaWindow {
                                 x: modelData.x + (index === 0 ? Tokens.s4 + 16 + Tokens.s3 : 0)
                                 anchors.verticalCenter: parent.verticalCenter
                                 text: modelData.text
-                                color: Tokens.textSecondary
+                                color: Tokens.columnFace ? Tokens.columnFace.text : Tokens.textSecondary
                                 font: Tokens.caption
                             }
                         }
@@ -322,7 +328,7 @@ MicaWindow {
                                 width: 1
                                 height: parent.height - Tokens.s4
                                 anchors.verticalCenter: parent.verticalCenter
-                                color: Tokens.strokeDivider
+                                color: Tokens.columnLine
                                 MouseArea {
                                     anchors.fill: parent
                                     anchors.margins: -4

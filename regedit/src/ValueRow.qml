@@ -48,16 +48,16 @@ Item {
         : kind === "List" || type === "as" ? "list"
         : type === "b" ? "yesno" : "number"
 
-    implicitHeight: Tokens.sizeTreeItem
+    implicitHeight: Tokens.listRowHeight
     Accessible.role: Accessible.Row
     Accessible.name: name + ", " + shownType + ", " + valueData
 
-    Rectangle {
+    RowFace {
         anchors.fill: parent
         anchors.leftMargin: Tokens.s1
         anchors.rightMargin: Tokens.s1
-        radius: Tokens.radiusControl
-        color: row.selected ? Tokens.fillSubtleSelected : hover.hovered ? Tokens.fillSubtleHover : "transparent"
+        selected: row.selected
+        hovered: hover.hovered
     }
 
     HoverHandler { id: hover }

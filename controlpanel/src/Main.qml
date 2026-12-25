@@ -296,18 +296,17 @@ MicaWindow {
                                 Accessible.role: Accessible.Link
                                 Accessible.name: modelData.name
                                 onClicked: root.go(modelData.id)
-                                background: Rectangle {
-                                    radius: Tokens.radiusControl
-                                    color: nav.current ? Tokens.fillSubtleSelected
-                                         : nav.hovered ? Tokens.fillSubtleHover : "transparent"
+                                background: RowFace {
+                                    selected: nav.current
+                                    hovered: nav.hovered
                                     // the accent mark of the place we are in
                                     Rectangle {
                                         visible: nav.current
                                         anchors.left: parent.left
                                         anchors.verticalCenter: parent.verticalCenter
-                                        width: 3
-                                        height: 16
-                                        radius: 1.5
+                                        width: Tokens.sizePillWidth
+                                        height: Tokens.sizePillHeight
+                                        radius: Tokens.radiusNavPill
                                         color: Tokens.accent
                                     }
                                     FocusRing { anchors.fill: parent; visible: nav.visualFocus }

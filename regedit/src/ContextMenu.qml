@@ -27,9 +27,9 @@ QQC2.Popup {
     }
 
     background: Rectangle {
-        radius: Tokens.radiusOverlay
-        color: Tokens.bgTertiary
-        border.color: Tokens.strokeSurface
+        radius: Tokens.menuRadius
+        color: Tokens.menuFill.a > 0 ? Tokens.menuFill : Tokens.bgTertiary
+        border.color: Tokens.menuBorder
         border.width: 1
     }
 
@@ -59,6 +59,7 @@ QQC2.Popup {
                 Component {
                     id: choice
                     QQC2.AbstractButton {
+                        id: item
                         implicitHeight: Tokens.sizeMenuItem
                         enabled: entry.modelData.enabled !== false
                         hoverEnabled: true
@@ -67,9 +68,11 @@ QQC2.Popup {
                             menu.close()
                             entry.modelData.action()
                         }
-                        background: Rectangle {
-                            radius: Tokens.radiusControl
-                            color: parent.pressed ? Tokens.fillSubtlePressed : parent.hovered ? Tokens.fillSubtleHover : "transparent"
+                        background: RowFace {
+                            radius: Tokens.menuItemRadius
+                            hovered: parent.hovered && parent.enabled
+                            pressed: parent.pressed
+                            hoverFace: Tokens.menuFace
                         }
                         contentItem: RowLayout {
                             spacing: Tokens.s7
@@ -78,7 +81,7 @@ QQC2.Popup {
                                 leftPadding: Tokens.s4
                                 verticalAlignment: Text.AlignVCenter
                                 text: entry.modelData.text
-                                color: entry.modelData.enabled !== false ? Tokens.textPrimary : Tokens.textDisabled
+                                color: !item.enabled ? Tokens.textDisabled : item.hovered && Tokens.menuFace ? Tokens.menuFace.text : Tokens.textPrimary
                                 font: Tokens.body
                             }
                             QQC2.Label {

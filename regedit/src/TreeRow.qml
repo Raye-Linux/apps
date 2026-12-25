@@ -24,14 +24,14 @@ Item {
     signal menuAsked(real x, real y)
 
     implicitWidth: label.x + label.implicitWidth + Tokens.s4
-    implicitHeight: Tokens.sizeTreeItem - 4
+    implicitHeight: Math.max(22, Tokens.listRowHeight - 4)
 
-    Rectangle {
+    RowFace {
         anchors.fill: parent
         anchors.leftMargin: Tokens.s1
         anchors.rightMargin: Tokens.s1
-        radius: Tokens.radiusControl
-        color: delegateRoot.current ? Tokens.fillSubtleSelected : hover.hovered ? Tokens.fillSubtleHover : "transparent"
+        selected: delegateRoot.current
+        hovered: hover.hovered
 
         Rectangle {
             visible: delegateRoot.current
