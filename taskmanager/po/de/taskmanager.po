@@ -727,7 +727,7 @@ msgstr "Die Seite, auf der der Task-Manager geöffnet wird."
 
 msgctxt "@label"
 msgid "Real time update speed"
-msgstr "Echtzeit-Aktualisierungsgeschwindigkeit"
+msgstr "Aktualisierungsrate"
 
 msgctxt "@info"
 msgid "How often the figures are read. Slower uses less of the processor."
@@ -771,7 +771,7 @@ msgstr "Aktivieren"
 
 msgctxt "@title:column"
 msgid "Startup impact"
-msgstr "Startauswirkungen"
+msgstr "Auswirkung auf den Systemstart"
 
 msgctxt "@info:status starts at sign-in"
 msgid "Enabled"

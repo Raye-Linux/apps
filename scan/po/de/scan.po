@@ -22,7 +22,7 @@ msgstr "Der Scan wurde abgebrochen."
 
 msgctxt "@info"
 msgid "The scanner didn't accept those settings. Try another resolution."
-msgstr "Der Scanner hat diese Einstellungen nicht angenommen. Versuchen Sie eine andere Auflösung."
+msgstr "Der Scanner hat diese Einstellungen nicht akzeptiert. Wählen Sie eine andere Auflösung."
 
 msgctxt "@info"
 msgid "The scanner stopped answering. Check that it is on and connected."

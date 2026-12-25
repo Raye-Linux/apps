@@ -162,7 +162,7 @@ msgstr "Center für erleichterte Bedienung"
 
 msgctxt "@info"
 msgid "Make your PC easier to see, hear and use"
-msgstr "Den PC leichter sehen, hören und bedienen"
+msgstr "Anzeige und Ton anpassen, Bedienung erleichtern"
 
 msgctxt "@title Control Panel item"
 msgid "Email Accounts"
