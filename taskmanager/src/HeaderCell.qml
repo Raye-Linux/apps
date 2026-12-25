@@ -23,7 +23,11 @@ QQC2.AbstractButton {
     signal sortRequested(string column, bool descending)
 
     readonly property bool sorted: column !== "" && sortColumn === column
-    implicitHeight: Tokens.sizeListItem + (total !== "" ? Tokens.s5 : 0)
+    // a look with a line at the bottom of the window has the totals there
+    readonly property bool totalShown: total !== "" && Tokens.statusHeight === 0
+    readonly property var face: background.face
+    implicitHeight: face ? Math.max(Tokens.sizeControlCompact, implicitContentHeight + Tokens.s3)
+                         : Tokens.sizeListItem + (totalShown ? Tokens.s5 : 0)
     hoverEnabled: true
     Accessible.name: text
 
@@ -33,24 +37,13 @@ QQC2.AbstractButton {
         sortRequested(column, sorted ? !sortDescending : first)
     }
 
-    background: Rectangle {
-        color: cell.pressed ? Tokens.fillSubtlePressed : cell.hovered ? Tokens.fillSubtleHover : "transparent"
-        Rectangle {
-            anchors.right: parent.right
-            anchors.top: parent.top
-            anchors.bottom: parent.bottom
-            anchors.topMargin: Tokens.s3
-            anchors.bottomMargin: Tokens.s3
-            width: 1
-            color: Tokens.strokeDivider
-        }
-    }
+    background: ColumnFace { hovered: cell.hovered && cell.enabled; pressed: cell.pressed }
 
     contentItem: ColumnLayout {
         spacing: 0
         QQC2.Label {
             Layout.fillWidth: true
-            visible: cell.total !== ""
+            visible: cell.totalShown
             horizontalAlignment: cell.alignRight ? Text.AlignRight : Text.AlignLeft
             text: cell.total
             color: cell.busy ? Tokens.statusCaution : Tokens.textPrimary
@@ -64,7 +57,7 @@ QQC2.AbstractButton {
                 Layout.fillWidth: !cell.alignRight
                 elide: Text.ElideRight
                 text: cell.text
-                color: cell.sorted ? Tokens.textPrimary : Tokens.textSecondary
+                color: cell.face ? cell.face.text : cell.sorted ? Tokens.textPrimary : Tokens.textSecondary
                 font: Tokens.caption
             }
             Glyph {

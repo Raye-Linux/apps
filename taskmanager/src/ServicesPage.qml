@@ -118,7 +118,20 @@ Item {
 
                 ListView {
                     id: serviceList
-                    WheelScroll { target: serviceList }
+                    WheelScroll { target: serviceList; keyNavigationEnabled: false }
+                    activeFocusOnTab: true
+                    Accessible.role: Accessible.List
+                    Keys.onPressed: event => rowKeys.press(event)
+                    RowKeys {
+                        id: rowKeys
+                        view: serviceList
+                        isChosen: row => row.unit === page.currentUnit
+                        choose: row => {
+                            page.currentUnit = row.unit
+                            page.currentName = row.name
+                            page.currentState = row.state
+                        }
+                    }
                     Layout.fillWidth: true
                     Layout.fillHeight: true
                     clip: true
@@ -137,12 +150,13 @@ Item {
                         required property string startup
                         required property bool busy
                         width: ListView.view.width - Tokens.s3
-                        height: Tokens.sizeTreeItem
-                        Rectangle {
+                        height: Tokens.listRowHeight
+                        RowFace {
                             anchors.fill: parent
                             anchors.margins: 1
-                            radius: Tokens.radiusControl
-                            color: page.currentUnit === row.unit ? Tokens.fillSubtleSelected : hover.hovered ? Tokens.fillSubtleHover : "transparent"
+                            selected: page.currentUnit === row.unit
+                            hovered: hover.hovered
+                            focused: selected && rowKeys.shown
                         }
                         HoverHandler { id: hover }
                         TapHandler {
@@ -151,6 +165,7 @@ Item {
                                 page.currentUnit = row.unit
                                 page.currentName = row.name
                                 page.currentState = row.state
+                                rowKeys.byMouse()
                                 if (button === Qt.RightButton)
                                     menu.openAt(row, point.position.x, point.position.y)
                             }

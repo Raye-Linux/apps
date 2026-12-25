@@ -16,11 +16,18 @@ QQC2.AbstractButton {
     implicitHeight: Tokens.sizeControlHeight
     implicitWidth: row.implicitWidth + 2 * Tokens.s4
     hoverEnabled: true
-    opacity: enabled ? 1 : 0.45
+    opacity: enabled || face ? 1 : 0.45
     Accessible.name: text
+
+    readonly property var face: Tokens.glossy ? Tokens.face(false, enabled, hovered, pressed) : null
 
     background: Rectangle {
         radius: Tokens.radiusControl
+        Loader {
+            active: Tokens.glossy
+            anchors.fill: parent
+            sourceComponent: GlossFace { face: button.face }
+        }
         color: button.pressed ? Tokens.fillSubtlePressed : button.hovered ? Tokens.fillSubtleHover : "transparent"
         FocusRing {
             anchors.fill: parent
@@ -36,11 +43,11 @@ QQC2.AbstractButton {
             Glyph {
                 visible: button.glyph !== ""
                 kind: button.glyph
-                color: Tokens.textPrimary
+                color: button.face ? button.face.text : Tokens.textPrimary
             }
             QQC2.Label {
                 text: button.text
-                color: Tokens.textPrimary
+                color: button.face ? button.face.text : Tokens.textPrimary
                 font: Tokens.body
             }
         }

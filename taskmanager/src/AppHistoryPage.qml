@@ -78,7 +78,7 @@ Item {
                         required property real cpuTime
                         readonly property bool shown: kind === "app"
                         width: ListView.view.width
-                        height: shown ? 40 : 0
+                        height: shown ? 8 + Tokens.listRowHeight : 0
                         visible: shown
                         RowLayout {
                             anchors.fill: parent

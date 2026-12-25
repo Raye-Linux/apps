@@ -92,7 +92,20 @@ Item {
 
                 ListView {
                     id: list
-                    WheelScroll { target: list }
+                    WheelScroll { target: list; keyNavigationEnabled: false }
+                    activeFocusOnTab: true
+                    Accessible.role: Accessible.List
+                    Keys.onPressed: event => rowKeys.press(event)
+                    RowKeys {
+                        id: rowKeys
+                        view: list
+                        isChosen: row => row.index === page.currentRow
+                        choose: row => {
+                            page.currentRow = row.index
+                            page.currentEnabled = row.startsAtSignIn
+                            page.currentName = row.name
+                        }
+                    }
                     Layout.fillWidth: true
                     Layout.fillHeight: true
                     clip: true
@@ -109,14 +122,15 @@ Item {
                         required property int impact
                         readonly property bool shown: page.search === "" || name.toLowerCase().includes(page.search.toLowerCase())
                         width: ListView.view.width
-                        height: shown ? Tokens.sizeListItem : 0
+                        height: shown ? Tokens.sizeListItem - Tokens.sizeTreeItem + Tokens.listRowHeight : 0
                         visible: shown
 
-                        Rectangle {
+                        RowFace {
                             anchors.fill: parent
                             anchors.margins: 1
-                            radius: Tokens.radiusControl
-                            color: page.currentRow === row.index ? Tokens.fillSubtleSelected : hover.hovered ? Tokens.fillSubtleHover : "transparent"
+                            selected: page.currentRow === row.index
+                            hovered: hover.hovered
+                            focused: selected && rowKeys.shown
                         }
                         HoverHandler { id: hover }
                         TapHandler {
@@ -125,6 +139,7 @@ Item {
                                 page.currentRow = row.index
                                 page.currentEnabled = row.startsAtSignIn
                                 page.currentName = row.name
+                                rowKeys.byMouse()
                                 if (button === Qt.RightButton)
                                     menu.openAt(row, point.position.x, point.position.y)
                             }

@@ -15,6 +15,10 @@ Canvas {
     property color color: Tokens.accent
     property bool grid: true
     property bool framed: true
+    // a look may bring its own graph: a dark face, a grid of its own colour
+    // and a bare line
+    readonly property var own: Tokens.graphFace
+    onOwnChanged: requestPaint()
 
     renderStrategy: Canvas.Cooperative
     onValuesChanged: if (visible) requestPaint()
@@ -25,13 +29,18 @@ Canvas {
         const c = getContext("2d")
         c.reset()
         const w = width, h = height
+        const own = graph.own
+        if (own) {
+            c.fillStyle = own.fill
+            c.fillRect(0, 0, w, h)
+        }
         if (graph.framed) {
-            c.strokeStyle = Qt.alpha(graph.color, 0.55)
+            c.strokeStyle = own ? own.border : Qt.alpha(graph.color, 0.55)
             c.lineWidth = 1
             c.strokeRect(0.5, 0.5, w - 1, h - 1)
         }
         if (graph.grid) {
-            c.strokeStyle = Qt.alpha(graph.color, 0.14)
+            c.strokeStyle = own ? own.grid : Qt.alpha(graph.color, 0.14)
             c.beginPath()
             for (let i = 1; i < 10; ++i) {
                 const y = Math.round(h * i / 10) + 0.5
@@ -55,14 +64,15 @@ Canvas {
         c.lineTo(w - 1, h - 1)
         c.closePath()
         c.fillStyle = Qt.alpha(graph.color, 0.16)
-        c.fill()
+        if (!own)
+            c.fill()
         c.beginPath()
         for (let i = 0; i < v.length; ++i) {
             const x = 1 + i * step
             const y = h - 1 - Math.min(v[i], max) / max * (h - 2)
             if (i === 0) c.moveTo(x, y); else c.lineTo(x, y)
         }
-        c.strokeStyle = graph.color
+        c.strokeStyle = own ? own.line : graph.color
         c.lineWidth = 1.5
         c.stroke()
     }

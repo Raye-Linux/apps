@@ -130,7 +130,22 @@ Item {
 
                 ListView {
                     id: list
-                    WheelScroll { target: list }
+                    WheelScroll { target: list; keyNavigationEnabled: false }
+                    activeFocusOnTab: true
+                    Accessible.role: Accessible.List
+                    Keys.onPressed: event => rowKeys.press(event)
+                    Keys.onDeletePressed: if (page.currentPid > 0) page.endTask(false)
+                    RowKeys {
+                        id: rowKeys
+                        view: list
+                        isChosen: row => row.pid === page.currentPid
+                        choose: row => {
+                            page.currentPid = row.pid
+                            page.currentName = row.name
+                            page.currentPriority = row.priority
+                            page.currentIsEfficient = row.efficiency
+                        }
+                    }
                     Layout.fillWidth: true
                     Layout.fillHeight: true
                     clip: true
@@ -152,13 +167,14 @@ Item {
                         required property int priority
                         required property bool efficiency
                         width: ListView.view.width - Tokens.s3
-                        height: Tokens.sizeTreeItem
+                        height: Tokens.listRowHeight
 
-                        Rectangle {
+                        RowFace {
                             anchors.fill: parent
                             anchors.margins: 1
-                            radius: Tokens.radiusControl
-                            color: page.currentPid === row.pid ? Tokens.fillSubtleSelected : hover.hovered ? Tokens.fillSubtleHover : "transparent"
+                            selected: page.currentPid === row.pid
+                            hovered: hover.hovered
+                            focused: selected && rowKeys.shown
                         }
                         HoverHandler { id: hover }
                         TapHandler {
@@ -168,6 +184,7 @@ Item {
                                 page.currentName = row.name
                                 page.currentPriority = row.priority
                                 page.currentIsEfficient = row.efficiency
+                                rowKeys.byMouse()
                                 if (button === Qt.RightButton)
                                     menu.openAt(row, point.position.x, point.position.y)
                             }

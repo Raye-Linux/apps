@@ -50,6 +50,7 @@ qt_add_qml_module(raye-taskmanager
         RunTaskSheet.qml
         ProcessesPage.qml
         GroupRow.qml
+        RowKeys.qml
         PerformancePage.qml
         StartupPage.qml
         UsersPage.qml

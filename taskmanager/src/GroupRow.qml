@@ -39,15 +39,24 @@ Item {
     signal menuRequested(real x, real y)
 
     readonly property bool heading: kind === "header"
-    implicitHeight: heading ? Tokens.sizeListItem : Tokens.sizeTreeItem
+    implicitHeight: heading ? Tokens.sizeListItem - Tokens.sizeTreeItem + Tokens.listRowHeight : Tokens.listRowHeight
+    // a look with real column headings has a plain list: no tint in the figures
+    readonly property bool plain: Tokens.columnFace !== null
+    property bool focused: false
 
-    Rectangle {
+    Accessible.role: heading ? Accessible.Heading : Accessible.ListItem
+    Accessible.name: heading ? headingText.text : nameText.text
+    Accessible.selected: selected
+    Accessible.onPressAction: if (!heading) clicked()
+
+    RowFace {
         anchors.fill: parent
         anchors.topMargin: 1
         anchors.bottomMargin: 1
         visible: !row.heading
-        radius: Tokens.radiusControl
-        color: row.selected ? Tokens.fillSubtleSelected : hover.hovered ? Tokens.fillSubtleHover : "transparent"
+        selected: row.selected
+        hovered: hover.hovered
+        focused: row.focused
         Behavior on color { ColorAnimation { duration: Tokens.durationFaster } }
     }
 
@@ -65,6 +74,7 @@ Item {
     }
 
     QQC2.Label {
+        id: headingText
         visible: row.heading
         anchors.left: parent.left
         anchors.leftMargin: Tokens.s3
@@ -108,6 +118,7 @@ Item {
         }
 
         QQC2.Label {
+            id: nameText
             Layout.fillWidth: true
             Layout.leftMargin: Tokens.s3
             elide: Text.ElideRight
@@ -169,7 +180,7 @@ Item {
         Layout.fillHeight: true
         Layout.topMargin: 1
         Layout.bottomMargin: 1
-        color: Qt.alpha(Tokens.accent, Math.min(0.32, Math.max(0, heat) * 0.32))
+        color: row.plain ? "transparent" : Qt.alpha(Tokens.accent, Math.min(0.32, Math.max(0, heat) * 0.32))
         QQC2.Label {
             id: label
             anchors.fill: parent

@@ -190,7 +190,22 @@ Item {
 
                 ListView {
                     id: list
-                    WheelScroll { target: list }
+                    WheelScroll { target: list; keyNavigationEnabled: false }
+                    activeFocusOnTab: true
+                    Accessible.role: Accessible.List
+                    Accessible.name: heading.text
+                    Keys.onPressed: event => rowKeys.press(event)
+                    Keys.onDeletePressed: if (page.currentPid > 0) page.endTask(false)
+                    // the processes of an app, shown and hidden
+                    Keys.onLeftPressed: page.unfold(false)
+                    Keys.onRightPressed: page.unfold(true)
+                    RowKeys {
+                        id: rowKeys
+                        view: list
+                        canChoose: row => !row.heading
+                        isChosen: row => row.key === page.currentKey
+                        choose: row => page.select(row.key, row.kind, row.pid, row.pids, row.name, row.efficiency)
+                    }
                     Layout.fillWidth: true
                     Layout.fillHeight: true
                     clip: true
@@ -205,8 +220,12 @@ Item {
                         statusWidth: page.statusWidth
                         figureWidth: page.figureWidth
                         selected: page.currentKey === key
+                        focused: selected && rowKeys.shown
                         required property var pids
-                        onClicked: page.select(key, kind, pid, pids, name, efficiency)
+                        onClicked: {
+                            page.select(key, kind, pid, pids, name, efficiency)
+                            rowKeys.byMouse()
+                        }
                         onToggled: groups.toggle(key)
                         onMenuRequested: (x, y) => menu.openAt(groupRow, x, y)
                     }
@@ -240,6 +259,12 @@ Item {
     function sortBy(column, descending) {
         groups.sortColumn = column
         groups.sortDescending = descending
+    }
+
+    function unfold(open) {
+        const row = list.itemAtIndex(rowKeys.chosenIndex())
+        if (row && row.kind === "app" && row.count > 1 && row.expanded !== open)
+            groups.toggle(row.key)
     }
 
     function select(key, kind, pid, pids, name, efficient) {
