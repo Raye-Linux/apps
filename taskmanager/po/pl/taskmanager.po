@@ -889,3 +889,23 @@ msgstr "Czas procesora zużyty przez aktualnie otwarte aplikacje od momentu ich 
 msgctxt "@title:column processor time used"
 msgid "CPU time"
 msgstr "Czas CPU"
+
+msgctxt "@info:status a count"
+msgid "Processes: %1"
+msgstr "Procesy: %1"
+
+msgctxt "@info:status a share of the processor"
+msgid "CPU usage: %1"
+msgstr "Użycie procesora: %1"
+
+msgctxt "@info:status a share of the memory"
+msgid "Memory in use: %1"
+msgstr "Pamięć w użyciu: %1"
+
+msgctxt "@action:button show the open apps alone, in a small window"
+msgid "Fewer details"
+msgstr "Mniej szczegółów"
+
+msgctxt "@action:button show the full window"
+msgid "More details"
+msgstr "Więcej szczegółów"
