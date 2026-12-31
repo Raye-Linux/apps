@@ -1,3 +1,10 @@
+raye-apps (1.1.1) resolute; urgency=medium
+
+  * Task Manager: ending a program now always ends the one you chose, also when it closes by itself at the same moment. Thanks to Navefox.
+  * Russian and Ukrainian texts for more of the Raye apps.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Thu, 31 Dec 2026 18:10:00 +0000
+
 raye-apps (1.1.1~dev1) resolute; urgency=medium
 
   * Task Manager: bind end-task signals to the verified process with pidfds.
