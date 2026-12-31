@@ -1,0 +1,958 @@
+# Polish translation by FlatronTech (Ender's Tech) :D
+msgid ""
+msgstr ""
+"Project-Id-Version: controlpanel\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "@title Control Panel category"
+msgid "System and Security"
+msgstr "System i zabezpieczenia"
+
+msgctxt "@action:button"
+msgid "Review your computer's status"
+msgstr "Sprawdź stan komputera"
+
+msgctxt "@action:button"
+msgid "Restore your PC to an earlier state"
+msgstr "Przywróć komputer do wcześniejszego stanu"
+
+msgctxt "@action:button"
+msgid "Fix common problems"
+msgstr "Rozwiąż typowe problemy"
+
+msgctxt "@title Control Panel category"
+msgid "Network and Internet"
+msgstr "Sieć i internet"
+
+msgctxt "@action:button"
+msgid "Connect to a Wi-Fi network"
+msgstr "Połącz z siecią Wi-Fi"
+
+msgctxt "@title Control Panel category"
+msgid "Hardware and Sound"
+msgstr "Sprzęt i dźwięk"
+
+msgctxt "@action:button"
+msgid "View devices and printers"
+msgstr "Wyświetl urządzenia i drukarki"
+
+msgctxt "@action:button"
+msgid "Add a device"
+msgstr "Dodaj urządzenie"
+
+msgctxt "@action:button"
+msgid "Change sound settings"
+msgstr "Zmień ustawienia dźwięku"
+
+msgctxt "@title Control Panel category"
+msgid "Programs"
+msgstr "Programy"
+
+msgctxt "@action:button"
+msgid "Uninstall a program"
+msgstr "Odinstaluj program"
+
+msgctxt "@action:button"
+msgid "Choose default apps"
+msgstr "Wybierz domyślne aplikacje"
+
+msgctxt "@title Control Panel category"
+msgid "User Accounts"
+msgstr "Konta użytkowników"
+
+msgctxt "@action:button"
+msgid "Change account type"
+msgstr "Zmień typ konta"
+
+msgctxt "@action:button"
+msgid "Change your picture or name"
+msgstr "Zmień obraz lub nazwę"
+
+msgctxt "@title Control Panel category"
+msgid "Appearance and Personalization"
+msgstr "Wygląd i personalizacja"
+
+msgctxt "@action:button"
+msgid "Change the background"
+msgstr "Zmień tło"
+
+msgctxt "@action:button"
+msgid "Choose colors"
+msgstr "Wybierz kolory"
+
+msgctxt "@title Control Panel category"
+msgid "Clock and Region"
+msgstr "Zegar i region"
+
+msgctxt "@action:button"
+msgid "Set the time and date"
+msgstr "Ustaw godzinę i datę"
+
+msgctxt "@action:button"
+msgid "Change date, time or number formats"
+msgstr "Zmień formaty daty, godziny lub liczb"
+
+msgctxt "@title Control Panel category"
+msgid "Ease of Access"
+msgstr "Ułatwienia dostępu"
+
+msgctxt "@action:button"
+msgid "Make text bigger"
+msgstr "Powiększ tekst"
+
+msgctxt "@action:button"
+msgid "Optimize visual display"
+msgstr "Zoptymalizuj obraz"
+
+msgctxt "@title Control Panel item"
+msgid "AutoPlay"
+msgstr "Autoodtwarzanie"
+
+msgctxt "@info"
+msgid "What happens when you plug in a drive or a phone"
+msgstr "Co się dzieje po podłączeniu dysku lub telefonu"
+
+msgctxt "@title Control Panel item"
+msgid "Bluetooth Devices"
+msgstr "Urządzenia Bluetooth"
+
+msgctxt "@info"
+msgid "Pair headphones, mice and phones"
+msgstr "Paruj słuchawki, myszy i telefony"
+
+msgctxt "@title Control Panel item"
+msgid "Date and Time"
+msgstr "Data i godzina"
+
+msgctxt "@info"
+msgid "Set the date, the time and the time zone"
+msgstr "Ustaw datę, godzinę i strefę czasową"
+
+msgctxt "@title Control Panel item"
+msgid "Default Programs"
+msgstr "Programy domyślne"
+
+msgctxt "@info"
+msgid "Which app opens your files and links"
+msgstr "Która aplikacja otwiera Twoje pliki i linki"
+
+msgctxt "@title Control Panel item"
+msgid "Device Manager"
+msgstr "Menedżer urządzeń"
+
+msgctxt "@info"
+msgid "The hardware inside this PC and its drivers"
+msgstr "Sprzęt wewnątrz tego komputera i jego sterowniki"
+
+msgctxt "@title Control Panel item"
+msgid "Devices and Printers"
+msgstr "Urządzenia i drukarki"
+
+msgctxt "@info"
+msgid "Printers, scanners and other devices"
+msgstr "Drukarki, skanery i inne urządzenia"
+
+msgctxt "@title Control Panel item"
+msgid "Ease of Access Center"
+msgstr "Centrum ułatwień dostępu"
+
+msgctxt "@info"
+msgid "Make your PC easier to see, hear and use"
+msgstr "Ułatw korzystanie z komputera osobom z różnymi potrzebami"
+
+msgctxt "@title Control Panel item"
+msgid "Email Accounts"
+msgstr "Konta e-mail"
+
+msgctxt "@info"
+msgid "The accounts your apps use for mail and calendars"
+msgstr "Konta używane przez aplikacje do poczty i kalendarzy"
+
+msgctxt "@title Control Panel item"
+msgid "Fonts"
+msgstr "Czcionki"
+
+msgctxt "@info"
+msgid "See, add and remove fonts"
+msgstr "Przeglądaj, dodawaj i usuwaj czcionki"
+
+msgctxt "@title Control Panel item"
+msgid "Indexing Options"
+msgstr "Opcje indeksowania"
+
+msgctxt "@info"
+msgid "Where search looks for your files"
+msgstr "Gdzie wyszukiwarka szuka Twoich plików"
+
+msgctxt "@title Control Panel item"
+msgid "Internet Options"
+msgstr "Opcje internetowe"
+
+msgctxt "@info"
+msgid "Proxy server for your connection"
+msgstr "Serwer proxy dla Twojego połączenia"
+
+msgctxt "@title Control Panel item"
+msgid "Keyboard"
+msgstr "Klawiatura"
+
+msgctxt "@info"
+msgid "Layouts, repeat speed and typing help"
+msgstr "Układy, szybkość powtarzania i pomoc przy pisaniu"
+
+msgctxt "@title Control Panel item"
+msgid "Mouse"
+msgstr "Mysz"
+
+msgctxt "@info"
+msgid "Buttons, pointer speed and scrolling"
+msgstr "Przyciski, szybkość wskaźnika i przewijanie"
+
+msgctxt "@title Control Panel item"
+msgid "Network and Sharing Center"
+msgstr "Centrum sieci i udostępniania"
+
+msgctxt "@info"
+msgid "Your connections and how they are set up"
+msgstr "Twoje połączenia i ich konfiguracja"
+
+msgctxt "@title Control Panel item"
+msgid "Personalization"
+msgstr "Personalizacja"
+
+msgctxt "@info"
+msgid "Background, colors, themes and lock screen"
+msgstr "Tło, kolory, motywy i ekran blokady"
+
+msgctxt "@title Control Panel item"
+msgid "Phone"
+msgstr "Telefon"
+
+msgctxt "@info"
+msgid "Link your phone to this PC"
+msgstr "Połącz swój telefon z tym komputerem"
+
+msgctxt "@title Control Panel item"
+msgid "Power Options"
+msgstr "Opcje zasilania"
+
+msgctxt "@info"
+msgid "Sleep, screen off and energy saver"
+msgstr "Uśpienie, wyłączanie ekranu i oszczędzanie energii"
+
+msgctxt "@title Control Panel item"
+msgid "Programs and Features"
+msgstr "Programy i funkcje"
+
+msgctxt "@info"
+msgid "Uninstall or change a program"
+msgstr "Odinstaluj lub zmień program"
+
+msgctxt "@title Control Panel item"
+msgid "Recovery"
+msgstr "Odzyskiwanie"
+
+msgctxt "@title Control Panel item"
+msgid "Region"
+msgstr "Region"
+
+msgctxt "@info"
+msgid "Language, formats and region"
+msgstr "Język, formaty i region"
+
+msgctxt "@title Control Panel item"
+msgid "Remote Desktop"
+msgstr "Pulpit zdalny"
+
+msgctxt "@info"
+msgid "Let another PC show and use this one"
+msgstr "Pozwól innemu komputerowi wyświetlać i obsługiwać ten"
+
+msgctxt "@title Control Panel item"
+msgid "Raye Update"
+msgstr "Raye Update"
+
+msgctxt "@info"
+msgid "Updates for Raye and your apps"
+msgstr "Aktualizacje dla Raye i Twoich aplikacji"
+
+msgctxt "@title Control Panel item"
+msgid "Security and Maintenance"
+msgstr "Zabezpieczenia i konserwacja"
+
+msgctxt "@info"
+msgid "Secure Boot, encryption and protection status"
+msgstr "Bezpieczny rozruch, szyfrowanie i stan ochrony"
+
+msgctxt "@title Control Panel item"
+msgid "Virus and Threat Protection"
+msgstr "Ochrona przed wirusami i zagrożeniami"
+
+msgctxt "@title Control Panel item"
+msgid "Sound"
+msgstr "Dźwięk"
+
+msgctxt "@info"
+msgid "Speakers, microphones and volume"
+msgstr "Głośniki, mikrofony i głośność"
+
+msgctxt "@title Control Panel item"
+msgid "Startup Apps"
+msgstr "Aplikacje startowe"
+
+msgctxt "@info"
+msgid "Apps that start when you sign in"
+msgstr "Aplikacje uruchamiane przy logowaniu"
+
+msgctxt "@title Control Panel item"
+msgid "Storage"
+msgstr "Pamięć masowa"
+
+msgctxt "@info"
+msgid "Free up space and see what uses it"
+msgstr "Zwolnij miejsce i sprawdź, co je zajmuje"
+
+msgctxt "@title Control Panel item"
+msgid "System"
+msgstr "System"
+
+msgctxt "@info"
+msgid "The name of this PC, its processor and memory"
+msgstr "Nazwa tego komputera, jego procesor i pamięć"
+
+msgctxt "@title Control Panel item"
+msgid "Taskbar and Navigation"
+msgstr "Pasek zadań i nawigacja"
+
+msgctxt "@info"
+msgid "Pinned apps, alignment and the system tray"
+msgstr "Przypięte aplikacje, wyrównanie i zasobnik systemowy"
+
+msgctxt "@title Control Panel item"
+msgid "Troubleshooting"
+msgstr "Rozwiązywanie problemów"
+
+msgctxt "@info"
+msgid "Find and fix common problems"
+msgstr "Znajdź i napraw typowe problemy"
+
+msgctxt "@title Control Panel item"
+msgid "User Accounts"
+msgstr "Konta użytkowników"
+
+msgctxt "@info"
+msgid "Add people and change their account type"
+msgstr "Dodawaj użytkowników i zmieniaj typ ich kont"
+
+msgctxt "@title Control Panel item"
+msgid "Sign-in Options"
+msgstr "Opcje logowania"
+
+msgctxt "@title Control Panel item"
+msgid "Windows Programs"
+msgstr "Programy Windows"
+
+msgctxt "@info"
+msgid "The Windows programs you have run on this PC"
+msgstr "Programy Windows uruchamiane na tym komputerze"
+
+msgctxt "@title tool"
+msgid "Task Manager"
+msgstr "Menedżer zadań"
+
+msgctxt "@info"
+msgid "Running apps, performance, startup apps and services"
+msgstr "Uruchomione aplikacje, wydajność, aplikacje startowe i usługi"
+
+msgctxt "@title tool"
+msgid "Registry Editor"
+msgstr "Edytor rejestru"
+
+msgctxt "@info"
+msgid "See and change the settings files of apps and of the system"
+msgstr "Przeglądaj i zmieniaj pliki ustawień aplikacji i systemu"
+
+msgctxt "@title tool"
+msgid "System Information"
+msgstr "Informacje o systemie"
+
+msgctxt "@info"
+msgid "Processor, memory, graphics and drives of this PC"
+msgstr "Procesor, pamięć, grafika i dyski tego komputera"
+
+msgctxt "@title tool"
+msgid "Disk Management"
+msgstr "Zarządzanie dyskami"
+
+msgctxt "@info"
+msgid "Drives and partitions"
+msgstr "Dyski i partycje"
+
+msgctxt "@title tool"
+msgid "Event Viewer"
+msgstr "Podgląd zdarzeń"
+
+msgctxt "@info"
+msgid "What the system has written in its logs"
+msgstr "Co system zapisał w swoich dziennikach"
+
+msgctxt "@title tool"
+msgid "Terminal"
+msgstr "Terminal"
+
+msgctxt "@info"
+msgid "Type commands"
+msgstr "Wpisuj polecenia"
+
+msgid "Control Panel"
+msgstr "Panel sterowania"
+
+msgctxt "@action:button"
+msgid "Back"
+msgstr "Wstecz"
+
+msgctxt "@title"
+msgid "All Control Panel Items"
+msgstr "Wszystkie elementy Panelu sterowania"
+
+msgctxt "@info:placeholder"
+msgid "Search Control Panel"
+msgstr "Szukaj w Panelu sterowania"
+
+msgctxt "@title"
+msgid "Adjust your computer's settings"
+msgstr "Dostosuj ustawienia komputera"
+
+msgctxt "@title"
+msgid "Search results"
+msgstr "Wyniki wyszukiwania"
+
+msgid "No items match your search."
+msgstr "Żadne elementy nie pasują do wyszukiwania."
+
+msgctxt "@label followed by Category, Large icons, Small icons"
+msgid "View by:"
+msgstr "Widok według:"
+
+msgctxt "@option:radio view by"
+msgid "Category"
+msgstr "Kategoria"
+
+msgctxt "@option:radio view by"
+msgid "Large icons"
+msgstr "Duże ikony"
+
+msgctxt "@option:radio view by"
+msgid "Small icons"
+msgstr "Małe ikony"
+
+msgctxt "@title"
+msgid "System Tools"
+msgstr "Narzędzia systemowe"
+
+msgid "None of these tools are installed."
+msgstr "Żadne z tych narzędzi nie jest zainstalowane."
+
+msgctxt "@action:button"
+msgid "Check for updates"
+msgstr "Sprawdź aktualizacje"
+
+msgctxt "@action:button"
+msgid "View network status and tasks"
+msgstr "Wyświetl stan sieci i zadania"
+
+msgctxt "@action:button"
+msgid "Set up a VPN"
+msgstr "Skonfiguruj sieć VPN"
+
+msgctxt "@action:button"
+msgid "Change the theme"
+msgstr "Zmień motyw"
+
+msgctxt "@action:button"
+msgid "Adjust screen resolution"
+msgstr "Dostosuj rozdzielczość ekranu"
+
+msgctxt "@action:button"
+msgid "Turn on the magnifier"
+msgstr "Włącz lupę"
+
+msgctxt "@title Control Panel item"
+msgid "System Tools"
+msgstr "Narzędzia systemowe"
+
+msgctxt "@info"
+msgid "Task Manager, Event Viewer, Disk Management and more"
+msgstr "Menedżer zadań, Podgląd zdarzeń, Zarządzanie dyskami i inne"
+
+msgctxt "@info:search words, comma separated"
+msgid "windows tools, system tools, services, resource monitor, character map"
+msgstr "narzędzia windows, narzędzia systemowe, usługi, monitor zasobów, tablica znaków, windows tools, system tools"
+
+msgctxt "@action:button"
+msgid "Free up disk space"
+msgstr "Zwolnij miejsce na dysku"
+
+msgctxt "@action:button"
+msgid "Create and format hard disk partitions"
+msgstr "Utwórz i sformatuj partycje dysku twardego"
+
+msgctxt "@action:button"
+msgid "View event logs"
+msgstr "Wyświetl dzienniki zdarzeń"
+
+msgctxt "@action:button"
+msgid "Change default settings for media or devices"
+msgstr "Zmień domyślne ustawienia nośników lub urządzeń"
+
+msgctxt "@title Control Panel item"
+msgid "Backup and Restore"
+msgstr "Kopia zapasowa i przywracanie"
+
+msgctxt "@info"
+msgid "Take the system back to an earlier state. Your files stay."
+msgstr "Przywróć system do wcześniejszego stanu. Twoje pliki pozostaną."
+
+msgctxt "@info:search words, comma separated"
+msgid "restore point, system restore, snapshot, undo"
+msgstr "punkt przywracania, przywracanie systemu, migawka, cofnij, restore point, system restore"
+
+msgctxt "@action:button"
+msgid "Choose what follows you to your other PCs"
+msgstr "Wybierz, co ma być synchronizowane z innymi komputerami"
+
+msgctxt "@action:button"
+msgid "Add a Bluetooth device"
+msgstr "Dodaj urządzenie Bluetooth"
+
+msgctxt "@title Control Panel item"
+msgid "Game Controllers"
+msgstr "Kontrolery gier"
+
+msgctxt "@info"
+msgid "Gamepads and joysticks plugged into this PC"
+msgstr "Gamepady i dżojstiki podłączone do tego komputera"
+
+msgctxt "@action:button"
+msgid "Set up a game controller"
+msgstr "Skonfiguruj kontroler gier"
+
+msgctxt "@title Control Panel item"
+msgid "Credential Manager"
+msgstr "Menedżer poświadczeń"
+
+msgctxt "@info"
+msgid "Passwords that apps saved on this PC"
+msgstr "Hasła zapisane przez aplikacje na tym komputerze"
+
+msgctxt "@info:search words, comma separated"
+msgid "password, wallet, keyring"
+msgstr "hasło, portfel, pęk kluczy, password, wallet, keyring"
+
+msgctxt "@action:button"
+msgid "Manage saved passwords"
+msgstr "Zarządzaj zapisanymi hasłami"
+
+msgctxt "@action:button"
+msgid "Change the time zone"
+msgstr "Zmień strefę czasową"
+
+msgctxt "@action:button"
+msgid "Make a file type always open in a specific app"
+msgstr "Otwieraj dany typ pliku zawsze w wybranej aplikacji"
+
+msgctxt "@info:search words, comma separated"
+msgid "driver, hardware, graphics card, processor"
+msgstr "sterownik, sprzęt, karta graficzna, procesor, driver, graphics card"
+
+msgctxt "@action:button"
+msgid "View the hardware in this PC"
+msgstr "Wyświetl sprzęt w tym komputerze"
+
+msgctxt "@action:button"
+msgid "Update drivers"
+msgstr "Zaktualizuj sterowniki"
+
+msgctxt "@title Control Panel item"
+msgid "Display"
+msgstr "Ekran"
+
+msgctxt "@info"
+msgid "Resolution, scale, brightness and night light"
+msgstr "Rozdzielczość, skala, jasność i podświetlenie nocne"
+
+msgctxt "@info:search words, comma separated"
+msgid "screen, monitor, resolution, refresh rate"
+msgstr "ekran, monitor, rozdzielczość, częstotliwość odświeżania, screen, refresh rate"
+
+msgctxt "@action:button"
+msgid "Turn on night light"
+msgstr "Włącz podświetlenie nocne"
+
+msgctxt "@action:button"
+msgid "Add a printer or scanner"
+msgstr "Dodaj drukarkę lub skaner"
+
+msgctxt "@action:button"
+msgid "Mouse settings"
+msgstr "Ustawienia myszy"
+
+msgctxt "@info:search words, comma separated"
+msgid "accessibility, contrast, zoom"
+msgstr "dostępność, kontrast, powiększenie, ułatwienia dostępu, accessibility, contrast"
+
+msgctxt "@action:button"
+msgid "Use color filters"
+msgstr "Użyj filtrów kolorów"
+
+msgctxt "@action:button"
+msgid "Change how the keyboard works"
+msgstr "Zmień sposób działania klawiatury"
+
+msgctxt "@action:button"
+msgid "Change how the mouse works"
+msgstr "Zmień sposób działania myszy"
+
+msgctxt "@title Control Panel item"
+msgid "Screen Reader"
+msgstr "Czytnik ekranu"
+
+msgctxt "@info"
+msgid "Hear what is on the screen read aloud"
+msgstr "Słuchaj treści na ekranie czytanych na głos"
+
+msgctxt "@info:search words, comma separated"
+msgid "narrator, speech, voice, blind"
+msgstr "narrator, mowa, głos, niewidomi, speech, voice"
+
+msgctxt "@action:button"
+msgid "Turn on the screen reader"
+msgstr "Włącz czytnik ekranu"
+
+msgctxt "@action:button"
+msgid "Show captions and audio alerts"
+msgstr "Pokaż napisy i alerty dźwiękowe"
+
+msgctxt "@action:button"
+msgid "Add an email account"
+msgstr "Dodaj konto e-mail"
+
+msgctxt "@title Control Panel item"
+msgid "Disk Encryption"
+msgstr "Szyfrowanie dysku"
+
+msgctxt "@info"
+msgid "Whether your disk is encrypted, and its recovery key"
+msgstr "Czy dysk jest zaszyfrowany, oraz jego klucz odzyskiwania"
+
+msgctxt "@info:search words, comma separated"
+msgid "bitlocker, encrypt, recovery key, security chip, tpm"
+msgstr "bitlocker, szyfrowanie, klucz odzyskiwania, moduł bezpieczeństwa, tpm, encrypt, recovery key"
+
+msgctxt "@action:button"
+msgid "Check disk encryption"
+msgstr "Sprawdź szyfrowanie dysku"
+
+msgctxt "@action:button"
+msgid "Back up your recovery key"
+msgstr "Utwórz kopię zapasową klucza odzyskiwania"
+
+msgctxt "@title Control Panel item"
+msgid "File Explorer Options"
+msgstr "Opcje Eksploratora plików"
+
+msgctxt "@info"
+msgid "Hidden files and file name extensions"
+msgstr "Ukryte pliki i rozszerzenia nazw plików"
+
+msgctxt "@info:search words, comma separated"
+msgid "folder options, files, extension, hidden"
+msgstr "opcje folderów, pliki, rozszerzenie, ukryte, folder options, hidden"
+
+msgctxt "@action:button"
+msgid "Show hidden files and folders"
+msgstr "Pokaż ukryte pliki i foldery"
+
+msgctxt "@action:button"
+msgid "Show file name extensions"
+msgstr "Pokaż rozszerzenia nazw plików"
+
+msgctxt "@title Control Panel item"
+msgid "Firewall"
+msgstr "Zapora"
+
+msgctxt "@info"
+msgid "Keep other computers from reaching this one"
+msgstr "Blokuj dostęp innych komputerów do tego komputera"
+
+msgctxt "@action:button"
+msgid "Check firewall status"
+msgstr "Sprawdź stan zapory"
+
+msgctxt "@action:button"
+msgid "Turn the firewall on or off"
+msgstr "Włącz lub wyłącz zaporę"
+
+msgctxt "@action:button"
+msgid "Preview, delete or show and hide fonts"
+msgstr "Podgląd, usuwanie, pokazywanie i ukrywanie czcionek"
+
+msgctxt "@action:button"
+msgid "Change where search looks"
+msgstr "Zmień miejsca wyszukiwania"
+
+msgctxt "@action:button"
+msgid "Change proxy settings"
+msgstr "Zmień ustawienia serwera proxy"
+
+msgctxt "@action:button"
+msgid "Change keyboards or other input methods"
+msgstr "Zmień klawiatury lub inne metody wprowadzania"
+
+msgctxt "@action:button"
+msgid "Change mouse settings"
+msgstr "Zmień ustawienia myszy"
+
+msgctxt "@action:button"
+msgid "Change the mouse pointer"
+msgstr "Zmień wskaźnik myszy"
+
+msgctxt "@title Control Panel item"
+msgid "Touchpad"
+msgstr "Panel dotykowy"
+
+msgctxt "@info"
+msgid "Taps, gestures and scrolling"
+msgstr "Stuknięcia, gesty i przewijanie"
+
+msgctxt "@action:button"
+msgid "Change touchpad settings"
+msgstr "Zmień ustawienia panelu dotykowego"
+
+msgctxt "@title Control Panel item"
+msgid "Pen and Touch"
+msgstr "Pióro i dotyk"
+
+msgctxt "@info"
+msgid "Pen buttons and the tablet area"
+msgstr "Przyciski pióra i obszar tabletu"
+
+msgctxt "@action:button"
+msgid "Change pen settings"
+msgstr "Zmień ustawienia pióra"
+
+msgctxt "@info:search words, comma separated"
+msgid "ethernet, wifi, internet, adapter, ip address, dns"
+msgstr "ethernet, wifi, wi-fi, internet, karta sieciowa, adres ip, dns, ip address"
+
+msgctxt "@action:button"
+msgid "Change adapter settings"
+msgstr "Zmień ustawienia karty sieciowej"
+
+msgctxt "@action:button"
+msgid "Set up a mobile hotspot"
+msgstr "Skonfiguruj mobilny hotspot"
+
+msgctxt "@action:button"
+msgid "Change the lock screen"
+msgstr "Zmień ekran blokady"
+
+msgctxt "@action:button"
+msgid "Change system sounds"
+msgstr "Zmień dźwięki systemu"
+
+msgctxt "@action:button"
+msgid "Link your phone"
+msgstr "Połącz telefon"
+
+msgctxt "@info:search words, comma separated"
+msgid "battery, sleep, hibernate, power plan"
+msgstr "bateria, uśpienie, hibernacja, plan zasilania, battery, sleep, power plan"
+
+msgctxt "@action:button"
+msgid "Change when the PC sleeps"
+msgstr "Zmień czas przejścia w stan uśpienia"
+
+msgctxt "@action:button"
+msgid "Choose a power mode"
+msgstr "Wybierz tryb zasilania"
+
+msgctxt "@info:search words, comma separated"
+msgid "remove, uninstall, apps, software"
+msgstr "usuń, odinstaluj, aplikacje, oprogramowanie, remove, uninstall"
+
+msgctxt "@action:button"
+msgid "Turn Raye features on or off"
+msgstr "Włącz lub wyłącz funkcje Raye"
+
+msgctxt "@action:button"
+msgid "View installed updates"
+msgstr "Wyświetl zainstalowane aktualizacje"
+
+msgctxt "@info"
+msgid "Repair Raye, reset it or make a recovery drive"
+msgstr "Napraw Raye, zresetuj system lub utwórz dysk odzyskiwania"
+
+msgctxt "@action:button"
+msgid "Repair Raye"
+msgstr "Napraw Raye"
+
+msgctxt "@action:button"
+msgid "Create a recovery drive"
+msgstr "Utwórz dysk odzyskiwania"
+
+msgctxt "@action:button"
+msgid "Change the display language"
+msgstr "Zmień język wyświetlania"
+
+msgctxt "@action:button"
+msgid "Allow remote connections to this PC"
+msgstr "Zezwalaj na połączenia zdalne z tym komputerem"
+
+msgctxt "@action:button"
+msgid "Connect to another PC"
+msgstr "Połącz z innym komputerem"
+
+msgctxt "@action:button"
+msgid "View update history"
+msgstr "Wyświetl historię aktualizacji"
+
+msgctxt "@action:button"
+msgid "Optional updates and drivers"
+msgstr "Aktualizacje opcjonalne i sterowniki"
+
+msgctxt "@info:search words, comma separated"
+msgid "secure boot, uefi, security chip, tpm"
+msgstr "bezpieczny rozruch, uefi, moduł bezpieczeństwa, tpm, secure boot, security chip"
+
+msgctxt "@action:button"
+msgid "Check Secure Boot"
+msgstr "Sprawdź bezpieczny rozruch"
+
+msgctxt "@info"
+msgid "How Raye keeps your PC safe"
+msgstr "Jak Raye chroni Twój komputer"
+
+msgctxt "@info:search words, comma separated"
+msgid "antivirus, malware, defender"
+msgstr "antywirus, złośliwe oprogramowanie, malware, defender"
+
+msgctxt "@action:button"
+msgid "See how this PC is protected"
+msgstr "Zobacz, jak ten komputer jest chroniony"
+
+msgctxt "@info:search words, comma separated"
+msgid "audio, volume, speakers, headphones, microphone"
+msgstr "audio, dźwięk, głośność, głośniki, słuchawki, mikrofon, volume, speakers, headphones, microphone"
+
+msgctxt "@action:button"
+msgid "Adjust system volume"
+msgstr "Dostosuj głośność systemu"
+
+msgctxt "@action:button"
+msgid "Manage audio devices"
+msgstr "Zarządzaj urządzeniami audio"
+
+msgctxt "@action:button"
+msgid "Choose which apps start when you sign in"
+msgstr "Wybierz aplikacje uruchamiane przy logowaniu"
+
+msgctxt "@info:search words, comma separated"
+msgid "disk cleanup, disk space, drive"
+msgstr "oczyszczanie dysku, miejsce na dysku, dysk, disk cleanup, disk space, drive"
+
+msgctxt "@info:search words, comma separated"
+msgid "about, computer name, ram, version"
+msgstr "informacje, nazwa komputera, ram, wersja, about, computer name"
+
+msgctxt "@action:button"
+msgid "View amount of RAM and processor speed"
+msgstr "Wyświetl ilość pamięci RAM i szybkość procesora"
+
+msgctxt "@action:button"
+msgid "See the name of this computer"
+msgstr "Wyświetl nazwę tego komputera"
+
+msgctxt "@action:button"
+msgid "Allow remote access"
+msgstr "Zezwalaj na dostęp zdalny"
+
+msgctxt "@action:button"
+msgid "Change taskbar settings"
+msgstr "Zmień ustawienia paska zadań"
+
+msgctxt "@action:button"
+msgid "Change Start settings"
+msgstr "Zmień ustawienia menu Start"
+
+msgctxt "@action:button"
+msgid "Find and fix problems"
+msgstr "Znajdź i napraw problemy"
+
+msgctxt "@action:button"
+msgid "Add or remove user accounts"
+msgstr "Dodaj lub usuń konta użytkowników"
+
+msgctxt "@info"
+msgid "Password, fingerprint and automatic sign-in"
+msgstr "Hasło, odcisk palca i automatyczne logowanie"
+
+msgctxt "@action:button"
+msgid "Change your password"
+msgstr "Zmień hasło"
+
+msgctxt "@action:button"
+msgid "Set up fingerprint sign-in"
+msgstr "Skonfiguruj logowanie odciskiem palca"
+
+msgctxt "@title Control Panel item"
+msgid "Sync Center"
+msgstr "Centrum synchronizacji"
+
+msgctxt "@info"
+msgid "What follows you to your other PCs"
+msgstr "Co jest synchronizowane z innymi komputerami"
+
+msgctxt "@info:search words, comma separated"
+msgid "exe, setup, installer"
+msgstr "exe, instalator, setup, installer"
+
+msgctxt "@action:button"
+msgid "See the Windows programs on this PC"
+msgstr "Zobacz programy Windows na tym komputerze"
+
+msgctxt "@title tool"
+msgid "Disk Cleanup"
+msgstr "Oczyszczanie dysku"
+
+msgctxt "@info"
+msgid "Free up space on your drives"
+msgstr "Zwolnij miejsce na dyskach"
+
+msgctxt "@title tool"
+msgid "Character Map"
+msgstr "Tablica znaków"
+
+msgctxt "@info"
+msgid "Find a symbol or a letter and copy it"
+msgstr "Znajdź symbol lub literę i skopiuj"
+
+msgctxt "@title tool"
+msgid "Remote Desktop Connection"
+msgstr "Podłączanie pulpitu zdalnego"
+
+msgctxt "@info"
+msgid "Show and use another PC from this one"
+msgstr "Wyświetlaj i obsługuj inny komputer z tego komputera"
+
+msgctxt "@action:button"
+msgid "Up one level"
+msgstr "Poziom w górę"
+
+msgctxt "@action:button"
+msgid "Control Panel Home"
+msgstr "Strona główna Panelu sterowania"
