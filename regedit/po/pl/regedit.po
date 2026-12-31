@@ -233,7 +233,7 @@ msgid "Delete"
 msgstr "Usuń"
 
 msgid "%1 goes back to its default value in the apps that read it. Ctrl+Z puts it back."
-msgstr "%1 wróci do wartości domyślnej w aplikacjach, które ją odczytują. Ctrl+Z przywraca zmianę."
+msgstr "%1 wróci do wartości domyślnej w aplikacjach, które ją odczytują. Ctrl+Z przywraca usuniętą wartość."
 
 msgctxt "@title:window"
 msgid "Find"
@@ -367,7 +367,7 @@ msgid "Type a whole number."
 msgstr "Wpisz liczbę całkowitą."
 
 msgid "Type yes or no."
-msgstr "Wpisz tak lub nie."
+msgstr "Wpisz yes lub no."
 
 msgid "This value must stay on one line."
 msgstr "Ta wartość musi mieścić się w jednym wierszu."

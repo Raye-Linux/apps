@@ -118,7 +118,7 @@ msgstr "Zakończ drzewo procesów"
 
 msgctxt "@action:inmenu"
 msgid "Efficiency mode"
-msgstr "Tryb wydajności"
+msgstr "Tryb efektywności"
 
 msgctxt "@action:inmenu set the priority to"
 msgid "Priority: High"
@@ -169,7 +169,7 @@ msgstr "Ten proces został już zakończony."
 
 msgctxt "@title"
 msgid "Turn on efficiency mode for “%1”?"
-msgstr "Włączyć tryb wydajności dla „%1”?"
+msgstr "Włączyć tryb efektywności dla „%1”?"
 
 msgctxt "@action:button"
 msgid "Turn on"
@@ -257,7 +257,7 @@ msgstr "%1 (%2)"
 
 msgctxt "@info:status marks a process in the efficiency mode"
 msgid "Efficiency mode"
-msgstr "Tryb wydajności"
+msgstr "Tryb efektywności"
 
 msgid "Task Manager"
 msgstr "Menedżer zadań"
@@ -348,7 +348,7 @@ msgstr "W: %1  O: %2"
 
 msgctxt "@info:status a network adapter"
 msgid "Not connected"
-msgstr "Niepołączono"
+msgstr "Nie połączono"
 
 msgctxt "@title a graphics card and its number"
 msgid "GPU %1"
@@ -552,7 +552,7 @@ msgstr "Procesy"
 
 msgctxt "@action:button put a process in the efficiency mode"
 msgid "Efficiency mode"
-msgstr "Tryb wydajności"
+msgstr "Tryb efektywności"
 
 msgctxt "@title:column the process's name"
 msgid "Name"
@@ -820,7 +820,7 @@ msgstr "Będzie działać tylko wtedy, gdy żaden inny program nie potrzebuje pr
 
 msgctxt "@info"
 msgid "It will only run when nothing else needs the processor. You can't turn this off until it restarts."
-msgstr "Będzie działać tylko wtedy, gdy żaden inny program nie potrzebuje procesora. Nie można tego wyłączyć do momentu ponownego uruchomienia."
+msgstr "Będzie działać tylko wtedy, gdy żaden inny program nie potrzebuje procesora. Nie można tego wyłączyć, dopóki ten program nie zostanie uruchomiony ponownie."
 
 msgctxt "@info"
 msgid "It was asked to close and has not. Forcing it loses anything it has not saved."

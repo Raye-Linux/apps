@@ -201,7 +201,7 @@ msgstr "Zmień ustawienia tej karty: wydajność, ekrany, kolory i inne."
 
 msgctxt "@info"
 msgid "It comes with the NVIDIA driver, which Raye installs when the PC is online. Check Settings > Raye Update > Optional updates."
-msgstr "Jest częścią sterownika NVIDIA, który Raye instaluje, gdy komputer jest podłączony do sieci. Sprawdź Ustawienia > Aktualizacje Raye > Aktualizacje opcjonalne."
+msgstr "Jest częścią sterownika NVIDIA, który Raye instaluje, gdy komputer jest podłączony do sieci. Sprawdź Ustawienia > Raye Update > Aktualizacje opcjonalne."
 
 msgctxt "@action:button"
 msgid "Open"
