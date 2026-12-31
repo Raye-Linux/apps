@@ -1,0 +1,891 @@
+# Polish translation by FlatronTech (Ender's Tech) :D
+msgid ""
+msgstr ""
+"Project-Id-Version: taskmanager\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "@action:button refuse what the sheet asks"
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nazwa"
+
+msgctxt "@title:column process number"
+msgid "PID"
+msgstr "PID"
+
+msgctxt "@title:column"
+msgid "Status"
+msgstr "Stan"
+
+msgctxt "@title:column"
+msgid "User name"
+msgstr "Nazwa użytkownika"
+
+msgctxt "@title:column share of the processor"
+msgid "CPU"
+msgstr "CPU"
+
+msgctxt "@title:column memory in use"
+msgid "Memory"
+msgstr "Pamięć"
+
+msgctxt "@title:column"
+msgid "Threads"
+msgstr "Wątki"
+
+msgctxt "@title:column"
+msgid "Priority"
+msgstr "Priorytet"
+
+msgctxt "@item process priority"
+msgid "Low"
+msgstr "Niski"
+
+msgctxt "@item process priority"
+msgid "Below normal"
+msgstr "Poniżej normalnego"
+
+msgctxt "@item process priority"
+msgid "Above normal"
+msgstr "Powyżej normalnego"
+
+msgctxt "@item process priority"
+msgid "High"
+msgstr "Wysoki"
+
+msgctxt "@item process priority"
+msgid "Normal"
+msgstr "Normalny"
+
+msgctxt "@info:status a process using the processor"
+msgid "Running"
+msgstr "Działa"
+
+msgctxt "@info:status a process waiting for something"
+msgid "Waiting"
+msgstr "Oczekuje"
+
+msgctxt "@info:status a process waiting on the disk"
+msgid "On the disk"
+msgstr "Na dysku"
+
+msgctxt "@info:status a process stopped by a signal"
+msgid "Suspended"
+msgstr "Wstrzymany"
+
+msgctxt "@info:status a process held by a debugger"
+msgid "Held"
+msgstr "Zatrzymany"
+
+msgctxt "@info:status a process that has ended and not been collected"
+msgid "Ended"
+msgstr "Zakończony"
+
+msgctxt "@info:status an idle kernel thread"
+msgid "Idle"
+msgstr "Bezczynny"
+
+msgctxt "@title"
+msgid "Details"
+msgstr "Szczegóły"
+
+msgctxt "@action:button start a program by its command"
+msgid "Run new task"
+msgstr "Uruchom nowe zadanie"
+
+msgctxt "@action:button ask a process to close"
+msgid "End task"
+msgstr "Zakończ zadanie"
+
+msgctxt "@info the command line of the selected process"
+msgid "Command line: %1"
+msgstr "Wiersz polecenia: %1"
+
+msgctxt "@action:inmenu"
+msgid "End task"
+msgstr "Zakończ zadanie"
+
+msgctxt "@action:inmenu end a process and every process it started"
+msgid "End process tree"
+msgstr "Zakończ drzewo procesów"
+
+msgctxt "@action:inmenu"
+msgid "Efficiency mode"
+msgstr "Tryb wydajności"
+
+msgctxt "@action:inmenu set the priority to"
+msgid "Priority: High"
+msgstr "Priorytet: Wysoki"
+
+msgctxt "@action:inmenu set the priority to"
+msgid "Priority: Above normal"
+msgstr "Priorytet: Powyżej normalnego"
+
+msgctxt "@action:inmenu set the priority to"
+msgid "Priority: Normal"
+msgstr "Priorytet: Normalny"
+
+msgctxt "@action:inmenu set the priority to"
+msgid "Priority: Below normal"
+msgstr "Priorytet: Poniżej normalnego"
+
+msgctxt "@action:inmenu set the priority to"
+msgid "Priority: Low"
+msgstr "Priorytet: Niski"
+
+msgctxt "@info"
+msgid "That process is no longer there."
+msgstr "Ten proces już nie istnieje."
+
+msgctxt "@info"
+msgid "Raising a priority needs root privileges."
+msgstr "Podniesienie priorytetu wymaga uprawnień roota."
+
+msgctxt "@title"
+msgid "End the process tree of “%1”?"
+msgstr "Zakończyć drzewo procesów dla „%1”?"
+
+msgctxt "@action:button"
+msgid "End process tree"
+msgstr "Zakończ drzewo procesów"
+
+msgctxt "@info"
+msgid "%1 process was asked to close."
+msgid_plural "%1 processes were asked to close."
+msgstr[0] "%1 proces został poproszony o zamknięcie."
+msgstr[1] "%1 procesy zostały poproszone o zamknięcie."
+msgstr[2] "%1 procesów zostało poproszonych o zamknięcie."
+
+msgctxt "@info"
+msgid "That process has already ended."
+msgstr "Ten proces został już zakończony."
+
+msgctxt "@title"
+msgid "Turn on efficiency mode for “%1”?"
+msgstr "Włączyć tryb wydajności dla „%1”?"
+
+msgctxt "@action:button"
+msgid "Turn on"
+msgstr "Włącz"
+
+msgctxt "@title"
+msgid "Force “%1” to close?"
+msgstr "Wymusić zamknięcie „%1”?"
+
+msgctxt "@action:button"
+msgid "Force to close"
+msgstr "Wymuś zamknięcie"
+
+msgctxt "@info"
+msgid "“%1” was asked to close."
+msgstr "„%1” został poproszony o zamknięcie."
+
+msgctxt "@info"
+msgid "“%1” was already asked to close; giving it a moment."
+msgstr "„%1” został już poproszony o zamknięcie; dajemy mu chwilę."
+
+msgctxt "@info memory size in gibibytes"
+msgid "%1 GB"
+msgstr "%1 GB"
+
+msgctxt "@info memory size in mebibytes"
+msgid "%1 MB"
+msgstr "%1 MB"
+
+msgctxt "@info memory size in kibibytes"
+msgid "%1 KB"
+msgstr "%1 KB"
+
+msgctxt "@info a size in bytes"
+msgid "%1 B"
+msgstr "%1 B"
+
+msgctxt "@info disk size in terabytes"
+msgid "%1 TB"
+msgstr "%1 TB"
+
+msgctxt "@info disk size in gigabytes"
+msgid "%1 GB"
+msgstr "%1 GB"
+
+msgctxt "@info a transfer rate"
+msgid "%1 MB/s"
+msgstr "%1 MB/s"
+
+msgctxt "@info a transfer rate"
+msgid "%1 KB/s"
+msgstr "%1 KB/s"
+
+msgctxt "@info a network speed"
+msgid "%1 Gbps"
+msgstr "%1 Gb/s"
+
+msgctxt "@info a network speed"
+msgid "%1 Mbps"
+msgstr "%1 Mb/s"
+
+msgctxt "@info a network speed"
+msgid "%1 Kbps"
+msgstr "%1 Kb/s"
+
+msgctxt "@info a share, as a percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@info a clock speed"
+msgid "%1 GHz"
+msgstr "%1 GHz"
+
+msgctxt "@title the apps section of the process list, with how many"
+msgid "Apps (%1)"
+msgstr "Aplikacje (%1)"
+
+msgctxt "@title the background section of the process list, with how many"
+msgid "Background processes (%1)"
+msgstr "Procesy w tle (%1)"
+
+msgctxt "@info an app and how many processes it has"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+msgctxt "@info:status marks a process in the efficiency mode"
+msgid "Efficiency mode"
+msgstr "Tryb wydajności"
+
+msgid "Task Manager"
+msgstr "Menedżer zadań"
+
+msgctxt "@title:tab"
+msgid "Processes"
+msgstr "Procesy"
+
+msgctxt "@title:tab"
+msgid "Performance"
+msgstr "Wydajność"
+
+msgctxt "@title:tab"
+msgid "Startup apps"
+msgstr "Aplikacje startowe"
+
+msgctxt "@title:tab"
+msgid "Users"
+msgstr "Użytkownicy"
+
+msgctxt "@title:tab"
+msgid "Details"
+msgstr "Szczegóły"
+
+msgctxt "@title:tab"
+msgid "Services"
+msgstr "Usługi"
+
+msgctxt "@info:placeholder"
+msgid "Type a name or a process number to search"
+msgstr "Wpisz nazwę lub numer procesu, aby wyszukać"
+
+msgctxt "@action:button"
+msgid "Close navigation"
+msgstr "Zamknij nawigację"
+
+msgctxt "@action:button"
+msgid "Open navigation"
+msgstr "Otwórz nawigację"
+
+msgctxt "@title:tab"
+msgid "Settings"
+msgstr "Ustawienia"
+
+msgctxt "@title a wireless network adapter"
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgctxt "@title a wired network adapter"
+msgid "Ethernet"
+msgstr "Ethernet"
+
+msgctxt "@title a disk, its number and its name in the system"
+msgid "Disk %1 (%2)"
+msgstr "Dysk %1 (%2)"
+
+msgctxt "@info a removable disk"
+msgid "Removable"
+msgstr "Wymienny"
+
+msgctxt "@info a solid-state disk"
+msgid "SSD"
+msgstr "SSD"
+
+msgctxt "@info a spinning disk"
+msgid "HDD"
+msgstr "HDD"
+
+msgctxt "@title the page of graphs"
+msgid "Performance"
+msgstr "Wydajność"
+
+msgctxt "@title the processor"
+msgid "CPU"
+msgstr "CPU"
+
+msgctxt "@title"
+msgid "Memory"
+msgstr "Pamięć"
+
+msgctxt "@info used of total, and the share"
+msgid "%1/%2 (%3)"
+msgstr "%1/%2 (%3)"
+
+msgctxt "@info sent and received"
+msgid "S: %1  R: %2"
+msgstr "W: %1  O: %2"
+
+msgctxt "@info:status a network adapter"
+msgid "Not connected"
+msgstr "Niepołączono"
+
+msgctxt "@title a graphics card and its number"
+msgid "GPU %1"
+msgstr "GPU %1"
+
+msgctxt "@title a graphics card"
+msgid "GPU"
+msgstr "GPU"
+
+msgctxt "@label above the processor graph"
+msgid "% Utilization"
+msgstr "% wykorzystania"
+
+msgctxt "@label above the memory graph"
+msgid "Memory usage"
+msgstr "Użycie pamięci"
+
+msgctxt "@label above the disk graph"
+msgid "Active time"
+msgstr "Czas aktywności"
+
+msgctxt "@label above the network graph"
+msgid "Throughput"
+msgstr "Przepustowość"
+
+msgctxt "@label above the graphics card graph"
+msgid "Utilization"
+msgstr "Wykorzystanie"
+
+msgctxt "@label the top of a graph"
+msgid "100%"
+msgstr "100%"
+
+msgctxt "@info"
+msgid "The driver of this graphics card does not say how busy it is."
+msgstr "Sterownik tej karty graficznej nie raportuje jej obciążenia."
+
+msgctxt "@label under a graph: how far back it goes"
+msgid "60 seconds"
+msgstr "60 sekund"
+
+msgctxt "@label"
+msgid "Utilization"
+msgstr "Wykorzystanie"
+
+msgctxt "@label the processor's clock now"
+msgid "Speed"
+msgstr "Prędkość"
+
+msgctxt "@label"
+msgid "Processes"
+msgstr "Procesy"
+
+msgctxt "@label"
+msgid "Threads"
+msgstr "Wątki"
+
+msgctxt "@label time since the machine started"
+msgid "Up time"
+msgstr "Czas pracy"
+
+msgctxt "@label memory"
+msgid "In use"
+msgstr "W użyciu"
+
+msgctxt "@label memory"
+msgid "Available"
+msgstr "Dostępna"
+
+msgctxt "@label memory promised to programs, and the most that can be"
+msgid "Committed"
+msgstr "Zadeklarowana"
+
+msgctxt "@info committed of the limit"
+msgid "%1/%2"
+msgstr "%1/%2"
+
+msgctxt "@label memory holding files"
+msgid "Cached"
+msgstr "W pamięci podręcznej"
+
+msgctxt "@label"
+msgid "Active time"
+msgstr "Czas aktywności"
+
+msgctxt "@label disk"
+msgid "Read speed"
+msgstr "Prędkość odczytu"
+
+msgctxt "@label disk"
+msgid "Write speed"
+msgstr "Prędkość zapisu"
+
+msgctxt "@label network"
+msgid "Send"
+msgstr "Wysłano"
+
+msgctxt "@label network"
+msgid "Receive"
+msgstr "Odebrano"
+
+msgctxt "@info"
+msgid "Yes"
+msgstr "Tak"
+
+msgctxt "@info"
+msgid "No"
+msgstr "Nie"
+
+msgctxt "@label the processor's highest clock"
+msgid "Base speed:"
+msgstr "Prędkość bazowa:"
+
+msgctxt "@label"
+msgid "Sockets:"
+msgstr "Gniazda:"
+
+msgctxt "@label"
+msgid "Cores:"
+msgstr "Rdzenie:"
+
+msgctxt "@label"
+msgid "Logical processors:"
+msgstr "Procesory logiczne:"
+
+msgctxt "@label running inside a virtual machine"
+msgid "Virtual machine:"
+msgstr "Maszyna wirtualna:"
+
+msgctxt "@label"
+msgid "L1 cache:"
+msgstr "Pamięć podręczna L1:"
+
+msgctxt "@label"
+msgid "L2 cache:"
+msgstr "Pamięć podręczna L2:"
+
+msgctxt "@label"
+msgid "L3 cache:"
+msgstr "Pamięć podręczna L3:"
+
+msgctxt "@label memory"
+msgid "Total:"
+msgstr "Łącznie:"
+
+msgctxt "@label the swap space"
+msgid "Swap:"
+msgstr "Pamięć wymiany:"
+
+msgctxt "@info used of total"
+msgid "%1 of %2"
+msgstr "%1 z %2"
+
+msgctxt "@info no swap"
+msgid "None"
+msgstr "Brak"
+
+msgctxt "@label"
+msgid "Capacity:"
+msgstr "Pojemność:"
+
+msgctxt "@label"
+msgid "Type:"
+msgstr "Typ:"
+
+msgctxt "@label the disk's name in the system"
+msgid "Device:"
+msgstr "Urządzenie:"
+
+msgctxt "@label"
+msgid "Adapter name:"
+msgstr "Nazwa karty:"
+
+msgctxt "@label"
+msgid "Connection type:"
+msgstr "Typ połączenia:"
+
+msgctxt "@label"
+msgid "Link speed:"
+msgstr "Szybkość łącza:"
+
+msgctxt "@label"
+msgid "IPv4 address:"
+msgstr "Adres IPv4:"
+
+msgctxt "@label"
+msgid "IPv6 address:"
+msgstr "Adres IPv6:"
+
+msgctxt "@label"
+msgid "Driver:"
+msgstr "Sterownik:"
+
+msgctxt "@label"
+msgid "Dedicated memory:"
+msgstr "Pamięć dedykowana:"
+
+msgctxt "@title the page of running programs"
+msgid "Processes"
+msgstr "Procesy"
+
+msgctxt "@action:button put a process in the efficiency mode"
+msgid "Efficiency mode"
+msgstr "Tryb wydajności"
+
+msgctxt "@title:column the process's name"
+msgid "Name"
+msgstr "Nazwa"
+
+msgctxt "@title:column what the process is doing"
+msgid "Status"
+msgstr "Stan"
+
+msgctxt "@title:column disk reads and writes"
+msgid "Disk"
+msgstr "Dysk"
+
+msgctxt "@info a search found nothing"
+msgid "No results"
+msgstr "Brak wyników"
+
+msgctxt "@action:inmenu ask a process to close"
+msgid "End task"
+msgstr "Zakończ zadanie"
+
+msgctxt "@action:inmenu open the Details page on this process"
+msgid "Go to details"
+msgstr "Przejdź do szczegółów"
+
+msgctxt "@info"
+msgid "Only its disk priority could be lowered."
+msgstr "Można było obniżyć tylko priorytet dysku."
+
+msgctxt "@title"
+msgid "Run new task"
+msgstr "Uruchom nowe zadanie"
+
+msgctxt "@info"
+msgid "Type the name of a program and Raye will open it for you."
+msgstr "Wpisz nazwę programu, a Raye go otworzy."
+
+msgctxt "@info"
+msgid "That program could not be found."
+msgstr "Nie znaleziono tego programu."
+
+msgctxt "@option:check"
+msgid "Run this task as root"
+msgstr "Uruchom to zadanie jako root"
+
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgctxt "@action:button start the program"
+msgid "OK"
+msgstr "OK"
+
+msgctxt "@info"
+msgid "You need root privileges to change “%1”."
+msgstr "Aby zmienić „%1”, wymagane są uprawnienia roota."
+
+msgctxt "@info"
+msgid "“%1” could not be changed."
+msgstr "Nie można zmienić „%1”."
+
+msgctxt "@info:status a service"
+msgid "Running"
+msgstr "Działa"
+
+msgctxt "@info:status a service that ran once and is done"
+msgid "Done"
+msgstr "Zakończono"
+
+msgctxt "@info:status a service"
+msgid "Failed"
+msgstr "Niepowodzenie"
+
+msgctxt "@info:status a service"
+msgid "Starting"
+msgstr "Uruchamianie"
+
+msgctxt "@info:status a service"
+msgid "Stopping"
+msgstr "Zatrzymywanie"
+
+msgctxt "@info:status a service"
+msgid "Stopped"
+msgstr "Zatrzymana"
+
+msgctxt "@info a service that starts with the computer"
+msgid "Automatic"
+msgstr "Automatycznie"
+
+msgctxt "@info a service started only when asked"
+msgid "Manual"
+msgstr "Ręcznie"
+
+msgctxt "@info a service that cannot be started"
+msgid "Disabled"
+msgstr "Wyłączona"
+
+msgctxt "@info a service started by another one"
+msgid "By another service"
+msgstr "Przez inną usługę"
+
+msgctxt "@title"
+msgid "Services"
+msgstr "Usługi"
+
+msgctxt "@action:button a service"
+msgid "Start"
+msgstr "Uruchom"
+
+msgctxt "@action:button a service"
+msgid "Stop"
+msgstr "Zatrzymaj"
+
+msgctxt "@action:button a service"
+msgid "Restart"
+msgstr "Uruchom ponownie"
+
+msgctxt "@title:column"
+msgid "Description"
+msgstr "Opis"
+
+msgctxt "@title:column how a service starts"
+msgid "Startup"
+msgstr "Uruchamianie"
+
+msgctxt "@info:status waiting for an answer"
+msgid "Working…"
+msgstr "Przetwarzanie…"
+
+msgctxt "@info"
+msgid "The list of services could not be read."
+msgstr "Nie można odczytać listy usług."
+
+msgctxt "@action:inmenu a service"
+msgid "Start"
+msgstr "Uruchom"
+
+msgctxt "@action:inmenu a service"
+msgid "Stop"
+msgstr "Zatrzymaj"
+
+msgctxt "@action:inmenu a service"
+msgid "Restart"
+msgstr "Uruchom ponownie"
+
+msgctxt "@item update speed"
+msgid "High"
+msgstr "Wysoka"
+
+msgctxt "@item update speed"
+msgid "Normal"
+msgstr "Normalna"
+
+msgctxt "@item update speed"
+msgid "Low"
+msgstr "Niska"
+
+msgctxt "@item update speed"
+msgid "Paused"
+msgstr "Wstrzymana"
+
+msgctxt "@title"
+msgid "Settings"
+msgstr "Ustawienia"
+
+msgctxt "@label"
+msgid "Default start page"
+msgstr "Domyślna strona startowa"
+
+msgctxt "@info"
+msgid "The page the Task Manager opens on."
+msgstr "Strona, na której otwiera się Menedżer zadań."
+
+msgctxt "@label"
+msgid "Real time update speed"
+msgstr "Szybkość aktualizacji"
+
+msgctxt "@info"
+msgid "How often the figures are read. Slower uses less of the processor."
+msgstr "Jak często odczytywane są dane. Wolniejsza aktualizacja mniej obciąża procesor."
+
+msgctxt "@info startup impact"
+msgid "None"
+msgstr "Brak"
+
+msgctxt "@info startup impact"
+msgid "Low"
+msgstr "Niski"
+
+msgctxt "@info startup impact"
+msgid "Medium"
+msgstr "Średni"
+
+msgctxt "@info startup impact"
+msgid "High"
+msgstr "Wysoki"
+
+msgctxt "@info startup impact of an entry that is not running"
+msgid "Not measured"
+msgstr "Nie zmierzono"
+
+msgctxt "@info"
+msgid "The change could not be saved."
+msgstr "Nie można zapisać zmiany."
+
+msgctxt "@title"
+msgid "Startup apps"
+msgstr "Aplikacje startowe"
+
+msgctxt "@action:button stop an app starting at sign-in"
+msgid "Disable"
+msgstr "Wyłącz"
+
+msgctxt "@action:button let an app start at sign-in"
+msgid "Enable"
+msgstr "Włącz"
+
+msgctxt "@title:column"
+msgid "Startup impact"
+msgstr "Wpływ na uruchamianie"
+
+msgctxt "@info:status starts at sign-in"
+msgid "Enabled"
+msgstr "Włączona"
+
+msgctxt "@info:status does not start at sign-in"
+msgid "Disabled"
+msgstr "Wyłączona"
+
+msgctxt "@info"
+msgid "Nothing starts at sign-in."
+msgstr "Nic nie uruchamia się przy logowaniu."
+
+msgctxt "@action:inmenu"
+msgid "Disable"
+msgstr "Wyłącz"
+
+msgctxt "@action:inmenu"
+msgid "Enable"
+msgstr "Włącz"
+
+msgctxt "@title"
+msgid "Users"
+msgstr "Użytkownicy"
+
+msgctxt "@title:column"
+msgid "User"
+msgstr "Użytkownik"
+
+msgctxt "@title:column"
+msgid "Processes"
+msgstr "Procesy"
+
+msgctxt "@info the account in use, and its login"
+msgid "%1 (you)"
+msgstr "%1 (Ty)"
+
+msgctxt "@info"
+msgid "Every program it started is asked to close too. Anything they have not saved may be lost."
+msgstr "Wszystkie uruchomione przez niego programy również zostaną poproszone o zamknięcie. Niezapisane dane mogą zostać utracone."
+
+msgctxt "@info"
+msgid "It will only run when nothing else needs the processor. You can turn it off later."
+msgstr "Będzie działać tylko wtedy, gdy żaden inny program nie potrzebuje procesora. Możesz to później wyłączyć."
+
+msgctxt "@info"
+msgid "It will only run when nothing else needs the processor. You can't turn this off until it restarts."
+msgstr "Będzie działać tylko wtedy, gdy żaden inny program nie potrzebuje procesora. Nie można tego wyłączyć do momentu ponownego uruchomienia."
+
+msgctxt "@info"
+msgid "It was asked to close and has not. Forcing it loses anything it has not saved."
+msgstr "Program został poproszony o zamknięcie, ale nadal działa. Wymuszenie zamknięcia spowoduje utratę niezapisanych danych."
+
+msgctxt "@info"
+msgid "Programs with a window can't run as root. Open it the usual way: it asks for the password when it needs it."
+msgstr "Programy okienkowe nie mogą działać jako root. Otwórz go w zwykły sposób: poprosi o hasło, gdy będzie to potrzebne."
+
+msgctxt "@info"
+msgid "The password wasn't given, so nothing ran."
+msgstr "Nie podano hasła, więc nic nie zostało uruchomione."
+
+msgctxt "@info"
+msgid "Running it as root wasn't allowed."
+msgstr "Uruchomienie jako root nie było dozwolone."
+
+msgctxt "@info"
+msgid "It stopped with error code %1."
+msgstr "Zakończono z kodem błędu %1."
+
+msgctxt "@info:placeholder"
+msgid "For example: notepad"
+msgstr "Na przykład: notepad"
+
+msgctxt "@info"
+msgid "Waiting for the root password…"
+msgstr "Oczekiwanie na hasło roota…"
+
+msgctxt "@info"
+msgid "Done. It wrote:"
+msgstr "Gotowe. Wynik:"
+
+msgctxt "@info"
+msgid "For commands without a window. What they write shows up here when they finish."
+msgstr "Dla poleceń bez okna. Ich wynik pojawi się tutaj po zakończeniu."
+
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Zamknij"
+
+msgctxt "@item what runs Windows programs, shown in place of its own processes"
+msgid "Windows programs support"
+msgstr "Obsługa programów Windows"
+
+msgctxt "@title:column share of the graphics card"
+msgid "GPU"
+msgstr "GPU"
+
+msgctxt "@option:check show a graph for each logical processor"
+msgid "One graph per logical processor"
+msgstr "Jeden wykres na procesor logiczny"
+
+msgctxt "@info:tooltip the graph of one logical processor, its number"
+msgid "Logical processor %1"
+msgstr "Procesor logiczny %1"
+
+msgctxt "@title:tab"
+msgid "App history"
+msgstr "Historia aplikacji"
+
+msgctxt "@info"
+msgid "CPU time used by the apps open now, since each one started. Linux keeps no history for apps that are closed."
+msgstr "Czas procesora zużyty przez aktualnie otwarte aplikacje od momentu ich uruchomienia. Linux nie przechowuje historii dla zamkniętych aplikacji."
+
+msgctxt "@title:column processor time used"
+msgid "CPU time"
+msgstr "Czas CPU"

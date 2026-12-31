@@ -1,0 +1,183 @@
+# Polish translation by FlatronTech (Ender's Tech) :D
+msgid ""
+msgstr ""
+"Project-Id-Version: scan\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "@info"
+msgid "The scanner is busy. Try again in a moment."
+msgstr "Skaner jest zajęty. Spróbuj ponownie za chwilę."
+
+msgctxt "@info"
+msgid "Put a page in the scanner, then try again."
+msgstr "Włóż stronę do skanera, a następnie spróbuj ponownie."
+
+msgctxt "@info"
+msgid "The scan was canceled."
+msgstr "Skanowanie zostało anulowane."
+
+msgctxt "@info"
+msgid "The scanner didn't accept those settings. Try another resolution."
+msgstr "Skaner nie zaakceptował tych ustawień. Wypróbuj inną rozdzielczość."
+
+msgctxt "@info"
+msgid "The scanner stopped answering. Check that it is on and connected."
+msgstr "Skaner przestał odpowiadać. Sprawdź, czy jest włączony i podłączony."
+
+msgctxt "@info"
+msgid "No scanner found."
+msgstr "Nie znaleziono skanera."
+
+msgctxt "@info"
+msgid "The scan didn't work."
+msgstr "Skanowanie nie powiodło się."
+
+msgctxt "@info"
+msgid "A scanned page could not be read back."
+msgstr "Nie udało się odczytać zeskanowanej strony."
+
+msgctxt "@info"
+msgid "The PDF could not be written."
+msgstr "Nie udało się zapisać pliku PDF."
+
+msgctxt "@info"
+msgid "The file could not be saved there."
+msgstr "Nie udało się zapisać pliku w tym miejscu."
+
+msgctxt "@info"
+msgid "There is nothing to save yet. Scan a page first."
+msgstr "Nie ma jeszcze nic do zapisania. Najpierw zeskanuj stronę."
+
+msgctxt "@info"
+msgid "No scanner found. Turn it on, then look again."
+msgstr "Nie znaleziono skanera. Włącz go, a następnie wyszukaj ponownie."
+
+msgctxt "@info"
+msgid "Previewing…"
+msgstr "Tworzenie podglądu…"
+
+msgctxt "@info"
+msgid "Scanning…"
+msgstr "Skanowanie…"
+
+msgctxt "@info"
+msgid "The scanner sent nothing readable. Try again."
+msgstr "Skaner nie wysłał niczego czytelnego. Spróbuj ponownie."
+
+msgctxt "@info"
+msgid "The page could not be kept. Is the disk full?"
+msgstr "Nie udało się zachować strony. Czy dysk jest pełny?"
+
+msgctxt "@info"
+msgid "Pick a folder on this computer."
+msgstr "Wybierz folder na tym komputerze."
+
+msgctxt "@info %1 is a file name"
+msgid "Saved as %1."
+msgstr "Zapisano jako %1."
+
+msgid "Scan"
+msgstr "Skanuj"
+
+msgid "Scan with this scanner"
+msgstr "Skanuj za pomocą tego skanera"
+
+msgid "Save the scan"
+msgstr "Zapisz skan"
+
+msgid "PDF document (*.pdf)"
+msgstr "Dokument PDF (*.pdf)"
+
+msgid "JPEG picture (*.jpg)"
+msgstr "Obraz JPEG (*.jpg)"
+
+msgid "PNG picture (*.png)"
+msgstr "Obraz PNG (*.png)"
+
+msgctxt "@label"
+msgid "Scanner"
+msgstr "Skaner"
+
+msgid "Looking for scanners…"
+msgstr "Szukanie skanerów…"
+
+msgid "No scanner found"
+msgstr "Nie znaleziono skanera"
+
+msgctxt "@action:button"
+msgid "Look for scanners"
+msgstr "Szukaj skanerów"
+
+msgctxt "@label"
+msgid "Color"
+msgstr "Kolor"
+
+msgid "Color"
+msgstr "Kolor"
+
+msgid "Grayscale"
+msgstr "Skala szarości"
+
+msgctxt "@label"
+msgid "Resolution"
+msgstr "Rozdzielczość"
+
+msgid "%1 dpi"
+msgstr "%1 dpi"
+
+msgctxt "@label"
+msgid "Save as"
+msgstr "Zapisz jako"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "JPEG"
+msgstr "JPEG"
+
+msgid "PNG"
+msgstr "PNG"
+
+msgctxt "@action:button"
+msgid "Preview"
+msgstr "Podgląd"
+
+msgctxt "@action:button"
+msgid "Scan another page"
+msgstr "Skanuj kolejną stronę"
+
+msgctxt "@action:button"
+msgid "Scan"
+msgstr "Skanuj"
+
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "The scanned picture"
+msgstr "Zeskanowany obraz"
+
+msgid "Ready to scan"
+msgstr "Gotowy do skanowania"
+
+msgid "Turn your scanner on and connect it to your network or to a USB port, then look again."
+msgstr "Włącz skaner i podłącz go do sieci lub portu USB, a następnie wyszukaj ponownie."
+
+msgid "Put your page in the scanner, then press Preview or Scan."
+msgstr "Umieść stronę w skanerze, a następnie naciśnij Podgląd lub Skanuj."
+
+msgctxt "@action:button"
+msgid "Remove this page"
+msgstr "Usuń tę stronę"
+
+msgctxt "@action:button"
+msgid "Save…"
+msgstr "Zapisz…"
+
+msgctxt "@action:button"
+msgid "Start over"
+msgstr "Zacznij od nowa"

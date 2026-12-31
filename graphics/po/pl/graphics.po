@@ -1,0 +1,388 @@
+# Polish translation by FlatronTech (Ender's Tech) :D
+msgid ""
+msgstr ""
+"Project-Id-Version: graphics\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "@action:button while it works"
+msgid "Applying…"
+msgstr "Stosowanie…"
+
+msgctxt "@action:button"
+msgid "Apply"
+msgstr "Zastosuj"
+
+msgctxt "@action:button"
+msgid "Discard changes"
+msgstr "Odrzuć zmiany"
+
+msgctxt "@action:button"
+msgid "Restore defaults"
+msgstr "Przywróć domyślne"
+
+msgctxt "@info:tooltip a point of the fan curve"
+msgid "%1 °C, fan at %2%"
+msgstr "%1 °C, wentylator na %2%"
+
+msgctxt "@title"
+msgid "Fan"
+msgstr "Wentylator"
+
+msgctxt "@info"
+msgid "This card drives its fan itself and doesn't let it be changed."
+msgstr "Ta karta sama steruje swoim wentylatorem i nie pozwala na jego zmianę."
+
+msgctxt "@info"
+msgid "This graphics card has no fan of its own: it is cooled with the rest of the PC."
+msgstr "Ta karta graficzna nie ma własnego wentylatora: jest chłodzona razem z resztą komputera."
+
+msgctxt "@label"
+msgid "Fan control"
+msgstr "Sterowanie wentylatorem"
+
+msgctxt "@info"
+msgid "The fan follows the curve below."
+msgstr "Wentylator działa zgodnie z poniższą krzywą."
+
+msgctxt "@info"
+msgid "The card speeds its fan up and down by itself."
+msgstr "Karta sama przyspiesza i zwalnia swój wentylator."
+
+msgctxt "@item fan control"
+msgid "Automatic"
+msgstr "Automatyczne"
+
+msgctxt "@item fan control"
+msgid "Custom curve"
+msgstr "Własna krzywa"
+
+msgctxt "@label"
+msgid "Fan speed by hotspot temperature"
+msgstr "Prędkość wentylatora według temperatury najgorętszego punktu"
+
+msgctxt "@label"
+msgid "Fan speed by temperature"
+msgstr "Prędkość wentylatora według temperatury"
+
+msgctxt "@info temperature and fan speed now"
+msgid "Now %1, fan at %2"
+msgstr "Teraz %1, wentylator na %2"
+
+msgctxt "@info temperature now"
+msgid "Now %1"
+msgstr "Teraz %1"
+
+msgctxt "@info"
+msgid "The card follows this curve itself. Drag a point, or click it and use the arrow keys."
+msgstr "Karta sama podąża za tą krzywą. Przeciągnij punkt lub kliknij go i użyj klawiszy strzałek."
+
+msgctxt "@info"
+msgid "Above %1 the fan always runs at full speed. Drag a point, or click it and use the arrow keys."
+msgstr "Powyżej %1 wentylator zawsze pracuje z pełną prędkością. Przeciągnij punkt lub kliknij go i użyj klawiszy strzałek."
+
+msgctxt "@action:button"
+msgid "Reset curve"
+msgstr "Resetuj krzywą"
+
+msgctxt "@info memory size in gibibytes"
+msgid "%1 GB"
+msgstr "%1 GB"
+
+msgctxt "@info memory size in mebibytes"
+msgid "%1 MB"
+msgstr "%1 MB"
+
+msgctxt "@info a share, as a percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@info a clock speed"
+msgid "%1 MHz"
+msgstr "%1 MHz"
+
+msgctxt "@info a temperature"
+msgid "%1 °C"
+msgstr "%1 °C"
+
+msgctxt "@info a power"
+msgid "%1 W"
+msgstr "%1 W"
+
+msgctxt "@info a fan speed in turns a minute"
+msgid "%1 RPM"
+msgstr "%1 obr./min"
+
+msgctxt "@item workload profile"
+msgid "Default"
+msgstr "Domyślny"
+
+msgctxt "@item workload profile"
+msgid "Games in full screen"
+msgstr "Gry na pełnym ekranie"
+
+msgctxt "@item workload profile"
+msgid "Games in a window"
+msgstr "Gry w oknie"
+
+msgctxt "@item workload profile"
+msgid "Power saving"
+msgstr "Oszczędzanie energii"
+
+msgctxt "@item workload profile"
+msgid "Video"
+msgstr "Wideo"
+
+msgctxt "@item workload profile"
+msgid "Virtual reality"
+msgstr "Rzeczywistość wirtualna"
+
+msgctxt "@item workload profile"
+msgid "Compute"
+msgstr "Obliczenia"
+
+msgctxt "@item workload profile"
+msgid "Capped"
+msgstr "Z limitem"
+
+msgctxt "@item workload profile"
+msgid "Uncapped"
+msgstr "Bez limitu"
+
+msgid "Graphics Card"
+msgstr "Karta graficzna"
+
+msgctxt "@title:tab"
+msgid "Overview"
+msgstr "Przegląd"
+
+msgctxt "@title:tab"
+msgid "Performance"
+msgstr "Wydajność"
+
+msgctxt "@title:tab"
+msgid "Fan"
+msgstr "Wentylator"
+
+msgctxt "@info:tooltip"
+msgid "Close navigation"
+msgstr "Zamknij nawigację"
+
+msgctxt "@info:tooltip"
+msgid "Open navigation"
+msgstr "Otwórz nawigację"
+
+msgctxt "@label"
+msgid "Graphics card"
+msgstr "Karta graficzna"
+
+msgctxt "@title"
+msgid "Graphics card"
+msgstr "Karta graficzna"
+
+msgctxt "@info"
+msgid "NVIDIA graphics"
+msgstr "Grafika NVIDIA"
+
+msgctxt "@info"
+msgid "AMD Radeon graphics"
+msgstr "Grafika AMD Radeon"
+
+msgctxt "@label"
+msgid "NVIDIA Control Panel"
+msgstr "Panel sterowania NVIDIA"
+
+msgctxt "@info"
+msgid "Change this card's settings: performance, displays, color and more."
+msgstr "Zmień ustawienia tej karty: wydajność, ekrany, kolory i inne."
+
+msgctxt "@info"
+msgid "It comes with the NVIDIA driver, which Raye installs when the PC is online. Check Settings > Raye Update > Optional updates."
+msgstr "Jest częścią sterownika NVIDIA, który Raye instaluje, gdy komputer jest podłączony do sieci. Sprawdź Ustawienia > Aktualizacje Raye > Aktualizacje opcjonalne."
+
+msgctxt "@action:button"
+msgid "Open"
+msgstr "Otwórz"
+
+msgctxt "@info"
+msgid "The readings of this card show up here once the NVIDIA driver is installed."
+msgstr "Odczyty tej karty pojawią się tutaj po zainstalowaniu sterownika NVIDIA."
+
+msgctxt "@info"
+msgid "No graphics card was found."
+msgstr "Nie znaleziono karty graficznej."
+
+msgctxt "@info"
+msgid "This PC has Intel graphics."
+msgstr "Ten komputer ma grafikę Intel."
+
+msgctxt "@info"
+msgid "This graphics card isn't one this panel knows."
+msgstr "Ten panel nie rozpoznaje tej karty graficznej."
+
+msgctxt "@info"
+msgid "This panel shows and changes the settings of AMD Radeon cards, and shows NVIDIA cards. Your card sets itself up: there is nothing to change here. Display settings are in Settings > Display."
+msgstr "Ten panel wyświetla i zmienia ustawienia kart AMD Radeon oraz wyświetla karty NVIDIA. Twoja karta konfiguruje się sama: nie ma tu nic do zmiany. Ustawienia ekranu znajdują się w Ustawienia > Ekran."
+
+msgctxt "@info"
+msgid "This card runs on an older driver, so its settings can't be changed here."
+msgstr "Ta karta działa na starszym sterowniku, więc jej ustawień nie można tutaj zmienić."
+
+msgctxt "@label graphics card use"
+msgid "GPU"
+msgstr "GPU"
+
+msgctxt "@info"
+msgid "Memory controller %1"
+msgstr "Kontroler pamięci %1"
+
+msgctxt "@label"
+msgid "Clock speed"
+msgstr "Taktowanie"
+
+msgctxt "@info"
+msgid "Memory %1"
+msgstr "Pamięć %1"
+
+msgctxt "@label"
+msgid "Video memory"
+msgstr "Pamięć wideo"
+
+msgctxt "@label"
+msgid "Reserved video memory"
+msgstr "Zarezerwowana pamięć wideo"
+
+msgctxt "@info used of total"
+msgid "of %1"
+msgstr "z %1"
+
+msgctxt "@label"
+msgid "Shared memory"
+msgstr "Pamięć współdzielona"
+
+msgctxt "@label"
+msgid "Temperature"
+msgstr "Temperatura"
+
+msgctxt "@info hottest point of the chip"
+msgid "Hotspot %1"
+msgstr "Najgorętszy punkt %1"
+
+msgctxt "@label"
+msgid "Power"
+msgstr "Moc"
+
+msgctxt "@info"
+msgid "Limit %1"
+msgstr "Limit %1"
+
+msgctxt "@label"
+msgid "Fan"
+msgstr "Wentylator"
+
+msgctxt "@info"
+msgid "Stopped while cool"
+msgstr "Zatrzymany, gdy jest chłodno"
+
+msgctxt "@label"
+msgid "Driver"
+msgstr "Sterownik"
+
+msgctxt "@label"
+msgid "Location"
+msgstr "Lokalizacja"
+
+msgctxt "@info PCI address"
+msgid "PCI %1"
+msgstr "PCI %1"
+
+msgctxt "@label card firmware"
+msgid "Firmware"
+msgstr "Oprogramowanie układowe"
+
+msgctxt "@item performance mode"
+msgid "Automatic (recommended)"
+msgstr "Automatyczny (zalecany)"
+
+msgctxt "@item performance mode"
+msgid "Power saving"
+msgstr "Oszczędzanie energii"
+
+msgctxt "@item performance mode"
+msgid "Maximum performance"
+msgstr "Maksymalna wydajność"
+
+msgctxt "@title"
+msgid "Performance"
+msgstr "Wydajność"
+
+msgctxt "@label"
+msgid "Performance mode"
+msgstr "Tryb wydajności"
+
+msgctxt "@info"
+msgid "The workload profile below sets the card's speed. Set it back to Default to choose a mode here."
+msgstr "Poniższy profil obciążenia określa prędkość karty. Przywróć wartość Domyślny, aby wybrać tryb tutaj."
+
+msgctxt "@info"
+msgid "Automatic speeds the card up when there is work and lets it rest when there is none."
+msgstr "Tryb automatyczny przyspiesza kartę podczas pracy i pozwala jej odpocząć, gdy nie ma zadań."
+
+msgctxt "@label"
+msgid "Workload profile"
+msgstr "Profil obciążenia"
+
+msgctxt "@info"
+msgid "Tunes how fast the card reacts for one kind of work. Default suits most people."
+msgstr "Dostosowuje szybkość reakcji karty do konkretnego rodzaju pracy. Domyślny odpowiada większości użytkowników."
+
+msgctxt "@label"
+msgid "Power limit"
+msgstr "Limit mocy"
+
+msgctxt "@info"
+msgid "The most power the card may draw. Lower runs cooler and quieter, higher can be a little faster."
+msgstr "Maksymalna moc, jaką może pobierać karta. Niższa zapewnia chłodniejszą i cichszą pracę, wyższa może być nieco szybsza."
+
+msgctxt "@action:button the card's own power limit"
+msgid "Default"
+msgstr "Domyślny"
+
+msgctxt "@info"
+msgid "The card's own limit is %1."
+msgstr "Własny limit karty to %1."
+
+msgctxt "@info"
+msgid "This card doesn't let its performance settings be changed."
+msgstr "Ta karta nie pozwala na zmianę ustawień wydajności."
+
+msgctxt "@info"
+msgid "The change was stopped before the end. Check the settings and try again."
+msgstr "Zmiana została przerwana przed zakończeniem. Sprawdź ustawienia i spróbuj ponownie."
+
+msgctxt "@info"
+msgid "The card is back on its own settings."
+msgstr "Karta powróciła do własnych ustawień."
+
+msgctxt "@info"
+msgid "Your settings are on. They come back each time the PC starts."
+msgstr "Twoje ustawienia są aktywne. Zostaną przywrócone przy każdym uruchomieniu komputera."
+
+msgctxt "@info"
+msgid "This card can't be found anymore. Close the panel and open it again."
+msgstr "Nie można już znaleźć tej karty. Zamknij panel i otwórz go ponownie."
+
+msgctxt "@info"
+msgid "The card doesn't accept these settings. Nothing was changed."
+msgstr "Karta nie akceptuje tych ustawień. Nic nie zostało zmienione."
+
+msgctxt "@info"
+msgid "The card refused part of the change. Use Restore defaults if it misbehaves."
+msgstr "Karta odrzuciła część zmian. Użyj opcji Przywróć domyślne, jeśli działa nieprawidłowo."
+
+msgctxt "@info"
+msgid "Root access is needed to change the card, and it can't be asked for here."
+msgstr "Do zmiany ustawień karty wymagane są uprawnienia roota, o które nie można tu poprosić."
