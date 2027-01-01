@@ -47,8 +47,13 @@ struct DrmClient {
 DrmClient parseDrmFdinfo(const QByteArray &text);
 
 // Every distinct DRM client the process (the /proc/<pid> directory) has
-// open. Only descriptors that point at /dev/dri are read.
-QList<DrmClient> readDrmClients(const QString &procDir);
+// open. Only descriptors that point at /dev/dri are read. closed says that
+// the kernel does not let the user look: a program with a privilege of its
+// own, KWin for one, keeps its descriptors to itself.
+QList<DrmClient> readDrmClients(const QString &procDir, bool *closed = nullptr);
+
+// Whether any client says how long it used an engine; NVIDIA's do not.
+bool hasEngineFigures(const QList<DrmClient> &clients);
 
 // Percent of the card the process used between two readings: the busiest
 // engine of each client, summed, 100 at most. A client with no earlier
@@ -62,5 +67,10 @@ QStringList nvidiaPmonArguments();
 
 // The figure of a row from both sources; -1 when neither gave one.
 double combineGpu(double drm, int nvidia);
+
+// What the column shows for a program of the user that gave no figure: 0
+// when a source covers it, -1 (a dash) when nobody could measure it. drm and
+// nvidia say which sources gave figures at all.
+double gpuWithoutFigure(bool drm, bool nvidia, bool closed);
 
 } // namespace Raye::TaskManager

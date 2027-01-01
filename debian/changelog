@@ -1,3 +1,10 @@
+raye-apps (1.1.2) resolute; urgency=medium
+
+  * Task Manager: a program whose graphics use cannot be read shows a dash,
+    not 0 %.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Fri, 01 Jan 2027 14:35:00 +0000
+
 raye-apps (1.1.1) resolute; urgency=medium
 
   * Task Manager: ending a program now always ends the one you chose, also when it closes by itself at the same moment. Thanks to Navefox.

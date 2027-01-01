@@ -7,6 +7,8 @@
 #include <QFile>
 #include <QSet>
 #include <algorithm>
+#include <cerrno>
+#include <dirent.h>
 
 namespace Raye::TaskManager
 {
@@ -54,8 +56,17 @@ DrmClient parseDrmFdinfo(const QByteArray &text)
     return c;
 }
 
-QList<DrmClient> readDrmClients(const QString &procDir)
+QList<DrmClient> readDrmClients(const QString &procDir, bool *closed)
 {
+    if (closed) {
+        // opened, not asked about: /proc decides at the opening
+        errno = 0;
+        DIR *dir = ::opendir(QFile::encodeName(procDir + QStringLiteral("/fd")).constData());
+        *closed = !dir && (errno == EACCES || errno == EPERM);
+        if (dir) {
+            ::closedir(dir);
+        }
+    }
     QList<DrmClient> out;
     QSet<QString> seen;
     const QDir fds(procDir + QStringLiteral("/fd"));
@@ -74,6 +85,11 @@ QList<DrmClient> readDrmClients(const QString &procDir)
         }
     }
     return out;
+}
+
+bool hasEngineFigures(const QList<DrmClient> &clients)
+{
+    return std::any_of(clients.cbegin(), clients.cend(), [](const DrmClient &c) { return !c.engines.isEmpty(); });
 }
 
 double gpuPercent(const QList<DrmClient> &before, const QList<DrmClient> &after, double seconds)
@@ -149,6 +165,14 @@ QStringList nvidiaPmonArguments()
 double combineGpu(double drm, int nvidia)
 {
     return std::max(drm, double(nvidia));
+}
+
+double gpuWithoutFigure(bool drm, bool nvidia, bool closed)
+{
+    if (drm && closed) {
+        return -1.0;
+    }
+    return drm || nvidia ? 0.0 : -1.0;
 }
 
 } // namespace Raye::TaskManager

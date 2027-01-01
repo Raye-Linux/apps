@@ -102,7 +102,9 @@ in `/proc/<pid>/fdinfo/<fd>` (`drm-engine-<name>` in nanoseconds, or Xe's
 cycles with their own total), and the share of a process is that of its
 busiest engine, as Windows shows it. Only descriptors pointing at
 `/dev/dri` are read, a process with none is looked at again every fifth
-reading, and the own user's processes are the ones readable. NVIDIA's
+reading, and the own user's processes are the ones readable. A program
+with a privilege of its own, KWin for one, keeps its descriptors closed
+even to its user: its row shows a dash. NVIDIA's
 driver prints nothing there: `nvidia-smi pmon` gives a share per process
 while the window shows. With neither source on the machine the column is
 dashes, never a 0 nobody measured. The card's own load is on the

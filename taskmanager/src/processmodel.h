@@ -24,6 +24,7 @@
 #include <QPointer>
 #include <QProcess>
 #include <QQmlEngine>
+#include <QSet>
 #include <QTimer>
 #include <QVariantList>
 
@@ -191,6 +192,8 @@ private:
     // the graphics clients a process had at the last reading, by pid;
     // a process with none is looked at again only every fifth reading
     QHash<int, QList<DrmClient>> m_previousDrm;
+    // the user's programs that keep their descriptors to themselves
+    QSet<int> m_gpuClosed;
     int m_gpuRound = 0;
     // `nvidia-smi pmon` runs while the window shows and NVIDIA's driver is loaded
     QPointer<QProcess> m_pmon;
