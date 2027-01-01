@@ -506,7 +506,8 @@ void ProcessModel::refresh()
     QHash<int, Known> known;
     QHash<int, qulonglong> io;
     QHash<int, QList<DrmClient>> drm;
-    bool gpuKnown = !m_nvidiaProcesses.isEmpty();
+    QSet<int> gpuClosed;
+    bool drmKnown = false;
     ++m_gpuRound;
     const QStringList entries = QDir(m_procRoot).entryList(QDir::Dirs | QDir::NoDotAndDotDot, QDir::NoSort);
     for (const QString &entry : entries) {
@@ -585,17 +586,25 @@ void ProcessModel::refresh()
         if (k.uid == m_ownUid) {
             const auto hadClients = m_previousDrm.constFind(pid);
             const bool seenBefore = hadClients != m_previousDrm.constEnd();
-            if ((seenBefore && !hadClients->isEmpty()) || (pid + m_gpuRound) % 5 == 0 || !m_firstSampleTaken) {
-                const QList<DrmClient> clients = readDrmClients(dir);
+            if (!seenBefore || !hadClients->isEmpty() || (pid + m_gpuRound) % 5 == 0 || !m_firstSampleTaken) {
+                bool closed = false;
+                const QList<DrmClient> clients = readDrmClients(dir, &closed);
+                if (closed) {
+                    gpuClosed.insert(pid);
+                }
                 drm.insert(pid, clients);
-                if (!clients.isEmpty()) {
-                    gpuKnown = true;
+                // an older Intel card names its clients and no engine: no figure
+                if (hasEngineFigures(clients)) {
+                    drmKnown = true;
                     row.gpuPercent = seenBefore && before != m_previous.constEnd() && before->startTime == stat.startTime
                                          ? gpuPercent(*hadClients, clients, seconds)
                                          : 0.0;
                 }
-            } else if (seenBefore) {
+            } else {
                 drm.insert(pid, {});
+                if (m_gpuClosed.contains(pid)) {
+                    gpuClosed.insert(pid);
+                }
             }
         }
         if (const auto smi = m_nvidiaProcesses.constFind(pid); smi != m_nvidiaProcesses.constEnd()) {
@@ -603,13 +612,15 @@ void ProcessModel::refresh()
         }
         rows.append(row);
     }
-    // a column with no source at all shows dashes, not a 0 nobody measured
+    // a dash, not a 0 nobody measured: for the whole column when there is no
+    // source at all, and for a program the user may not look into
     for (Row &row : rows) {
-        if (gpuKnown && row.gpuPercent < 0 && row.uid == m_ownUid) {
-            row.gpuPercent = 0.0;
+        if (row.gpuPercent < 0 && row.uid == m_ownUid) {
+            row.gpuPercent = gpuWithoutFigure(drmKnown, !m_nvidiaProcesses.isEmpty(), gpuClosed.contains(row.stat.pid));
         }
     }
     m_previousDrm = drm;
+    m_gpuClosed = gpuClosed;
     if (m_active) {
         startNvidiaPmon();
     }

@@ -11,6 +11,8 @@
 #include <QTemporaryDir>
 #include <QTest>
 
+#include <unistd.h>
+
 using namespace Raye::TaskManager;
 
 namespace
@@ -164,6 +166,56 @@ private Q_SLOTS:
         QCOMPARE(combineGpu(0.0, -1), 0.0);
         QCOMPARE(combineGpu(-1.0, 7), 7.0);
         QCOMPARE(combineGpu(20.0, 7), 20.0);
+    }
+
+    // KWin has a privilege of its own, so its descriptors are closed to the
+    // user: a dash, not a 0 nobody measured
+    void aProgramThatCannotBeReadShowsADash()
+    {
+        QCOMPARE(gpuWithoutFigure(true, false, true), -1.0);
+        // two cards: NVIDIA's list says nothing of the other one
+        QCOMPARE(gpuWithoutFigure(true, true, true), -1.0);
+    }
+
+    void aProgramThatWasLookedAtAndUsesNoCardShowsZero()
+    {
+        QCOMPARE(gpuWithoutFigure(true, false, false), 0.0);
+        // NVIDIA's list covers every program, closed or not
+        QCOMPARE(gpuWithoutFigure(false, true, true), 0.0);
+        QCOMPARE(gpuWithoutFigure(false, false, false), -1.0);
+        QCOMPARE(gpuWithoutFigure(false, false, true), -1.0);
+    }
+
+    void onlyClientsWithEnginesGiveFigures()
+    {
+        QVERIFY(hasEngineFigures({parseDrmFdinfo(amdFdinfo)}));
+        QVERIFY(!hasEngineFigures({parseDrmFdinfo("drm-driver:\tnvidia-drm\ndrm-client-id:\t7\n")}));
+        QVERIFY(!hasEngineFigures({}));
+    }
+
+    void closedDescriptorsAreToldFromNone()
+    {
+        QTemporaryDir root;
+        QVERIFY(root.isValid());
+        const QString open = root.path() + QStringLiteral("/42");
+        const QString shut = root.path() + QStringLiteral("/43");
+        QVERIFY(QDir().mkpath(open + QStringLiteral("/fd")));
+        QVERIFY(QDir().mkpath(shut + QStringLiteral("/fd")));
+        bool closed = true;
+        QVERIFY(readDrmClients(open, &closed).isEmpty());
+        QVERIFY(!closed);
+        // the program ended meanwhile: gone is not closed
+        QVERIFY(readDrmClients(root.path() + QStringLiteral("/44"), &closed).isEmpty());
+        QVERIFY(!closed);
+        if (::geteuid() == 0) {
+            QSKIP("root may read every directory");
+        }
+        QVERIFY(QFile::setPermissions(shut + QStringLiteral("/fd"), QFileDevice::Permissions()));
+        const bool none = readDrmClients(shut, &closed).isEmpty();
+        // so that the temporary directory can be removed
+        QFile::setPermissions(shut + QStringLiteral("/fd"), QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ExeOwner);
+        QVERIFY(none);
+        QVERIFY(closed);
     }
 };
 
